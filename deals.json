@@ -1,0 +1,808 @@
+{
+  "updated_at": "2026-12-28 22:15",
+  "items": [
+    {
+      "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "每日1亿Token免费、不绑卡、额度用完直接停不扣余额，实测可用。",
+      "value": "每日 1 亿 Token，00:00 重置",
+      "difficulty": "需实名认证",
+      "need_card": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日 23:59 截止",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "summary": "融合模型池，兼容 OpenAI 与 Anthropic 协议；偶尔限流，稍等重试。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "限时"
+      ],
+      "pros": "每日1亿Token免费、已实测可用，量大管饱。",
+      "cons": "12月31日活动结束；融合模型偶尔限流需重试。"
+    },
+    {
+      "title": "Keenable 搜索 API：每月 10 万次免费请求",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "每月10万次免费、约值400美元、不绑卡、超量不欠费，长期有效。",
+      "value": "每月 100,000 次请求，每月重置",
+      "difficulty": "简单，注册拿 Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期有效",
+      "url": "https://keenable.ai/pricing",
+      "summary": "搜索与抓取 API；超量不欠费，不充值、不绑卡。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "每月10万次免费、超量不欠费，长期稳定。",
+      "cons": "需注册拿Key；超量后请求会被拒，需控制用量。"
+    },
+    {
+      "title": "超算互联网 SCNet：新客 1000 万 Token + 0.1 元 1 亿 Token 包",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "新客赠送量大、0.1元包性价比极高；扣一星因赠送用完会扣余额，须盯用量。",
+      "value": "1000 万 Token 赠送 + 0.1 元购 1 亿 Token 包",
+      "difficulty": "注册领取，0.1元包需付款",
+      "need_card": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日 23:59 截止",
+      "url": "https://www.scnet.cn/home/subject/maas/index.html",
+      "summary": "注意：赠送额度用完后可能扣账户余额，领取前看清计费规则并设限额。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "新客"
+      ],
+      "pros": "新客赠送量大，0.1元包性价比极高。",
+      "cons": "赠送用完可能扣余额，须设限额盯用量；年底截止。"
+    },
+    {
+      "title": "移动云 MoMA：新用户 2500 万 Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "国企云新用户赠送2500万Token、不绑卡；扣一星因需实名且年底截止。",
+      "value": "新用户 2500 万 Token",
+      "difficulty": "需实名认证",
+      "need_card": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日截止",
+      "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+      "summary": "中国移动云大模型服务新用户活动，领取规则以官方文档为准。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "需实名",
+        "限时"
+      ],
+      "pros": "国企云赠送2500万Token，不绑卡。",
+      "cons": "需实名认证；12月31日截止，额度有效期以官方为准。"
+    },
+    {
+      "title": "IBM LinuxONE 社区云：免费 120 天 2 核 4G",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "免费120天真服务器、可练Linux与部署；扣一星因人工审核、架构为 s390x 非 x86。",
+      "value": "2 核 4G 服务器，免费 120 天",
+      "difficulty": "申请后人工审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "无公布截止",
+      "url": "https://linuxone.cloud.marist.edu/",
+      "summary": "IBM 与 Marist 学院社区云，适合学习与轻量服务，软件兼容性需留意架构。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "长期申请"
+      ],
+      "pros": "免费120天真服务器，练Linux与部署够用。",
+      "cons": "人工审核约需等待；s390x架构，部分软件不兼容。"
+    },
+    {
+      "title": "AMD Token Factory：每日免费模型额度",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "多款模型每日免费额度、凌晨重置，可作备选通道；量级与稳定性不及七牛云。",
+      "value": "每日积分额度，00:00 重置",
+      "difficulty": "简单，注册领取",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期有效，每日重置",
+      "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "summary": "AMD 中国站免费共享模型 API，领取前核对当日额度规则。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "多款模型每日免费、凌晨重置，可作备选通道。",
+      "cons": "额度量级与稳定性不及主力通道，规则以当日为准。"
+    },
+    {
+      "title": "Replit：免费 2 个月 Pro",
+      "category": "软件工具",
+      "rating": 3,
+      "rating_reason": "Pro 两个月价值实在；门槛在需公司域名邮箱，个人邮箱大概率不符合。",
+      "value": "Replit Pro 免费 2 个月",
+      "difficulty": "需公司域名邮箱",
+      "need_card": false,
+      "deadline": "2027-01-01T15:59:59+08:00",
+      "deadline_text": "1月1日 15:59 截止",
+      "url": "https://replit.com/holiday-promo-2026",
+      "summary": "假期促销，资格与兑换方式以官方页面为准。",
+      "tags": [
+        "软件工具",
+        "限时",
+        "Pro"
+      ],
+      "pros": "Pro免费2个月，云端写代码部署方便。",
+      "cons": "需公司域名邮箱，个人邮箱大概率不符合资格。"
+    },
+    {
+      "title": "WonderFox 圣诞限免：1 年授权",
+      "category": "软件工具",
+      "rating": 3,
+      "rating_reason": "正版1年授权免费领；工具偏小众，激活期限短。",
+      "value": "1 年授权（限免）",
+      "difficulty": "下载后限时激活",
+      "need_card": false,
+      "deadline": "2027-01-04T23:59:59+08:00",
+      "deadline_text": "1月4日前激活",
+      "url": "https://www.wonderfoxrecovery.com/christmas/?wcm2612",
+      "summary": "圣诞限免活动，须在期限前完成激活，逾期失效。",
+      "tags": [
+        "软件工具",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "正版1年授权免费领。",
+      "cons": "工具偏小众；须在1月4日前激活，逾期失效。"
+    },
+    {
+      "title": "智谱 GLM Coding Plan：7 天体验卡 2000 积分",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "编程模型体验卡可白嫖一周；积分量与时长有限，属尝鲜。",
+      "value": "7 天体验卡，2000 积分",
+      "difficulty": "注册领取体验卡",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "截止未公布",
+      "url": "https://z.ai/landing-page/coding-plan/trial-card/F",
+      "summary": "GLM 编程套餐体验卡，领取与使用规则以官方页面为准。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "体验卡"
+      ],
+      "pros": "编程模型白嫖一周，尝鲜成本低。",
+      "cons": "仅7天2000积分，量与时长都有限。"
+    },
+    {
+      "title": "华为云码道学生认证送 4000 积分",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "在校生身份即可领4000积分、发放后90天有效；扣一星因需等审核且12月31日零点截止。",
+      "value": "4000 积分，发放后 90 天有效",
+      "difficulty": "需学生认证",
+      "need_card": false,
+      "deadline": "2026-12-31T00:00:00+08:00",
+      "deadline_text": "12月31日 00:00 截止",
+      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0003.html",
+      "summary": "学生认证审核通过后，到码道控制台活动福利处手动领取。",
+      "tags": [
+        "学生",
+        "限时"
+      ],
+      "pros": "在校生可领4000积分，发放后90天有效。",
+      "cons": "12月31日零点截止；审核通过后还需手动领取。"
+    },
+    {
+      "title": "腾讯云 TokenHub 新人免费体验包：每模型100万Token",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "官方明示本期截至2026-12-31、额度有效期1年，临期必领",
+      "value": "所有语言/多模态模型各100万Tokens，有效期1年",
+      "difficulty": "简单，模型广场点新用户福利领取",
+      "need_card": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日截止，额度1年有效",
+      "url": "https://cloud.tencent.com/document/buy-guide/1823/130053",
+      "summary": "每主账号每模型限领一次；免费额度用尽未开后付费则自动停止，不擅自扣费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "限时",
+        "新人"
+      ],
+      "pros": "每模型100万Token、额度1年有效，临期必领。",
+      "cons": "12月31日截止领取；每主账号每模型限领一次。"
+    },
+    {
+      "title": "阿里云百炼新人免费额度：70+模型各100万Token",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "模型覆盖最广、开通自动发放，合计超7000万Token",
+      "value": "每模型通常100万Token，合计超7000万，90天有效",
+      "difficulty": "简单，实名后首次开通自动发放",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益，额度90天有效",
+      "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "summary": "各模型额度独立；用完默认转按量付费，务必开启免费额度用完即停。",
+      "tags": [
+        "AI额度",
+        "需实名",
+        "新人"
+      ],
+      "pros": "70+模型各100万、合计超7000万，开通自动发放。",
+      "cons": "额度90天有效；用完默认转付费，须开用完即停。"
+    },
+    {
+      "title": "Deepgram 新号送$200语音AI额度（免绑卡、不过期）",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "$200约够700小时转写，官方明示免绑卡无过期",
+      "value": "$200免费额度，约43000分钟转写",
+      "difficulty": "简单，邮箱注册即得",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，额度不过期",
+      "url": "https://deepgram.com/pricing",
+      "summary": "语音转文字/TTS/Voice Agent通用；用完转按量付费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "200美元额度免绑卡、不过期，转写量大。",
+      "cons": "用完转按量付费；语音场景为主，用途较专。"
+    },
+    {
+      "title": "Goodnotes极速版永久特别会员免费领",
+      "category": "软件工具",
+      "rating": 5,
+      "rating_reason": "永久会员非试用，笔记本不限本、PDF不限大小",
+      "value": "永久特别会员（极速版/中国版）",
+      "difficulty": "简单，官方领取页登录领取",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未标截止，权益永久",
+      "url": "https://growth.goodnotes-app.cn/member-claim",
+      "summary": "与国际版数据不互通，资格以领取页为准。",
+      "tags": [
+        "软件工具",
+        "终身版",
+        "免绑卡"
+      ],
+      "pros": "永久会员非试用，笔记本与PDF不限。",
+      "cons": "极速版与国际版数据不互通；资格以领取页为准。"
+    },
+    {
+      "title": "Three Routes 终身Pro免费领（iPhone）",
+      "category": "软件工具",
+      "rating": 5,
+      "rating_reason": "真终身版$0，App Store内购列表直证",
+      "value": "终身Pro（年付对照$29.99）",
+      "difficulty": "简单，App内选终身版确认$0领取",
+      "need_card": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日截止",
+      "url": "https://apps.apple.com/us/app/three-routes-run-walk/id6823810305?l=zh-Hans-CN",
+      "summary": "路线规划App，iOS 17+，仅下载不触发须App内领取。",
+      "tags": [
+        "软件工具",
+        "终身版",
+        "限时",
+        "iOS"
+      ],
+      "pros": "真终身Pro零元领，错过恢复年付价。",
+      "cons": "仅iPhone且需iOS 17+；须App内领取，12月31日截止。"
+    },
+    {
+      "title": "百度千帆新用户免费额度：17个模型各100万Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "含DeepSeek-R1/V3、Kimi-K2等17模型，合计1700万",
+      "value": "17模型各100万Tokens，3个月有效，另实名送20元券",
+      "difficulty": "简单，首次开通自动发放",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益，额度3个月有效",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+      "summary": "仅抵预置模型在线推理，表外新模型照常计费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "新人"
+      ],
+      "pros": "17个模型各100万，含DeepSeek/Kimi等。",
+      "cons": "额度3个月有效；仅抵预置模型，表外模型照常计费。"
+    },
+    {
+      "title": "火山引擎方舟新用户免费推理额度：每模型50万Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "豆包等每款50万，安心体验模式防超额扣费",
+      "value": "文本每模型50万Tokens，图像/视频另有额度",
+      "difficulty": "简单，注册即得",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益",
+      "url": "https://volcengine.com/docs/82379/1399514",
+      "summary": "仅抵在线推理后付费；耗尽需实名手动开通才继续。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "新人"
+      ],
+      "pros": "豆包等每模型50万，安心体验防超额。",
+      "cons": "仅抵在线推理；耗尽后需实名手动开通才继续。"
+    },
+    {
+      "title": "Voyage AI 向量/重排API：每模型前2亿Token免费",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "2亿Token足够索引大型知识库，做RAG硬货",
+      "value": "每账号每模型前2亿Token免费",
+      "difficulty": "中等，注册创建API Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费层",
+      "url": "https://docs.voyageai.com/pricing",
+      "summary": "超额按量计费；绑卡要求以注册页为准。",
+      "tags": [
+        "AI额度",
+        "长期有效",
+        "RAG"
+      ],
+      "pros": "每模型前2亿Token免费，做知识库足够。",
+      "cons": "超额按量计费；绑卡要求以注册页为准。"
+    },
+    {
+      "title": "VSDC Video Editor Pro 免费1年授权",
+      "category": "软件工具",
+      "rating": 4,
+      "rating_reason": "Pro剪辑全功能1年含更新，填邮箱即领免绑卡",
+      "value": "$29.99/年Pro授权1年",
+      "difficulty": "简单，官方页填邮箱收激活码",
+      "need_card": false,
+      "deadline": "2026-12-29T23:59:59+08:00",
+      "deadline_text": "12月29日截止或4000份领完",
+      "url": "https://videosoftdev.com/winningpc",
+      "summary": "仅Windows，截止为第三方实测口径，建议尽快领。",
+      "tags": [
+        "软件工具",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "Pro剪辑全功能1年含更新，填邮箱即领。",
+      "cons": "仅Windows；12月29日截止或4000份领完。"
+    },
+    {
+      "title": "VideoProc圣诞倒数日历：26款软件免费授权",
+      "category": "软件工具",
+      "rating": 4,
+      "rating_reason": "一页领26款，多款终身授权",
+      "value": "26款合计标价约$1340",
+      "difficulty": "简单，逐款填邮箱收注册码",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未标截止，限量先到先得",
+      "url": "https://videoproc.com/campaign/adventscalender.htm",
+      "summary": "授权形态不一，领前看清；只从官网下载。",
+      "tags": [
+        "软件工具",
+        "限量",
+        "免绑卡"
+      ],
+      "pros": "一页领26款授权，多款为终身版。",
+      "cons": "授权形态不一需逐款看清；限量先到先得。"
+    },
+    {
+      "title": "阿里云 ECS 新用户免费试用3个月（个人300元额度）",
+      "category": "VPS云服",
+      "rating": 5,
+      "rating_reason": "国内直连不绑卡，个人最高4核8G",
+      "value": "300元额度3个月，含每月20GB内地流量",
+      "difficulty": "简单，实名新用户领取",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，领取后3个月用完",
+      "url": "https://free.aliyun.com/?product=9555927&crowd=personal",
+      "summary": "按量模式超额自动扣费；满额跑约15天，低配拉长更划算。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "新人"
+      ],
+      "pros": "国内直连、个人300元额度，最高4核8G。",
+      "cons": "按量超额自动扣费；满额跑约15天，宜低配拉长。"
+    },
+    {
+      "title": "腾讯云免费体验馆：轻量/CVM新用户免费1个月",
+      "category": "VPS云服",
+      "rating": 5,
+      "rating_reason": "不绑卡配置直给，轻量与CVM可分别领",
+      "value": "轻量2核2G3M免费1个月等66款可试",
+      "difficulty": "简单，实名后0元试用",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，每产品限领一次",
+      "url": "https://cloud.tencent.com/act/pro/free",
+      "summary": "到期不续费即停；高配档每日限量。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "新人"
+      ],
+      "pros": "不绑卡配置直给，轻量与CVM可分别领。",
+      "cons": "每产品限领一次；到期不续费即停，高配档限量。"
+    },
+    {
+      "title": "Oracle Cloud Always Free免费ARM云服务器+$300试用金",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "长期免费真VPS天花板，但须绑卡验证、热门区常无货",
+      "value": "ARM约2核12GB长期免费+$300额度30天",
+      "difficulty": "较难，须信用卡验证抢货",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期Always Free",
+      "url": "https://www.oracle.com/cloud/free/",
+      "summary": "预授权冻结非扣款，不接受虚拟卡；闲置30天可能停机。",
+      "tags": [
+        "VPS",
+        "长期有效",
+        "需绑卡"
+      ],
+      "pros": "长期免费真VPS，另有300美元试用金。",
+      "cons": "须信用卡验证且热门区常无货；闲置可能停机。"
+    },
+    {
+      "title": "华为云免费体验：云服务器免费1个月（每日9:30开抢）",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "不绑卡真免费，但限量要抢、V0资格严",
+      "value": "云服务器类免费1个月，90+款可试",
+      "difficulty": "中等，每日9:30开抢",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，每日限量",
+      "url": "https://activity.huaweicloud.com/free_test/faq.html",
+      "summary": "须实名+V0新用户；到期未处理按标准资费计费。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "限量"
+      ],
+      "pros": "不绑卡真免费1个月，90+款可试。",
+      "cons": "每日限量要抢、V0新用户资格严；到期未处理计费。"
+    },
+    {
+      "title": "AWS新用户Free Tier：最高$200额度/6个月",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "多数新用户免绑卡，额度分段发放6个月到期",
+      "value": "注册$100+探索最高$100，另30+服务Always Free",
+      "difficulty": "中等，新用户注册",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，额度6个月过期",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/",
+      "summary": "仅限从未有AWS账号者；到期账号暂停。",
+      "tags": [
+        "VPS",
+        "云服务",
+        "新人"
+      ],
+      "pros": "最高200美元额度，另有Always Free服务。",
+      "cons": "仅限从未有AWS账号者；额度6个月过期。"
+    },
+    {
+      "title": "EU.org免费二级域名",
+      "category": "域名云",
+      "rating": 4,
+      "rating_reason": "真免费无绑卡可自管NS，人工审核慢",
+      "value": "免费xxx.eu.org域名长期有效",
+      "difficulty": "中等，先配NS再申请审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，人工审核数天起",
+      "url": "https://nic.eu.org/register.html",
+      "summary": "所有权在公益组织不能转移，正式业务慎用。",
+      "tags": [
+        "域名",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "真免费可自管NS，长期有效。",
+      "cons": "人工审核慢；所有权在公益组织、不能转移。"
+    },
+    {
+      "title": "Cloudflare Registrar域名成本价注册/续费",
+      "category": "域名云",
+      "rating": 4,
+      "rating_reason": "续费不涨价长期持有最优，须用Cloudflare NS",
+      "value": "零加价，.com约$11.17/年同价续费",
+      "difficulty": "简单，付费购买",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期定价政策",
+      "url": "https://developers.cloudflare.com/registrar/",
+      "summary": "WHOIS脱敏、DNSSEC一键；域名须用Cloudflare nameserver。",
+      "tags": [
+        "域名",
+        "长期有效",
+        "付费"
+      ],
+      "pros": "成本价注册续费不涨价，长期持有最优。",
+      "cons": "需付费购买；域名须使用Cloudflare nameserver。"
+    },
+    {
+      "title": "Google Cloud新用户$300额度/90天",
+      "category": "VPS云服",
+      "rating": 3,
+      "rating_reason": "额度最大但必须绑卡，国内卡通过率是门槛",
+      "value": "$300额度90天+20+产品Free Tier",
+      "difficulty": "中等，须绑卡验证",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期活动，领取后90天过期",
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+      "summary": "试用期不扣费；不升级90天后账号关闭。",
+      "tags": [
+        "VPS",
+        "云服务",
+        "需绑卡"
+      ],
+      "pros": "300美元额度大，另有Free Tier产品。",
+      "cons": "必须绑卡、国内卡通过率是门槛；90天过期。"
+    },
+    {
+      "title": "Microsoft Azure免费账户：$200/30天+12个月免费VM",
+      "category": "VPS云服",
+      "rating": 3,
+      "rating_reason": "12个月免费VM不错，$200仅30天且须绑卡",
+      "value": "$200额度30天，VM每月750小时免费12个月",
+      "difficulty": "中等，须绑卡验证",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期活动",
+      "url": "https://azure.microsoft.com/en-us/free",
+      "summary": "验证有$1临时授权后撤销；到期需升级继续。",
+      "tags": [
+        "VPS",
+        "云服务",
+        "需绑卡"
+      ],
+      "pros": "200美元额度加12个月免费VM。",
+      "cons": "须绑卡验证；200美元仅30天，到期需升级继续。"
+    },
+    {
+      "title": "Namecheap12月优惠码：.org首年$8.28、.com$11.88",
+      "category": "域名云",
+      "rating": 3,
+      "rating_reason": "首年便宜续费贵，适合首年薅或到期转出",
+      "value": ".com$11.88/.org$8.28首年价",
+      "difficulty": "简单，官网优惠码下单",
+      "need_card": true,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "deadline_text": "12月31日截止",
+      "url": "https://www.namecheap.com/promos/coupons/",
+      "summary": "仅首年注册/转入，建议到期前转Cloudflare。",
+      "tags": [
+        "域名",
+        "限时",
+        "付费"
+      ],
+      "pros": "首年价格便宜，适合首年注册。",
+      "cons": "仅首年优惠、续费贵；建议到期前转出。"
+    },
+    {
+      "title": "阿里云高校计划300元抵扣金+99元学生机",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "大陆在校生明确可领，300元每年1张价值实在",
+      "value": "300元抵扣金1年有效，ECS学生机99元/年",
+      "difficulty": "简单，实名+学生认证",
+      "need_card": false,
+      "deadline": "2027-03-31T23:59:59+08:00",
+      "deadline_text": "学生机活动至2027年3月31日",
+      "url": "https://university.aliyun.com/",
+      "summary": "同身份证每年限1张，99元学生机不可用300元券抵扣。",
+      "tags": [
+        "学生",
+        "VPS",
+        "免绑卡"
+      ],
+      "pros": "大陆在校生可领300元抵扣金，每年一张。",
+      "cons": "需学生认证；99元学生机不可用抵扣金抵扣。"
+    },
+    {
+      "title": "GitHub Student Developer Pack学生包",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "免费GitHub Pro+数十家合作伙伴权益",
+      "value": "在读期间免费Pro+合作伙伴工具",
+      "difficulty": "中等，学校邮箱或在读证明审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间有效",
+      "url": "https://education.github.com/pack",
+      "summary": "无学校邮箱可走学生证/学信网证明审核。",
+      "tags": [
+        "学生",
+        "长期有效",
+        "免绑卡"
+      ],
+      "pros": "免费Pro加数十家合作伙伴权益。",
+      "cons": "需学校邮箱或在读证明审核；毕业后失效。"
+    },
+    {
+      "title": "JetBrains Student Pack全家桶免费",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "10款IDE完整版免费，写代码做网站直接用",
+      "value": "IDEA/PyCharm等10款IDE免费",
+      "difficulty": "简单，大学邮箱或GitHub学生包验证",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间免费",
+      "url": "https://www.jetbrains.com/academy/student-pack/",
+      "summary": "只用一款IDE可免验证直接下免费版。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "10款IDE完整版免费，写代码直接用。",
+      "cons": "需大学邮箱或学生包验证；在读期间有效。"
+    },
+    {
+      "title": "腾讯云云+校园学生专享服务器",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "大陆学生认证直达，学生价适合建站练手",
+      "value": "轻量/CVM学生专享价三选一",
+      "difficulty": "简单，学生认证后购买",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "2026版在售，以页面为准",
+      "url": "https://cloud.tencent.com/act/pro/campus2026",
+      "summary": "具体价格登录后显示，限购规则见页面。",
+      "tags": [
+        "学生",
+        "VPS"
+      ],
+      "pros": "大陆学生认证直达，学生价建站练手。",
+      "cons": "需付费购买；具体价格与限购以页面为准。"
+    },
+    {
+      "title": "Notion教育版免费Plus",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "无限页面块+大文件上传，笔记考研规划好用",
+      "value": "个人教育版免费升级",
+      "difficulty": "简单，教育机构邮箱登录",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间有效",
+      "url": "https://www.notion.com/product/notion-for-education",
+      "summary": "学校邮箱域名不在WHED名单则无法自动开通。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "免费升级Plus，无限页面块、大文件上传。",
+      "cons": "需教育邮箱；域名不在名单则无法自动开通。"
+    },
+    {
+      "title": "Figma教育版免费Professional",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "设计做图原型专业版免费含AI工具包",
+      "value": "Professional+FigJam+AI工具免费",
+      "difficulty": "中等，验证学生身份",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，一次有效2年可续",
+      "url": "https://www.figma.com/education/",
+      "summary": "建议用学校邮箱注册验证。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "专业版加FigJam与AI工具免费。",
+      "cons": "需验证学生身份；一次有效2年需续。"
+    },
+    {
+      "title": "Proton VPN免费版不限流量",
+      "category": "代理机场",
+      "rating": 4,
+      "rating_reason": "正规大厂免费不限流量无广告，大陆直连不保证",
+      "value": "不限流量1台设备，10国随机服务器",
+      "difficulty": "简单，免费注册",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费",
+      "url": "https://protonvpn.com/free-vpn",
+      "summary": "大陆直连可用性需实测，不承诺稳定。",
+      "tags": [
+        "代理",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "正规大厂免费不限流量、无广告。",
+      "cons": "仅1台设备随机服务器；大陆直连不保证。"
+    },
+    {
+      "title": "Windscribe免费版每月10GB",
+      "category": "代理机场",
+      "rating": 4,
+      "rating_reason": "正规厂商验邮箱即10GB/月，不绑卡",
+      "value": "10GB/月，10国节点含广告拦截",
+      "difficulty": "简单，注册验邮箱",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费，流量月重置",
+      "url": "https://windscribe.com/features/use-for-free",
+      "summary": "大陆直连可用性不保证，需实测。",
+      "tags": [
+        "代理",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "验邮箱即每月10GB，不绑卡。",
+      "cons": "流量有限月重置；大陆直连可用性不保证。"
+    },
+    {
+      "title": "Apple中国大陆教育优惠",
+      "category": "学生优惠",
+      "rating": 3,
+      "rating_reason": "大陆高校学生有资格，买Mac/iPad省一笔",
+      "value": "Mac/iPad教育优惠价",
+      "difficulty": "简单，教育商店下单可能抽查证明",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期教育价",
+      "url": "https://www.apple.com.cn/cn-edu/store",
+      "summary": "限大陆高校师生及在读/已录取学生。",
+      "tags": [
+        "学生",
+        "付费"
+      ],
+      "pros": "大陆高校学生买Mac/iPad可省一笔。",
+      "cons": "需自费购买；限高校师生，可能抽查证明。"
+    },
+    {
+      "title": "Cloudflare 1.1.1.1 with WARP免费版",
+      "category": "代理机场",
+      "rating": 3,
+      "rating_reason": "大厂免费加密连接无需账号，非选节点VPN",
+      "value": "免费WARP加密+加密DNS",
+      "difficulty": "简单，下载即用",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费",
+      "url": "https://one.one.one.one/",
+      "summary": "不提供自选国家节点，大陆连接质量不保证。",
+      "tags": [
+        "代理",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "大厂免费加密连接，无需账号下载即用。",
+      "cons": "不能自选国家节点；大陆连接质量不保证。"
+    }
+  ]
+}
