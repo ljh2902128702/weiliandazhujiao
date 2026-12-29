@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 13:55",
+ "updated_at": "2026-12-29 19:55",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -423,26 +423,6 @@
    "cons": "超额按量计费；绑卡要求以注册页为准。"
   },
   {
-   "title": "VSDC Video Editor Pro 免费1年授权",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "Pro剪辑全功能1年含更新，填邮箱即领免绑卡",
-   "value": "$29.99/年Pro授权1年",
-   "difficulty": "简单，官方页填邮箱收激活码",
-   "need_card": false,
-   "deadline": "2026-12-29T23:59:59+08:00",
-   "deadline_text": "12月29日截止或4000份领完",
-   "url": "https://videosoftdev.com/winningpc",
-   "summary": "仅Windows，截止为第三方实测口径，建议尽快领。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "Pro剪辑全功能1年含更新，填邮箱即领。",
-   "cons": "仅Windows；12月29日截止或4000份领完。"
-  },
-  {
    "title": "VideoProc圣诞倒数日历：26款软件免费授权",
    "category": "软件工具",
    "rating": 4,
@@ -586,26 +566,6 @@
    "cons": "人工审核慢；所有权在公益组织、不能转移。"
   },
   {
-   "title": "Cloudflare Registrar域名成本价注册/续费",
-   "category": "域名云",
-   "rating": 4,
-   "rating_reason": "续费不涨价长期持有最优，须用Cloudflare NS",
-   "value": "零加价，.com约$11.17/年同价续费",
-   "difficulty": "简单，付费购买",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "长期定价政策",
-   "url": "https://developers.cloudflare.com/registrar/",
-   "summary": "WHOIS脱敏、DNSSEC一键；域名须用Cloudflare nameserver。",
-   "tags": [
-    "域名",
-    "长期有效",
-    "付费"
-   ],
-   "pros": "成本价注册续费不涨价，长期持有最优。",
-   "cons": "需付费购买；域名须使用Cloudflare nameserver。"
-  },
-  {
    "title": "Google Cloud新用户$300额度/90天",
    "category": "VPS云服",
    "rating": 3,
@@ -644,26 +604,6 @@
    ],
    "pros": "200美元额度加12个月免费VM。",
    "cons": "须绑卡验证；200美元仅30天，到期需升级继续。"
-  },
-  {
-   "title": "Namecheap12月优惠码：.org首年$8.28、.com$11.88",
-   "category": "域名云",
-   "rating": 3,
-   "rating_reason": "首年便宜续费贵，适合首年薅或到期转出",
-   "value": ".com$11.88/.org$8.28首年价",
-   "difficulty": "简单，官网优惠码下单",
-   "need_card": true,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "12月31日截止",
-   "url": "https://www.namecheap.com/promos/coupons/",
-   "summary": "仅首年注册/转入，建议到期前转Cloudflare。",
-   "tags": [
-    "域名",
-    "限时",
-    "付费"
-   ],
-   "pros": "首年价格便宜，适合首年注册。",
-   "cons": "仅首年优惠、续费贵；建议到期前转出。"
   },
   {
    "title": "阿里云高校计划300元抵扣金+99元学生机",
@@ -844,26 +784,6 @@
    "cons": "需自费购买；限高校师生，可能抽查证明。"
   },
   {
-   "title": "Cloudflare 1.1.1.1 with WARP免费版",
-   "category": "代理机场",
-   "rating": 3,
-   "rating_reason": "大厂免费加密连接无需账号，非选节点VPN",
-   "value": "免费WARP加密+加密DNS",
-   "difficulty": "简单，下载即用",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费",
-   "url": "https://one.one.one.one/",
-   "summary": "不提供自选国家节点，大陆连接质量不保证。",
-   "tags": [
-    "代理",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "大厂免费加密连接，无需账号下载即用。",
-   "cons": "不能自选国家节点；大陆连接质量不保证。"
-  },
-  {
    "title": "小红书 Dots API：dots3-note-prev 免费体验",
    "category": "AI额度",
    "rating": 4,
@@ -976,6 +896,108 @@
    ],
    "pros": "量大、国内直连。",
    "cons": "分模型定向、需实名。"
+  },
+  {
+   "title": "Google Gemini 3.8 Flash：介绍价12月31日结束，1月1日起翻倍",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方介绍价到期涨价预警，年底前用最划算",
+   "value": "输入$0.75/输出$3.75每百万Token，1月1日起$1.50/$7.50",
+   "difficulty": "简单，Gemini API付费档",
+   "need_card": true,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "介绍价至12月31日，1月1日起翻倍",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "summary": "缓存输入同步$0.075涨至$0.15；有批量任务赶在年底前跑。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "涨价预警"
+   ],
+   "pros": "年底前半价跑量，1M上下文。",
+   "cons": "1月1日起标准价翻倍；付费档需绑卡。"
+  },
+  {
+   "title": "《进度条》永久会员0元限免（原价约86元）",
+   "category": "软件工具",
+   "rating": 4,
+   "rating_reason": "永久会员真0元，目标打卡番茄钟适合备考规划",
+   "value": "永久会员买断，原价约¥86",
+   "difficulty": "简单，国区App Store下载后App内领",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方描述至12月28日，12月29日仍0元，随时恢复",
+   "url": "https://apps.apple.com/cn/app/%E8%BF%9B%E5%BA%A6%E6%9D%A1-%E7%9B%AE%E6%A0%87%E8%AE%A1%E5%88%92%E6%89%93%E5%8D%A1%E5%BE%85%E5%8A%9E%E6%B8%85%E5%8D%95%E4%B8%93%E6%B3%A8%E7%95%AA%E8%8C%84%E9%92%9F%E5%92%8C%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/id1600875289",
+   "summary": "须App内购买入口确认¥0再确认，iOS 17+。",
+   "tags": [
+    "软件工具",
+    "终身版",
+    "限免",
+    "免绑卡"
+   ],
+   "pros": "永久会员0元，学习计划打卡好用。",
+   "cons": "限免随时结束，看到0元尽快领。"
+  },
+  {
+   "title": "华为云 Flexus L：2核2G 36元/年新客秒杀",
+   "category": "VPS云服",
+   "rating": 4,
+   "rating_reason": "国内2核2G一年36元，建站练手极便宜",
+   "value": "2核2G/2M/40G/100G月流量，36元/年，原价395.28元",
+   "difficulty": "中等，V0新客每日0点限量",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "活动至12月31日（社区口径）",
+   "url": "https://activity.huaweicloud.com/1111_promotion/index.html",
+   "summary": "98元档3M/400G月流量性价比更高；续费回原价。",
+   "tags": [
+    "VPS",
+    "限时",
+    "新人"
+   ],
+   "pros": "36元用一年国内服务器。",
+   "cons": "V0新客限1台、每日限量；续费395.28元/年。"
+  },
+  {
+   "title": "阿里云轻量应用服务器：2核2G 38元/年秒杀",
+   "category": "VPS云服",
+   "rating": 4,
+   "rating_reason": "200M峰值不限流量，纯新用户38元一年",
+   "value": "2核2G/200M峰值/40G/不限流量，38元/年",
+   "difficulty": "中等，纯新用户每日10点15点秒杀",
+   "need_card": false,
+   "deadline": "2026-12-30T23:59:59+08:00",
+   "deadline_text": "12月30日24:00截止",
+   "url": "https://www.aliyun.com/product/swas",
+   "summary": "抢不到68元直购同配置；次年约459元不锁价。",
+   "tags": [
+    "VPS",
+    "限时",
+    "新人"
+   ],
+   "pros": "带宽峰值高、不限流量。",
+   "cons": "纯新用户限1台；200M为峰值共享非保底。"
+  },
+  {
+   "title": "Modal Starter：每月30美元免费GPU算力",
+   "category": "VPS云服",
+   "rating": 3,
+   "rating_reason": "每月30美元算力长期免费，跑模型实验香",
+   "value": "每月$30 GPU/CPU/内存算力额度",
+   "difficulty": "中等，需绑付款方式",
+   "need_card": true,
+   "deadline": null,
+   "deadline_text": "长期免费档，每月重置",
+   "url": "https://modal.com/resources/best-free-cloud-gpu-tiers",
+   "summary": "额度只抵计算，不抵Model API Token；超额自动计费先设预算。",
+   "tags": [
+    "VPS",
+    "云服务",
+    "长期有效",
+    "需绑卡"
+   ],
+   "pros": "每月30美元GPU算力，秒级计费不用不花。",
+   "cons": "必须绑卡；Model API从首个请求收费。"
   }
  ]
 }
