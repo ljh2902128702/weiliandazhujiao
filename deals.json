@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 19:55",
+ "updated_at": "2026-12-30 01:41",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -566,46 +566,6 @@
    "cons": "人工审核慢；所有权在公益组织、不能转移。"
   },
   {
-   "title": "Google Cloud新用户$300额度/90天",
-   "category": "VPS云服",
-   "rating": 3,
-   "rating_reason": "额度最大但必须绑卡，国内卡通过率是门槛",
-   "value": "$300额度90天+20+产品Free Tier",
-   "difficulty": "中等，须绑卡验证",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "长期活动，领取后90天过期",
-   "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
-   "summary": "试用期不扣费；不升级90天后账号关闭。",
-   "tags": [
-    "VPS",
-    "云服务",
-    "需绑卡"
-   ],
-   "pros": "300美元额度大，另有Free Tier产品。",
-   "cons": "必须绑卡、国内卡通过率是门槛；90天过期。"
-  },
-  {
-   "title": "Microsoft Azure免费账户：$200/30天+12个月免费VM",
-   "category": "VPS云服",
-   "rating": 3,
-   "rating_reason": "12个月免费VM不错，$200仅30天且须绑卡",
-   "value": "$200额度30天，VM每月750小时免费12个月",
-   "difficulty": "中等，须绑卡验证",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "长期活动",
-   "url": "https://azure.microsoft.com/en-us/free",
-   "summary": "验证有$1临时授权后撤销；到期需升级继续。",
-   "tags": [
-    "VPS",
-    "云服务",
-    "需绑卡"
-   ],
-   "pros": "200美元额度加12个月免费VM。",
-   "cons": "须绑卡验证；200美元仅30天，到期需升级继续。"
-  },
-  {
    "title": "阿里云高校计划300元抵扣金+99元学生机",
    "category": "学生优惠",
    "rating": 5,
@@ -765,25 +725,6 @@
    "cons": "流量有限月重置；大陆直连可用性不保证。"
   },
   {
-   "title": "Apple中国大陆教育优惠",
-   "category": "学生优惠",
-   "rating": 3,
-   "rating_reason": "大陆高校学生有资格，买Mac/iPad省一笔",
-   "value": "Mac/iPad教育优惠价",
-   "difficulty": "简单，教育商店下单可能抽查证明",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期教育价",
-   "url": "https://www.apple.com.cn/cn-edu/store",
-   "summary": "限大陆高校师生及在读/已录取学生。",
-   "tags": [
-    "学生",
-    "付费"
-   ],
-   "pros": "大陆高校学生买Mac/iPad可省一笔。",
-   "cons": "需自费购买；限高校师生，可能抽查证明。"
-  },
-  {
    "title": "小红书 Dots API：dots3-note-prev 免费体验",
    "category": "AI额度",
    "rating": 4,
@@ -801,25 +742,6 @@
    ],
    "pros": "当前免费、国内平台好上手。",
    "cons": "截止未公布，随时恢复收费。"
-  },
-  {
-   "title": "千问年终加油季：邀1人得1亿Token最高10亿",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "量大但要邀新用户，适合顺手拉人",
-   "value": "每邀1人1亿Token，最高10亿，有效期至2027-01-18",
-   "difficulty": "需邀请新用户注册",
-   "need_card": false,
-   "deadline": "2027-01-18T23:59:59+08:00",
-   "deadline_text": "额度有效期至1月18日，活动截止未公布",
-   "url": "https://tech.ifeng.com/c/8zDn4MmXvKk",
-   "summary": "媒体交叉核实，官方页未抓取，以App内规则为准。",
-   "tags": [
-    "AI额度",
-    "限时"
-   ],
-   "pros": "额度量级大、期末备考能用。",
-   "cons": "要邀新用户；官方截止未公布。"
   },
   {
    "title": "蚂蚁数科 DTMaaS：新客免费1000 Credit",
@@ -979,25 +901,105 @@
    "cons": "纯新用户限1台；200M为峰值共享非保底。"
   },
   {
-   "title": "Modal Starter：每月30美元免费GPU算力",
-   "category": "VPS云服",
-   "rating": 3,
-   "rating_reason": "每月30美元算力长期免费，跑模型实验香",
-   "value": "每月$30 GPU/CPU/内存算力额度",
-   "difficulty": "中等，需绑付款方式",
-   "need_card": true,
+   "title": "CLōD：每日免费50次文本+5图+3视频",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "一个Key覆盖文本图片视频、免绑卡、超额报错不扣费，做视频正好",
+   "value": "每日50文本请求/20万Token+5图+3视频",
+   "difficulty": "简单，注册建Key",
+   "need_card": false,
    "deadline": null,
-   "deadline_text": "长期免费档，每月重置",
-   "url": "https://modal.com/resources/best-free-cloud-gpu-tiers",
-   "summary": "额度只抵计算，不抵Model API Token；超额自动计费先设预算。",
+   "deadline_text": "长期免费档，视频首发价至12月31日",
+   "url": "https://clod.io/pricing",
+   "summary": "免费文本每请求上限8K输入/2K输出；免费模型名单会变。",
    "tags": [
-    "VPS",
-    "云服务",
-    "长期有效",
-    "需绑卡"
+    "AI额度",
+    "视频",
+    "免绑卡",
+    "长期有效"
    ],
-   "pros": "每月30美元GPU算力，秒级计费不用不花。",
-   "cons": "必须绑卡；Model API从首个请求收费。"
+   "pros": "文本图片视频一个Key全包、每日重置。",
+   "cons": "免费模型偏小、视频质量时长需实测。"
+  },
+  {
+   "title": "dl.new Free：每周1000万DeepSeek Token",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "GitHub登录免绑卡、每周重置、超额暂停不扣费，编程Agent能用",
+   "value": "每周1000万DeepSeek V4.1 Flash Token",
+   "difficulty": "简单，GitHub登录",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期免费档，每周一08:00重置",
+   "url": "https://dl.new/free",
+   "summary": "按95.5%缓存口径计，约100-130次Agent请求/周；仅DeepSeek。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "免绑卡每周都有、超额不收费。",
+   "cons": "缓存口径下实际请求数有限、仅单模型。"
+  },
+  {
+   "title": "AtomCode CodingPlan Lite：每日1000份免费30天",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "国内直连、Lite能用30天，客户端登录自动领",
+   "value": "Lite 30天，每日限量1000份",
+   "difficulty": "中等，装客户端/login",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "每日限量，官方未公布结束日",
+   "url": "https://atomcode.atomgit.com/docs/en/slash-commands.html",
+   "summary": "Pro体验版7天每日10点限量100份；额度仅限AtomCode内。",
+   "tags": [
+    "AI额度",
+    "限量",
+    "免绑卡"
+   ],
+   "pros": "30天窗口长、国内平台好领。",
+   "cons": "每日限量要抢、不能导出API。"
+  },
+  {
+   "title": "ZCode新用户：5天每天800万Token",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "5天合计约4000万，适合集中写代码那周开",
+   "value": "每天800万Token，连发5天",
+   "difficulty": "简单，下载客户端连BigModel",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "新用户一次性，首次使用起5天",
+   "url": "https://zcode.z.ai/en/changelog?page=3",
+   "summary": "分模型分桶不累积，仅ZCode客户端内用。",
+   "tags": [
+    "AI额度",
+    "新人",
+    "限时"
+   ],
+   "pros": "量大、国内直连。",
+   "cons": "只有5天、别提前开空转。"
+  },
+  {
+   "title": "Synthesia Syren：新用户1000积分免费视频",
+   "category": "软件工具",
+   "rating": 3,
+   "rating_reason": "约够1分钟AI视频尝鲜，免费档带水印",
+   "value": "1000 Syren积分，约1分钟视频",
+   "difficulty": "简单，注册免费档",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "口径冲突：12月31日到期或1个月有效",
+   "url": "https://www.synthesia.io/pricing",
+   "summary": "积分仅限Syren、用完会转扣常规积分；Basic带水印最长3分钟。",
+   "tags": [
+    "软件工具",
+    "视频",
+    "限时"
+   ],
+   "pros": "数字人视频免费试一条。",
+   "cons": "带水印、积分口径冲突以账号为准。"
   }
  ]
 }
