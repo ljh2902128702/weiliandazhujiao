@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 07:50",
+ "updated_at": "2026-12-29 13:55",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -200,6 +200,65 @@
    ],
    "pros": "在校生可领4000积分，发放后90天有效。",
    "cons": "12月31日零点截止；审核通过后还需手动领取。"
+  },
+  {
+   "title": "AOMEI 圣诞限免：21 套正版软件免费领",
+   "category": "软件工具",
+   "rating": 4,
+   "rating_reason": "21套正版含终身版，录屏远程修图对做视频有用。",
+   "value": "官方标价合计约 $1,212.98",
+   "difficulty": "下载激活",
+   "need_card": false,
+   "deadline": "2027-01-08T23:59:59+08:00",
+   "deadline_text": "1月8日前激活，Snap 17 须12月31日前",
+   "url": "https://winningpc.com/aomei-christmas-carnival-giveaway/",
+   "summary": "免注册免绑卡，下载zip用序号激活，只下载不激活过期失效。",
+   "tags": [
+    "软件工具",
+    "限免",
+    "免绑卡"
+   ],
+   "pros": "21套正版、10套终身版，Snap录屏最实用。",
+   "cons": "须按时激活，挑需要的装别全装。"
+  },
+  {
+   "title": "Fish Audio S3 Pro 语音模型免费",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "付费语音模型限时免费，做配音正好批量试。",
+   "value": "付费版 $15/百万字节，免费版 $0",
+   "difficulty": "需账号/API Key",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止",
+   "url": "https://fish.audio/blog/fish-audio-s3-pro/",
+   "summary": "调用时 model 填 s3-pro-free，有公平使用上限。",
+   "tags": [
+    "AI额度",
+    "语音",
+    "限时"
+   ],
+   "pros": "同模型免费，配音批量跑划算。",
+   "cons": "12月31日截止，商用前看条款。"
+  },
+  {
+   "title": "WorkBuddy 混元 Hy4.1 flash 限免",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "客户端内每日免费、1M上下文，长文档处理香。",
+   "value": "客户端每日免费额度不扣积分",
+   "difficulty": "下载客户端登录",
+   "need_card": false,
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "deadline_text": "1月31日截止",
+   "url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+   "summary": "免费只限客户端，API单独收费。",
+   "tags": [
+    "AI额度",
+    "限免"
+   ],
+   "pros": "1M上下文处理长文档表格PPT。",
+   "cons": "不含API，每日额度未公布。"
   },
   {
    "title": "腾讯云 TokenHub 新人免费体验包：每模型100万Token",
