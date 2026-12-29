@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 01:41",
+ "updated_at": "2026-12-30 07:50",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -202,6 +202,106 @@
    "cons": "12月31日零点截止；审核通过后还需手动领取。"
   },
   {
+   "title": "Sybil：全部开放模型免费至1月2日01:00",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "全部开放模型聊天与API免费、免绑卡；扣一星因未付费请求可能被存储且1月2日后无免费档。",
+   "value": "全部开放模型免费调用",
+   "difficulty": "注册拿Key，简单",
+   "need_card": false,
+   "deadline": "2027-01-02T01:00:00+08:00",
+   "deadline_text": "1月2日 01:00 截止（北京时间）",
+   "url": "https://sybil.com/pricing",
+   "summary": "OpenAI兼容API api.hub.sybil.com/v1；限流未公布，敏感内容勿放。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限时"
+   ],
+   "pros": "模型全、免费窗口内不限固定Token数。",
+   "cons": "未付费请求可能被存储；到期后无免费计划。"
+  },
+  {
+   "title": "pirouter：GPT-6.2 Sol免费3天至12月31日",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "0余额可调GPT-6.2 Sol、官方称零数据保留不静默转付费；窗口仅3天。",
+   "value": "GPT-6.2 Sol免费调用",
+   "difficulty": "注册拿Key，简单",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止（官方未给时区）",
+   "url": "https://pirouter.ai/blog/newyear-free-3-days-gpt-6-2-sol-and-gpt-6-3-astra",
+   "summary": "GPT-6.3 Astra免费仅Tier 2+工作区；免费模型不静默回落付费。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限时"
+   ],
+   "pros": "0余额开调，适合年末赶工对比。",
+   "cons": "仅3天；旗舰Astra需Tier 2+，限流以控制台为准。"
+  },
+  {
+   "title": "Epochal学生额度：$100 API额度",
+   "category": "学生优惠",
+   "rating": 4,
+   "rating_reason": "学生100美元、叠加每月10美元、12个月有效；扣一星因学校资格需审核。",
+   "value": "$100 API额度 + 每月$10",
+   "difficulty": "学校邮箱申请审核",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止，额度12个月有效",
+   "url": "https://epochal.com/education",
+   "summary": "合格院校即时到账，其他学校审核后发放；覆盖自助版全部产品。",
+   "tags": [
+    "学生优惠",
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "金额实在、有效期长，适合搜索类API。",
+   "cons": "须学校邮箱；非合格院校要审核，中国院校资格未确认。"
+  },
+  {
+   "title": "模力方舟：每天100次免费模型调用",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "国内直连、Gitee登录、每日100次；精选模型共用次数，重度不够。",
+   "value": "每日100次免费调用",
+   "difficulty": "Gitee账号登录",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止，每日重置",
+   "url": "https://moark.ai/docs/getting-started",
+   "summary": "100+开源模型，OpenAI兼容；须用免费体验令牌，普通令牌走付费余额。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "国内直连、按次计费长对话更值。",
+   "cons": "全模型共用100次；免费体验性质可能调整。"
+  },
+  {
+   "title": "60db：每月3000积分语音免费档",
+   "category": "视频设计",
+   "rating": 3,
+   "rating_reason": "免绑卡每月续发，约120分钟转写；量小且仅个人测试。",
+   "value": "每月3000积分",
+   "difficulty": "注册拿Key，简单",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期免费档，每月重置",
+   "url": "https://60db.ai/",
+   "summary": "约3000字配音或120分钟转写；免费档仅个人/测试，商用需付费档。",
+   "tags": [
+    "视频设计",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "转写配音一个积分池，适合视频粗剪验证。",
+   "cons": "额度量小、不结转；不可商用。"
+  },
+  {
    "title": "AOMEI 圣诞限免：21 套正版软件免费领",
    "category": "软件工具",
    "rating": 4,
@@ -340,27 +440,6 @@
    ],
    "pros": "永久会员非试用，笔记本与PDF不限。",
    "cons": "极速版与国际版数据不互通；资格以领取页为准。"
-  },
-  {
-   "title": "Three Routes 终身Pro免费领（iPhone）",
-   "category": "软件工具",
-   "rating": 5,
-   "rating_reason": "真终身版$0，App Store内购列表直证",
-   "value": "终身Pro（年付对照$29.99）",
-   "difficulty": "简单，App内选终身版确认$0领取",
-   "need_card": false,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "12月31日截止",
-   "url": "https://apps.apple.com/us/app/three-routes-run-walk/id6823810305?l=zh-Hans-CN",
-   "summary": "路线规划App，iOS 17+，仅下载不触发须App内领取。",
-   "tags": [
-    "软件工具",
-    "终身版",
-    "限时",
-    "iOS"
-   ],
-   "pros": "真终身Pro零元领，错过恢复年付价。",
-   "cons": "仅iPhone且需iOS 17+；须App内领取，12月31日截止。"
   },
   {
    "title": "百度千帆新用户免费额度：17个模型各100万Token",
@@ -546,26 +625,6 @@
    "cons": "仅限从未有AWS账号者；额度6个月过期。"
   },
   {
-   "title": "EU.org免费二级域名",
-   "category": "域名云",
-   "rating": 4,
-   "rating_reason": "真免费无绑卡可自管NS，人工审核慢",
-   "value": "免费xxx.eu.org域名长期有效",
-   "difficulty": "中等，先配NS再申请审核",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，人工审核数天起",
-   "url": "https://nic.eu.org/register.html",
-   "summary": "所有权在公益组织不能转移，正式业务慎用。",
-   "tags": [
-    "域名",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "真免费可自管NS，长期有效。",
-   "cons": "人工审核慢；所有权在公益组织、不能转移。"
-  },
-  {
    "title": "阿里云高校计划300元抵扣金+99元学生机",
    "category": "学生优惠",
    "rating": 5,
@@ -705,26 +764,6 @@
    "cons": "仅1台设备随机服务器；大陆直连不保证。"
   },
   {
-   "title": "Windscribe免费版每月10GB",
-   "category": "代理机场",
-   "rating": 4,
-   "rating_reason": "正规厂商验邮箱即10GB/月，不绑卡",
-   "value": "10GB/月，10国节点含广告拦截",
-   "difficulty": "简单，注册验邮箱",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费，流量月重置",
-   "url": "https://windscribe.com/features/use-for-free",
-   "summary": "大陆直连可用性不保证，需实测。",
-   "tags": [
-    "代理",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "验邮箱即每月10GB，不绑卡。",
-   "cons": "流量有限月重置；大陆直连可用性不保证。"
-  },
-  {
    "title": "小红书 Dots API：dots3-note-prev 免费体验",
    "category": "AI额度",
    "rating": 4,
@@ -838,27 +877,6 @@
    ],
    "pros": "年底前半价跑量，1M上下文。",
    "cons": "1月1日起标准价翻倍；付费档需绑卡。"
-  },
-  {
-   "title": "《进度条》永久会员0元限免（原价约86元）",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "永久会员真0元，目标打卡番茄钟适合备考规划",
-   "value": "永久会员买断，原价约¥86",
-   "difficulty": "简单，国区App Store下载后App内领",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方描述至12月28日，12月29日仍0元，随时恢复",
-   "url": "https://apps.apple.com/cn/app/%E8%BF%9B%E5%BA%A6%E6%9D%A1-%E7%9B%AE%E6%A0%87%E8%AE%A1%E5%88%92%E6%89%93%E5%8D%A1%E5%BE%85%E5%8A%9E%E6%B8%85%E5%8D%95%E4%B8%93%E6%B3%A8%E7%95%AA%E8%8C%84%E9%92%9F%E5%92%8C%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/id1600875289",
-   "summary": "须App内购买入口确认¥0再确认，iOS 17+。",
-   "tags": [
-    "软件工具",
-    "终身版",
-    "限免",
-    "免绑卡"
-   ],
-   "pros": "永久会员0元，学习计划打卡好用。",
-   "cons": "限免随时结束，看到0元尽快领。"
   },
   {
    "title": "华为云 Flexus L：2核2G 36元/年新客秒杀",
@@ -980,26 +998,6 @@
    ],
    "pros": "量大、国内直连。",
    "cons": "只有5天、别提前开空转。"
-  },
-  {
-   "title": "Synthesia Syren：新用户1000积分免费视频",
-   "category": "软件工具",
-   "rating": 3,
-   "rating_reason": "约够1分钟AI视频尝鲜，免费档带水印",
-   "value": "1000 Syren积分，约1分钟视频",
-   "difficulty": "简单，注册免费档",
-   "need_card": false,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "口径冲突：12月31日到期或1个月有效",
-   "url": "https://www.synthesia.io/pricing",
-   "summary": "积分仅限Syren、用完会转扣常规积分；Basic带水印最长3分钟。",
-   "tags": [
-    "软件工具",
-    "视频",
-    "限时"
-   ],
-   "pros": "数字人视频免费试一条。",
-   "cons": "带水印、积分口径冲突以账号为准。"
   }
  ]
 }
