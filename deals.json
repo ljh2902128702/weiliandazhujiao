@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 19:41",
+ "updated_at": "2026-12-30 19:45",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -123,6 +123,46 @@
    "cons": "额度量级与稳定性不及主力通道，规则以当日为准。"
   },
   {
+   "title": "WorkBuddy×腾讯云轻量：召唤专家免费领1个月云服务器",
+   "category": "VPS云服",
+   "rating": 4,
+   "rating_reason": "官方活动页核实免费1个月、每日限量；扣一星因须装WorkBuddy并完成授权对话、每日抢量。",
+   "value": "2核2G4M轻量应用服务器免费1个月（新购每日900台）",
+   "difficulty": "中等，WorkBuddy召唤腾讯轻量云专家+授权对话",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止，每日限量先到先得",
+   "url": "https://cloud.tencent.com/act/pro/lighthouseagent",
+   "summary": "仅WorkBuddy个人版；新购0元1个月，续费档每日各50台，地域北京/上海/广州。",
+   "tags": [
+    "VPS",
+    "限量",
+    "免绑卡"
+   ],
+   "pros": "国内服务器免费1个月，建站练手直接用。",
+   "cons": "每日限量要抢；须完成专家授权与有效对话。"
+  },
+  {
+   "title": "腾讯 EdgeOne Makers 免费版：每月50万模型Token+建站配额",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "腾讯官方文档核实免费版配额；Token量不大，但建站/函数配额打包实用。",
+   "value": "每月50万内置模型Token，40项目/500次构建/月",
+   "difficulty": "简单，开通Makers免费版",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "免费版当前生效，商业化后配额可能调整",
+   "url": "https://edgeone.ai/zh/document/211893332490612736",
+   "summary": "内置模型额度全项目共享；另含边缘/云函数、KV 1GB等免费配额。",
+   "tags": [
+    "AI额度",
+    "软件工具",
+    "长期有效"
+   ],
+   "pros": "模型+建站+函数一包免费，适合小站。",
+   "cons": "每月50万Token量级小；商业化后配额可能变。"
+  },
+  {
    "title": "华为云码道学生认证送 4000 积分",
    "category": "学生优惠",
    "rating": 4,
@@ -140,106 +180,6 @@
    ],
    "pros": "在校生可领4000积分，发放后90天有效。",
    "cons": "12月31日零点截止；审核通过后还需手动领取。"
-  },
-  {
-   "title": "Inferaft：每日1000万DeepSeek V4.1 Flash Token至1月9日",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "每日1000万Token、Google登录免绑卡、OpenAI/Anthropic双协议；扣一星因第三方网关且限前25000工作区。",
-   "value": "每日1000万Token，5小时内最多400万",
-   "difficulty": "简单，Google登录建Key",
-   "need_card": false,
-   "deadline": "2027-01-09T08:00:00+08:00",
-   "deadline_text": "1月9日08:00截止（北京时间）",
-   "url": "https://inferaft.com/pricing",
-   "summary": "模型 deepseek-v4.1-flash，2并发；第三方网关，敏感代码勿喂。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "限时"
-   ],
-   "pros": "量大、双协议，编程Agent能直接接。",
-   "cons": "限前25000工作区、看容量；第三方网关稳定性未知。"
-  },
-  {
-   "title": "Gladia：新账号送50欧元语音转写额度",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "50欧元有效1年、约294小时批量转写，官方定价页核实；扣一星因默认用于模型训练需手动关。",
-   "value": "50欧元额度，约294小时Solaria-3批量转写",
-   "difficulty": "简单，注册拿Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，额度1年有效",
-   "url": "https://www.gladia.io/pricing",
-   "summary": "预付钱包无订阅；Free档5并发，训练默认开启可在设置里关。",
-   "tags": [
-    "AI额度",
-    "语音",
-    "免绑卡"
-   ],
-   "pros": "转写量大、有效期长，做视频字幕够用很久。",
-   "cons": "默认训练开启须手动opt-out；用完转预付充值。"
-  },
-  {
-   "title": "Firecrawl：免费档假期翻倍2000 credits至1月1日",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "官方X宣布12月25日至1月1日免费档翻倍，免绑卡；窗口只剩2天。",
-   "value": "2000 credits（常规1000/月）+限速翻倍",
-   "difficulty": "简单，注册拿Key",
-   "need_card": false,
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "deadline_text": "1月1日截止（官方未给时区）",
-   "url": "https://www.firecrawl.dev/pricing",
-   "summary": "搜索20次/分钟、4并发浏览器；假期后回常规1000/月。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "抓网页转Markdown给Agent用，翻倍窗口抓紧跑量。",
-   "cons": "只到1月1日；credits不结转。"
-  },
-  {
-   "title": "OpenRouter INTELLECT-4：284B大模型免费端点",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "284B MoE、1M上下文、输入输出$0，官方对比页核实；扣一星因免费轨迹可能用于训练下一代。",
-   "value": "prime-intellect/intellect-4:free 免费调用",
-   "difficulty": "简单，OpenRouter建Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止",
-   "url": "https://openrouter.ai/compare/prime-intellect/intellect-4:free/langchain/raven-1:free/prime-intellect/intellect-4/meta/muse-glimmer-1.5/openai/gpt-live-1.2",
-   "summary": "免费限流约20次/分钟、50次/天（历史充值$10+升1000次/天）；敏感内容勿放。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "开源模型"
-   ],
-   "pros": "大模型+1M上下文免费，长文档长任务香。",
-   "cons": "免费轨迹可能被用于训练；限流50次/天。"
-  },
-  {
-   "title": "Blockworks：送$100加密数据API/MCP额度",
-   "category": "软件工具",
-   "rating": 3,
-   "rating_reason": "官方送10000 credits值$100、免绑卡；用途限加密数据，领后30天过期。",
-   "value": "$100额度（10000 credits）",
-   "difficulty": "简单，Google登录领取",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，领后30天过期",
-   "url": "https://blockworks.com/insights/we-re-opening-up-blockworks-mcp-to-everyone",
-   "summary": "接Claude/ChatGPT/Cursor的MCP或REST API查链上数据；用完引导联系销售。",
-   "tags": [
-    "软件工具",
-    "免绑卡",
-    "新人"
-   ],
-   "pros": "面额实在、免绑卡不自动续费。",
-   "cons": "仅加密数据场景；30天过期，用时再领。"
   },
   {
    "title": "Sybil：全部开放模型免费至1月2日01:00",
@@ -360,6 +300,46 @@
    ],
    "pros": "政府活动、个人额度5000万词元。",
    "cons": "先领先得；非顺德用户资格未明，材料以表单和审核电话为准。"
+  },
+  {
+   "title": "ScaleDown：12月五款专用模型免费不限量",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "12月免费窗口只剩1天多且为专用模型；新账号免费量官网口径有50M与1M冲突。",
+   "value": "12月不限量免费，之后$0.05/百万输入Token",
+   "difficulty": "简单，注册建Key",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止（官方未给时区）",
+   "url": "https://scaledown.ai/#pricing",
+   "summary": "Compress/Summarize/Extract/Classify/Tool Calling五款专用模型，非通用聊天。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限时"
+   ],
+   "pros": "月底前不限量，适合批量摘要抽取分类。",
+   "cons": "专用模型用途窄；新账号免费量口径冲突以控制台为准。"
+  },
+  {
+   "title": "模力方舟：每天100次免费模型调用",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "国内直连、Gitee登录、每日100次；精选模型共用次数，重度不够。",
+   "value": "每日100次免费调用",
+   "difficulty": "Gitee账号登录",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止，每日重置",
+   "url": "https://moark.ai/docs/getting-started",
+   "summary": "100+开源模型，OpenAI兼容；须用免费体验令牌，普通令牌走付费余额。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "国内直连、按次计费长对话更值。",
+   "cons": "全模型共用100次；免费体验性质可能调整。"
   },
   {
    "title": "AOMEI 圣诞限免：21 套正版软件免费领",
@@ -745,6 +725,25 @@
    "cons": "需大学邮箱或学生包验证；在读期间有效。"
   },
   {
+   "title": "腾讯云云+校园学生专享服务器",
+   "category": "学生优惠",
+   "rating": 4,
+   "rating_reason": "大陆学生认证直达，学生价适合建站练手",
+   "value": "轻量/CVM学生专享价三选一",
+   "difficulty": "简单，学生认证后购买",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "2026版在售，以页面为准",
+   "url": "https://cloud.tencent.com/act/pro/campus2026",
+   "summary": "具体价格登录后显示，限购规则见页面。",
+   "tags": [
+    "学生",
+    "VPS"
+   ],
+   "pros": "大陆学生认证直达，学生价建站练手。",
+   "cons": "需付费购买；具体价格与限购以页面为准。"
+  },
+  {
    "title": "Notion教育版免费Plus",
    "category": "学生优惠",
    "rating": 4,
@@ -783,26 +782,6 @@
    ],
    "pros": "专业版加FigJam与AI工具免费。",
    "cons": "需验证学生身份；一次有效2年需续。"
-  },
-  {
-   "title": "Proton VPN免费版不限流量",
-   "category": "代理机场",
-   "rating": 4,
-   "rating_reason": "正规大厂免费不限流量无广告，大陆直连不保证",
-   "value": "不限流量1台设备，10国随机服务器",
-   "difficulty": "简单，免费注册",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费",
-   "url": "https://protonvpn.com/free-vpn",
-   "summary": "大陆直连可用性需实测，不承诺稳定。",
-   "tags": [
-    "代理",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "正规大厂免费不限流量、无广告。",
-   "cons": "仅1台设备随机服务器；大陆直连不保证。"
   },
   {
    "title": "小红书 Dots API：dots3-note-prev 免费体验",
@@ -938,6 +917,26 @@
    ],
    "pros": "36元用一年国内服务器。",
    "cons": "V0新客限1台、每日限量；续费395.28元/年。"
+  },
+  {
+   "title": "阿里云轻量应用服务器：2核2G 38元/年秒杀",
+   "category": "VPS云服",
+   "rating": 4,
+   "rating_reason": "200M峰值不限流量，纯新用户38元一年",
+   "value": "2核2G/200M峰值/40G/不限流量，38元/年",
+   "difficulty": "中等，纯新用户每日10点15点秒杀",
+   "need_card": false,
+   "deadline": "2026-12-30T23:59:59+08:00",
+   "deadline_text": "12月30日24:00截止",
+   "url": "https://www.aliyun.com/product/swas",
+   "summary": "抢不到68元直购同配置；次年约459元不锁价。",
+   "tags": [
+    "VPS",
+    "限时",
+    "新人"
+   ],
+   "pros": "带宽峰值高、不限流量。",
+   "cons": "纯新用户限1台；200M为峰值共享非保底。"
   },
   {
    "title": "CLōD：每日免费50次文本+5图+3视频",
