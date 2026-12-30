@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 07:50",
+ "updated_at": "2026-12-30 13:55",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -123,66 +123,6 @@
    "cons": "额度量级与稳定性不及主力通道，规则以当日为准。"
   },
   {
-   "title": "Replit：免费 2 个月 Pro",
-   "category": "软件工具",
-   "rating": 3,
-   "rating_reason": "Pro 两个月价值实在；门槛在需公司域名邮箱，个人邮箱大概率不符合。",
-   "value": "Replit Pro 免费 2 个月",
-   "difficulty": "需公司域名邮箱",
-   "need_card": false,
-   "deadline": "2027-01-01T15:59:59+08:00",
-   "deadline_text": "1月1日 15:59 截止",
-   "url": "https://replit.com/holiday-promo-2026",
-   "summary": "假期促销，资格与兑换方式以官方页面为准。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "Pro"
-   ],
-   "pros": "Pro免费2个月，云端写代码部署方便。",
-   "cons": "需公司域名邮箱，个人邮箱大概率不符合资格。"
-  },
-  {
-   "title": "WonderFox 圣诞限免：1 年授权",
-   "category": "软件工具",
-   "rating": 3,
-   "rating_reason": "正版1年授权免费领；工具偏小众，激活期限短。",
-   "value": "1 年授权（限免）",
-   "difficulty": "下载后限时激活",
-   "need_card": false,
-   "deadline": "2027-01-04T23:59:59+08:00",
-   "deadline_text": "1月4日前激活",
-   "url": "https://www.wonderfoxrecovery.com/christmas/?wcm2612",
-   "summary": "圣诞限免活动，须在期限前完成激活，逾期失效。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "正版1年授权免费领。",
-   "cons": "工具偏小众；须在1月4日前激活，逾期失效。"
-  },
-  {
-   "title": "智谱 GLM Coding Plan：7 天体验卡 2000 积分",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "编程模型体验卡可白嫖一周；积分量与时长有限，属尝鲜。",
-   "value": "7 天体验卡，2000 积分",
-   "difficulty": "注册领取体验卡",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "截止未公布",
-   "url": "https://z.ai/landing-page/coding-plan/trial-card/F",
-   "summary": "GLM 编程套餐体验卡，领取与使用规则以官方页面为准。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "体验卡"
-   ],
-   "pros": "编程模型白嫖一周，尝鲜成本低。",
-   "cons": "仅7天2000积分，量与时长都有限。"
-  },
-  {
    "title": "华为云码道学生认证送 4000 积分",
    "category": "学生优惠",
    "rating": 4,
@@ -262,6 +202,106 @@
    "cons": "须学校邮箱；非合格院校要审核，中国院校资格未确认。"
   },
   {
+   "title": "Adaption：新账号送1000积分（约$1000）",
+   "category": "AI额度",
+   "rating": 5,
+   "rating_reason": "官方12月29日宣布新年送1000积分、免绑卡，12月30日已有实测到账；免费版不可商用。",
+   "value": "1000积分，1积分约$1",
+   "difficulty": "简单，Google或邮箱注册",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止",
+   "url": "https://www.adaptionlabs.ai/",
+   "summary": "可用于数据集、模型后训练与DeepSeek/Qwen/GLM等开源模型推理；免费版导出公开、不可商用。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "新人"
+   ],
+   "pros": "额度面额大、免绑卡，可跑推理与训练。",
+   "cons": "免费版不可商用、导出默认公开；beta产品规则可能变。"
+  },
+  {
+   "title": "CodeRabbit个人开发者：每月免费$50额度",
+   "category": "软件工具",
+   "rating": 5,
+   "rating_reason": "官方文档核实每月50 Carrot、免绑卡无试用倒计时，个人GitHub即可。",
+   "value": "每月50 Carrot credits（$50）",
+   "difficulty": "简单，个人GitHub安装",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期档，未公布结束日",
+   "url": "https://docs.coderabbit.ai/management/plans",
+   "summary": "PR/IDE/CLI审查、Verify、Deep Scan、Coding Agent共用同一额度；未用完月底清零。",
+   "tags": [
+    "软件工具",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "每月都有、不用绑卡，适合个人仓库审查。",
+   "cons": "仅1名开发者，组织账号不参加；额度不结转。"
+  },
+  {
+   "title": "顺德算力券：个人可申5000万词元",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "顺德区政府官方发布个人5000万词元；扣一星因属地资格与材料口径未完全明示。",
+   "value": "个人5000万词元，总量3万亿先领先得",
+   "difficulty": "中等，填表审核+近7天用量截图",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止，用完即止",
+   "url": "https://www.shunde.gov.cn/sdqrmzf/qykb/yhyshj/content/post_7367732.html",
+   "summary": "适配通义千问、DeepSeek等主流大模型，审核通过后经i顺德小程序领API接口。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限量"
+   ],
+   "pros": "政府活动、个人额度5000万词元。",
+   "cons": "先领先得；非顺德用户资格未明，材料以表单和审核电话为准。"
+  },
+  {
+   "title": "ScaleDown：12月五款专用模型免费不限量",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "12月免费窗口只剩1天多且为专用模型；新账号免费量官网口径有50M与1M冲突。",
+   "value": "12月不限量免费，之后$0.05/百万输入Token",
+   "difficulty": "简单，注册建Key",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止（官方未给时区）",
+   "url": "https://scaledown.ai/#pricing",
+   "summary": "Compress/Summarize/Extract/Classify/Tool Calling五款专用模型，非通用聊天。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限时"
+   ],
+   "pros": "月底前不限量，适合批量摘要抽取分类。",
+   "cons": "专用模型用途窄；新账号免费量口径冲突以控制台为准。"
+  },
+  {
+   "title": "Steel Launch：一次性$30云浏览器额度",
+   "category": "软件工具",
+   "rating": 3,
+   "rating_reason": "官方定价页核实$30免绑卡90天；代理验证码等功能需另充$10验证。",
+   "value": "$30一次性额度，约300浏览器小时",
+   "difficulty": "简单，注册领取",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期档，额度到账后90天有效",
+   "url": "https://steel.dev/docs/platform/pricing",
+   "summary": "云浏览器给AI Agent用，10并发、单会话最长1小时；余额为0后停用不自动扣费。",
+   "tags": [
+    "软件工具",
+    "免绑卡",
+    "新人"
+   ],
+   "pros": "免绑卡、额度够跑约300小时浏览器。",
+   "cons": "代理/验证码/Stealth需充$10付费额度验证；90天过期。"
+  },
+  {
    "title": "模力方舟：每天100次免费模型调用",
    "category": "AI额度",
    "rating": 3,
@@ -280,26 +320,6 @@
    ],
    "pros": "国内直连、按次计费长对话更值。",
    "cons": "全模型共用100次；免费体验性质可能调整。"
-  },
-  {
-   "title": "60db：每月3000积分语音免费档",
-   "category": "视频设计",
-   "rating": 3,
-   "rating_reason": "免绑卡每月续发，约120分钟转写；量小且仅个人测试。",
-   "value": "每月3000积分",
-   "difficulty": "注册拿Key，简单",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费档，每月重置",
-   "url": "https://60db.ai/",
-   "summary": "约3000字配音或120分钟转写；免费档仅个人/测试，商用需付费档。",
-   "tags": [
-    "视频设计",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "转写配音一个积分池，适合视频粗剪验证。",
-   "cons": "额度量小、不结转；不可商用。"
   },
   {
    "title": "AOMEI 圣诞限免：21 套正版软件免费领",
@@ -978,26 +998,6 @@
    ],
    "pros": "30天窗口长、国内平台好领。",
    "cons": "每日限量要抢、不能导出API。"
-  },
-  {
-   "title": "ZCode新用户：5天每天800万Token",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "5天合计约4000万，适合集中写代码那周开",
-   "value": "每天800万Token，连发5天",
-   "difficulty": "简单，下载客户端连BigModel",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "新用户一次性，首次使用起5天",
-   "url": "https://zcode.z.ai/en/changelog?page=3",
-   "summary": "分模型分桶不累积，仅ZCode客户端内用。",
-   "tags": [
-    "AI额度",
-    "新人",
-    "限时"
-   ],
-   "pros": "量大、国内直连。",
-   "cons": "只有5天、别提前开空转。"
   }
  ]
 }
