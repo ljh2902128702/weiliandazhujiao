@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 01:55",
+ "updated_at": "2026-12-31 07:50",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -20,6 +20,46 @@
    ],
    "pros": "每日1亿Token免费、已实测可用，量大管饱。",
    "cons": "12月31日活动结束；融合模型偶尔限流需重试。"
+  },
+  {
+   "title": "微信AI小程序成长计划二期：10亿混元Token+10万张生图",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方文档核实10亿Token+10万张生图、6个月有效；扣一星因仅限小程序与云开发服务端、不能当通用API。",
+   "value": "10亿混元Token+10万张AI生图+6个月云开发个人版",
+   "difficulty": "需注册小程序并报名成长计划",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止报名",
+   "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
+   "summary": "个人主体可参与；AI资源包仅限微信小程序和云函数中使用，外部反代会被治理。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "小程序"
+   ],
+   "pros": "额度量级极大，个人可领，6个月有效。",
+   "cons": "只能在小程序/云开发内用，不是通用API额度；今天截止报名。"
+  },
+  {
+   "title": "硅基流动实名领16元通用代金券（老用户可领）",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方公告核实实名即领16元券、180天有效；金额小且需实名，今天最后一天。",
+   "value": "16元全平台通用代金券，180天有效",
+   "difficulty": "实名认证后手动领取",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止",
+   "url": "https://siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+   "summary": "入口：活动中心→认证专享礼手动领取；可用于API调用、批量推理、微调，含Pro模型。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "需实名"
+   ],
+   "pros": "老用户也能领，券180天有效。",
+   "cons": "只有16元；需实名，今天不领就没了。"
   },
   {
    "title": "Keenable 搜索 API：每月 10 万次免费请求",
@@ -143,26 +183,6 @@
    "cons": "每日限量要抢；须完成专家授权与有效对话。"
   },
   {
-   "title": "腾讯 EdgeOne Makers 免费版：每月50万模型Token+建站配额",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "腾讯官方文档核实免费版配额；Token量不大，但建站/函数配额打包实用。",
-   "value": "每月50万内置模型Token，40项目/500次构建/月",
-   "difficulty": "简单，开通Makers免费版",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "免费版当前生效，商业化后配额可能调整",
-   "url": "https://edgeone.ai/zh/document/211893332490612736",
-   "summary": "内置模型额度全项目共享；另含边缘/云函数、KV 1GB等免费配额。",
-   "tags": [
-    "AI额度",
-    "软件工具",
-    "长期有效"
-   ],
-   "pros": "模型+建站+函数一包免费，适合小站。",
-   "cons": "每月50万Token量级小；商业化后配额可能变。"
-  },
-  {
    "title": "中国电信 AI STORE 星辰体验月：万亿Token共享池免费至12月31日24:00",
    "category": "AI额度",
    "rating": 4,
@@ -203,26 +223,6 @@
    "cons": "窗口短；积分结转口径未公布。"
   },
   {
-   "title": "Experiential Labs Free：每日100万Token（需绑卡验证）",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "每日1M共享、含GPT-6 Luna与DeepSeek Flash；扣分因须绑卡验证、超量转付费。",
-   "value": "每日1M Token共享核心模型",
-   "difficulty": "注册+绑卡验证",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "长期Free档，未公布截止",
-   "url": "https://experientiallabs.ai/pricing",
-   "summary": "10 RPM、每模型250K TPM；官方明示绑卡验证后启用，超免费量按价扣credits。",
-   "tags": [
-    "AI额度",
-    "需绑卡",
-    "长期有效"
-   ],
-   "pros": "每日都有、模型不差，OpenAI兼容。",
-   "cons": "必须绑卡验证；务必设预算防超量扣费。"
-  },
-  {
    "title": "Pinecone Starter：嵌入Token双倍至12月31日",
    "category": "AI额度",
    "rating": 3,
@@ -243,24 +243,24 @@
    "cons": "仅嵌入非聊天；双倍今天结束。"
   },
   {
-   "title": "Plivo新号送$10语音AI额度免绑卡",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方定价页明示$10免绑卡；金额小且偏语音通信。",
-   "value": "$10免费额度",
-   "difficulty": "简单，注册新号",
+   "title": "WonderFox圣诞限免：5款软件各送1年授权",
+   "category": "软件工具",
+   "rating": 4,
+   "rating_reason": "官方活动页核实5款1年授权免费、邮箱领码；扣一星因须1月4日前激活、无技术支持。",
+   "value": "5款Windows软件各1年授权",
+   "difficulty": "简单，邮箱领码",
    "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止与有效期",
-   "url": "https://plivo.com/pricing",
-   "summary": "可用于语音Agent、TTS、STT等，敏感资料勿传第三方语音接口。",
+   "deadline": "2027-01-04T23:59:59+08:00",
+   "deadline_text": "1月4日前激活",
+   "url": "https://videoconverterfactory.com/christmas",
+   "summary": "含HD Video Converter Factory Pro、DVD Ripper Pro、RecoveryFox AI及两款水印工具，授权期内免费更新。",
    "tags": [
-    "AI额度",
-    "语音",
+    "软件工具",
+    "限时",
     "免绑卡"
    ],
-   "pros": "免绑卡直接试语音AI。",
-   "cons": "只有$10，有效期未公布。"
+   "pros": "正版1年授权，视频转换与数据恢复实用。",
+   "cons": "须1月4日前激活；不含技术支持。"
   },
   {
    "title": "Glary Utilities Pro一年授权免费领至1月8日",
@@ -421,26 +421,6 @@
    ],
    "pros": "月底前不限量，适合批量摘要抽取分类。",
    "cons": "专用模型用途窄；新账号免费量口径冲突以控制台为准。"
-  },
-  {
-   "title": "模力方舟：每天100次免费模型调用",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "国内直连、Gitee登录、每日100次；精选模型共用次数，重度不够。",
-   "value": "每日100次免费调用",
-   "difficulty": "Gitee账号登录",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，每日重置",
-   "url": "https://moark.ai/docs/getting-started",
-   "summary": "100+开源模型，OpenAI兼容；须用免费体验令牌，普通令牌走付费余额。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "国内直连、按次计费长对话更值。",
-   "cons": "全模型共用100次；免费体验性质可能调整。"
   },
   {
    "title": "AOMEI 圣诞限免：21 套正版软件免费领",
@@ -1003,6 +983,26 @@
    ],
    "pros": "30天窗口长、国内平台好领。",
    "cons": "每日限量要抢、不能导出API。"
+  },
+  {
+   "title": "Kiro Free：每月50积分免费编程Agent",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "AWS旗下Kiro官方定价Free档每月50积分；量不大但长期免费、免绑卡。",
+   "value": "每月50 credits",
+   "difficulty": "简单，Google/GitHub/AWS Builder ID登录",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期Free档",
+   "url": "https://kiro.dev/pricing",
+   "summary": "首次升级Pro当月剩余免费并送500试用积分；Free档无超量付费。",
+   "tags": [
+    "AI额度",
+    "长期有效",
+    "免绑卡"
+   ],
+   "pros": "官方编程Agent长期免费档。",
+   "cons": "每月50积分量级小。"
   }
  ]
 }
