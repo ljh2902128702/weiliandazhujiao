@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 19:45",
+ "updated_at": "2026-12-31 01:55",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
@@ -163,23 +163,124 @@
    "cons": "每月50万Token量级小；商业化后配额可能变。"
   },
   {
-   "title": "华为云码道学生认证送 4000 积分",
-   "category": "学生优惠",
+   "title": "中国电信 AI STORE 星辰体验月：万亿Token共享池免费至12月31日24:00",
+   "category": "AI额度",
    "rating": 4,
-   "rating_reason": "在校生身份即可领4000积分、发放后90天有效；扣一星因需等审核且12月31日零点截止。",
-   "value": "4000 积分，发放后 90 天有效",
-   "difficulty": "需学生认证",
+   "rating_reason": "三款星辰模型共享超1万亿Token、今天最后一天；扣一星因需有效Key、无Key通常需1元开通且共享池限流。",
+   "value": "三款-Free模型共享超1万亿Token",
+   "difficulty": "需天翼智能推理有效Key，无Key或需1元额度包",
    "need_card": false,
-   "deadline": "2026-12-31T00:00:00+08:00",
-   "deadline_text": "12月31日 00:00 截止",
-   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0003.html",
-   "summary": "学生认证审核通过后，到码道控制台活动福利处手动领取。",
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日 24:00截止",
+   "url": "https://aistore.sh.189.cn/",
+   "summary": "Xing4.1-Preview-Free等三款模型免费调用，共享池先到先得、高峰限流。",
    "tags": [
-    "学生",
-    "限时"
+    "AI额度",
+    "限时",
+    "共享池"
    ],
-   "pros": "在校生可领4000积分，发放后90天有效。",
-   "cons": "12月31日零点截止；审核通过后还需手动领取。"
+   "pros": "国内直连、共享池量大，今天内可直接调。",
+   "cons": "需有效Key；共享池不保证单人量与性能。"
+  },
+  {
+   "title": "Firecrawl Free假期翻倍：2000积分至1月1日",
+   "category": "软件工具",
+   "rating": 4,
+   "rating_reason": "官方X确认Free档翻倍至2000积分、搜索抓取20次/分；窗口只到1月1日。",
+   "value": "2000 Free积分，20 req/min搜索抓取",
+   "difficulty": "简单，注册Free档自动生效",
+   "need_card": false,
+   "deadline": "2027-01-01T23:59:59+08:00",
+   "deadline_text": "1月1日截止（官方未给时区）",
+   "url": "https://firecrawl.dev/pricing",
+   "summary": "另含crawl/batch/sandbox 4 req/min、4并发浏览器，假期后恢复原限额。",
+   "tags": [
+    "软件工具",
+    "限时",
+    "免绑卡"
+   ],
+   "pros": "抓取搜索额度翻倍，适合假期批量调研。",
+   "cons": "窗口短；积分结转口径未公布。"
+  },
+  {
+   "title": "Experiential Labs Free：每日100万Token（需绑卡验证）",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "每日1M共享、含GPT-6 Luna与DeepSeek Flash；扣分因须绑卡验证、超量转付费。",
+   "value": "每日1M Token共享核心模型",
+   "difficulty": "注册+绑卡验证",
+   "need_card": true,
+   "deadline": null,
+   "deadline_text": "长期Free档，未公布截止",
+   "url": "https://experientiallabs.ai/pricing",
+   "summary": "10 RPM、每模型250K TPM；官方明示绑卡验证后启用，超免费量按价扣credits。",
+   "tags": [
+    "AI额度",
+    "需绑卡",
+    "长期有效"
+   ],
+   "pros": "每日都有、模型不差，OpenAI兼容。",
+   "cons": "必须绑卡验证；务必设预算防超量扣费。"
+  },
+  {
+   "title": "Pinecone Starter：嵌入Token双倍至12月31日",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方文档核实Starter每模型每月1000万嵌入Token、今天最后一天双倍；用途偏向量检索。",
+   "value": "每模型每月1000万嵌入Token",
+   "difficulty": "简单，注册Starter免费档",
+   "need_card": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "deadline_text": "12月31日截止，1月1日恢复500万",
+   "url": "https://docs.pinecone.io/release-notes/2026",
+   "summary": "11月4日至12月31日双倍，Builder为2000万；重排额度与限速不变。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "免绑卡"
+   ],
+   "pros": "做RAG嵌入零成本，额度按模型分别给。",
+   "cons": "仅嵌入非聊天；双倍今天结束。"
+  },
+  {
+   "title": "Plivo新号送$10语音AI额度免绑卡",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方定价页明示$10免绑卡；金额小且偏语音通信。",
+   "value": "$10免费额度",
+   "difficulty": "简单，注册新号",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方未公布截止与有效期",
+   "url": "https://plivo.com/pricing",
+   "summary": "可用于语音Agent、TTS、STT等，敏感资料勿传第三方语音接口。",
+   "tags": [
+    "AI额度",
+    "语音",
+    "免绑卡"
+   ],
+   "pros": "免绑卡直接试语音AI。",
+   "cons": "只有$10，有效期未公布。"
+  },
+  {
+   "title": "Glary Utilities Pro一年授权免费领至1月8日",
+   "category": "软件工具",
+   "rating": 3,
+   "rating_reason": "官方页核实一年Pro免费；Windows清理工具、非商用。",
+   "value": "1年Pro授权（标价约$39.95/年）",
+   "difficulty": "简单，邮箱领取激活",
+   "need_card": false,
+   "deadline": "2027-01-08T23:59:59+08:00",
+   "deadline_text": "1月8日截止（纽约时间）",
+   "url": "https://glarysoft.com/giveaway/index_gu_aomeitech",
+   "summary": "Windows系统清理维护工具，免费授权非商用、含小版本更新。",
+   "tags": [
+    "软件工具",
+    "限免",
+    "免绑卡"
+   ],
+   "pros": "正版一年，清理维护够用。",
+   "cons": "仅Windows、非商用，无技术支持。"
   },
   {
    "title": "Sybil：全部开放模型免费至1月2日01:00",
@@ -542,26 +643,6 @@
    "cons": "超额按量计费；绑卡要求以注册页为准。"
   },
   {
-   "title": "VideoProc圣诞倒数日历：26款软件免费授权",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "一页领26款，多款终身授权",
-   "value": "26款合计标价约$1340",
-   "difficulty": "简单，逐款填邮箱收注册码",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未标截止，限量先到先得",
-   "url": "https://videoproc.com/campaign/adventscalender.htm",
-   "summary": "授权形态不一，领前看清；只从官网下载。",
-   "tags": [
-    "软件工具",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "一页领26款授权，多款为终身版。",
-   "cons": "授权形态不一需逐款看清；限量先到先得。"
-  },
-  {
    "title": "阿里云 ECS 新用户免费试用3个月（个人300元额度）",
    "category": "VPS云服",
    "rating": 5,
@@ -784,44 +865,6 @@
    "cons": "需验证学生身份；一次有效2年需续。"
   },
   {
-   "title": "小红书 Dots API：dots3-note-prev 免费体验",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "免费体验、截止未公布，先用先得",
-   "value": "免费体验（标价输入0.14/输出0.28美元/百万Token）",
-   "difficulty": "注册建Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止",
-   "url": "https://dots.ai/platform/docs",
-   "summary": "恢复收费前提前告知，适合尝鲜。",
-   "tags": [
-    "AI额度",
-    "限时"
-   ],
-   "pros": "当前免费、国内平台好上手。",
-   "cons": "截止未公布，随时恢复收费。"
-  },
-  {
-   "title": "蚂蚁数科 DTMaaS：新客免费1000 Credit",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方定价页核实¥0新客版，约2000次对话",
-   "value": "1000 Credit，约2000次对话/48张高清图/10秒视频",
-   "difficulty": "支付宝扫码登录，新客限1次",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止与有效期",
-   "url": "https://maas.antdigital.com/",
-   "summary": "认准Token Plan专属Key，别用按量付费Key。",
-   "tags": [
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "蚂蚁旗下平台、一个Key调多家模型。",
-   "cons": "有效期未公布，额度消耗较快。"
-  },
-  {
    "title": "OpenRouter Inworld：三款语音模型免费至12月31日",
    "category": "AI额度",
    "rating": 4,
@@ -859,24 +902,6 @@
    ],
    "pros": "官方免费视频额度，做内容能试。",
    "cons": "大陆可用性未确认。"
-  },
-  {
-   "title": "智谱开放平台：新用户资源包2000万Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "实名后到账2000万，Flash系列另有免费",
-   "value": "2000万Token（分模型定向，有效期约3个月）",
-   "difficulty": "手机号注册+实名认证",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新人权益，以控制台为准",
-   "url": "https://bigmodel.cn/",
-   "summary": "构成以资源包页显示为准。",
-   "tags": [
-    "AI额度"
-   ],
-   "pros": "量大、国内直连。",
-   "cons": "分模型定向、需实名。"
   },
   {
    "title": "Google Gemini 3.8 Flash：介绍价12月31日结束，1月1日起翻倍",
@@ -917,26 +942,6 @@
    ],
    "pros": "36元用一年国内服务器。",
    "cons": "V0新客限1台、每日限量；续费395.28元/年。"
-  },
-  {
-   "title": "阿里云轻量应用服务器：2核2G 38元/年秒杀",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "200M峰值不限流量，纯新用户38元一年",
-   "value": "2核2G/200M峰值/40G/不限流量，38元/年",
-   "difficulty": "中等，纯新用户每日10点15点秒杀",
-   "need_card": false,
-   "deadline": "2026-12-30T23:59:59+08:00",
-   "deadline_text": "12月30日24:00截止",
-   "url": "https://www.aliyun.com/product/swas",
-   "summary": "抢不到68元直购同配置；次年约459元不锁价。",
-   "tags": [
-    "VPS",
-    "限时",
-    "新人"
-   ],
-   "pros": "带宽峰值高、不限流量。",
-   "cons": "纯新用户限1台；200M为峰值共享非保底。"
   },
   {
    "title": "CLōD：每日免费50次文本+5图+3视频",
