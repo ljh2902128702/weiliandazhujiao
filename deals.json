@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 19:46",
+ "updated_at": "2027-01-01 01:55",
  "items": [
   {
    "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -21,6 +21,144 @@
    ],
    "pros": "额度大、官方活动、今晚就能抢。",
    "cons": "限量抢完即止，只能在ZCode内用、窗口约3天半。"
+  },
+  {
+   "title": "浔梦AI元旦每日2000万Token免费至1月3日",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方活动页核实每日免费池与截止，免签到。",
+   "value": "每日2000万Token（分模型）",
+   "difficulty": "注册登录直接用，每日签到另领",
+   "need_card": false,
+   "deadline": "2027-01-03T23:59:59+08:00",
+   "deadline_text": "2027年1月3日23:59前（北京时间）",
+   "url": "https://ai.bash.wang/activity",
+   "summary": "每日免费池2000万：DeepSeek 600万、Nemotron三款1000万、HY4 300万、GLM等100万，0点重置不结转；签到另领约507万/天。充值赠礼需付费，不必为赠礼充值。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "免绑卡"
+   ],
+   "pros": "额度大、今天就能用、免签到领每日池。",
+   "cons": "第三方平台，模型与额度以账户记录为准，私人信息勿送。"
+  },
+  {
+   "title": "Perplexity付费用户10万假期积分至1月2日PT",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "CEO官方X核实，付费用户自动到账类。",
+   "value": "100,000积分",
+   "difficulty": "需Perplexity付费计划+Mac/Windows App或CLI",
+   "need_card": false,
+   "deadline": "2027-01-03T15:59:59+08:00",
+   "deadline_text": "1月2日23:59 PT前（北京时间1月3日15:59）",
+   "url": "https://x.com/AravSrinivas/status/2136138812992725162",
+   "summary": "给Perplexity Mac App与CLI付费用户的假期积分，临近截止优先用。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "付费门槛"
+   ],
+   "pros": "额度大、不用抢。",
+   "cons": "没付费计划领不了，窗口只剩约2天。"
+  },
+  {
+   "title": "Claude付费计划用量半扣至1月3日PT",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方支持页核实2倍用量窗口。",
+   "value": "用量按一半计（等效2倍）",
+   "difficulty": "需Pro/Max/Ultra/Team等付费计划",
+   "need_card": false,
+   "deadline": "2027-01-04T08:00:00+08:00",
+   "deadline_text": "1月3日16:00 PT前（北京时间1月4日08:00）",
+   "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+   "summary": "12月21日至1月3日PT，付费计划5小时与周限额用量半扣，自动生效；免费计划不含，API不含。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "付费门槛"
+   ],
+   "pros": "官方活动、自动生效。",
+   "cons": "付费门槛，账号须12月21日10:00 PT前创建等条件。"
+  },
+  {
+   "title": "Inferaft每日1000万DeepSeek Token至1月8日",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方llms.txt核实每日10M、前2.5万工作区。",
+   "value": "每日1000万Token",
+   "difficulty": "Google登录建Key，免绑卡",
+   "need_card": false,
+   "deadline": "2027-01-09T07:59:59+08:00",
+   "deadline_text": "1月8日23:59 UTC前（北京时间1月9日07:59）",
+   "url": "https://inferaft.com/pricing",
+   "summary": "无计划无卡可用DeepSeek V4.1 Flash每日最高1000万Token（输入+输出，UTC 0点重置，5小时上限400万），前25000个工作区，名额与容量为准。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "限量",
+    "免绑卡"
+   ],
+   "pros": "每日额度大、适合编程Agent备胎。",
+   "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
+  },
+  {
+   "title": "ScaleDown新账号送5000万Token免绑卡",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方定价页核实50M免费免绑卡。",
+   "value": "5000万Token",
+   "difficulty": "注册建API Key",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期新号福利（官方页未写截止）",
+   "url": "https://scaledown.ai/pricing",
+   "summary": "四款压缩/摘要/抽取/分类模型共用，API定价$0.05/百万Token，新号先送50M。",
+   "tags": [
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "免绑卡、额度明确。",
+   "cons": "是上下文压缩类专用模型，不是通用聊天大模型。"
+  },
+  {
+   "title": "Fish Audio s3-pro-free免费TTS至公平使用限额",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方文档核实s3-pro-free为$0。",
+   "value": "免费TTS（公平使用）",
+   "difficulty": "注册API后model填s3-pro-free",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "官方文档未写截止",
+   "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+   "summary": "与付费s3-pro同模型，免费档$0、公平使用限额，适合测试与配音原型。",
+   "tags": [
+    "AI额度",
+    "语音"
+   ],
+   "pros": "真免费、适合视频配音试用。",
+   "cons": "限额未公布数字，商用与声音权利看条款。"
+  },
+  {
+   "title": "微信小程序成长计划三期：10亿文本+14亿视频Token",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "腾讯云开发官方文档核实三期额度表。",
+   "value": "10亿文本+10万生图+14亿视频Token",
+   "difficulty": "需微信小程序账号报名，视频额度单独领",
+   "need_card": false,
+   "deadline": "2027-06-30T23:59:59+08:00",
+   "deadline_text": "2027年6月30日前报名，资源包申请成功起6个月",
+   "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+   "summary": "三期2027-01-01至06-30，一个小程序账号只能参加一次；仅限小程序基础库、云函数/云托管、云开发控制台三类来源，单次输入超50k触发风控。",
+   "tags": [
+    "AI额度",
+    "学生/开发者"
+   ],
+   "pros": "额度巨大、官方正规。",
+   "cons": "不是通用API，没小程序或非允许来源用不了，违规会治理。"
   },
   {
    "title": "Devin绑付费ChatGPT送$200云额度：1月3日前兑换",
@@ -61,44 +199,6 @@
    ],
    "pros": "码公开、能覆盖一个月小应用+数据库。",
    "cons": "须绑支付方式，超额会扣费，记得删付费服务。"
-  },
-  {
-   "title": "Vovsoft HTTP Requester限免至1月3日",
-   "category": "软件限免",
-   "rating": 3,
-   "rating_reason": "官方限免页核实$19工具100%免费。",
-   "value": "$19终身授权",
-   "difficulty": "下载安装激活",
-   "need_card": false,
-   "deadline": "2027-01-03T23:59:59+08:00",
-   "deadline_text": "2027年1月3日前领取",
-   "url": "https://vovsoft.com/giveaway/free-http-requester-2026",
-   "summary": "Windows批量HTTP请求工具，终身授权、无免费更新，须活动结束前下载安装。",
-   "tags": [
-    "软件限免",
-    "限时"
-   ],
-   "pros": "真免费终身授权。",
-   "cons": "小众工具，更新可能掉注册。"
-  },
-  {
-   "title": "NetWolf一年授权免费领100份至1月16日",
-   "category": "软件限免",
-   "rating": 3,
-   "rating_reason": "官方页核实前100份一年授权。",
-   "value": "一年授权（原价£9.99/年）",
-   "difficulty": "注册验证邮箱抢名额",
-   "need_card": false,
-   "deadline": "2027-01-16T17:13:47+08:00",
-   "deadline_text": "1月16日17:13 GMT前或领完",
-   "url": "https://digitsflow.co.uk/netwolf/giveaway",
-   "summary": "Mac网络监控/防火墙，可用3台Mac，免费年从领取日起算。",
-   "tags": [
-    "软件限免",
-    "限量"
-   ],
-   "pros": "官方限免、一年期。",
-   "cons": "只有100份且仅Mac。"
   },
   {
    "title": "蚂蚁数科 DTMaaS Token Plan免费版：0元/月",
@@ -199,26 +299,6 @@
    "cons": "注册通常须支付方式验证，90天过期。"
   },
   {
-   "title": "Sakana Code送$10额度前5000账号至1月31日",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方页核实$10、前5000、1个月有效。",
-   "value": "$10 Sakana API额度",
-   "difficulty": "装Sakana Code登录API平台",
-   "need_card": false,
-   "deadline": "2027-01-31T22:59:59+08:00",
-   "deadline_text": "1月31日23:59 JST前（北京时间22:59）",
-   "url": "https://sakana.ai/code/",
-   "summary": "新老账号均可、每号1次，资格由Sakana判定，额度付与后1个月有效。",
-   "tags": [
-    "AI额度",
-    "限量",
-    "限时"
-   ],
-   "pros": "官方活动、门槛低。",
-   "cons": "金额小、限量5000、资格不保证。"
-  },
-  {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
    "category": "AI额度",
    "rating": 5,
@@ -279,25 +359,6 @@
    "cons": "仅一天；限流较紧，预算用完即停。"
   },
   {
-   "title": "商汤SenseNova Token Plan公测免费：¥0/月",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方页称公测期完全免费、Free档¥0/月；具体额度未公开抓取到，限时放量。",
-   "value": "公测期Free档¥0/月（额度以控制台为准）",
-   "difficulty": "注册申请Token Plan资格，据称需大陆手机号实名",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "公测期免费，官方未公布结束日",
-   "url": "https://platform.sensenova.cn/token-plan",
-   "summary": "SenseNova模型OpenAI兼容接口；付费档即将上线，公测免费先占名额。",
-   "tags": [
-    "AI额度",
-    "公测免费"
-   ],
-   "pros": "商汤官方模型公测免费开放。",
-   "cons": "具体免费额度官方未明示；付费档上线后规则可能变。"
-  },
-  {
    "title": "AssemblyAI新号送$50语音AI额度（免绑卡）",
    "category": "AI额度",
    "rating": 4,
@@ -316,46 +377,6 @@
    ],
    "pros": "$50免绑卡，注册即用。",
    "cons": "仅限语音类API；用完需充值续用。"
-  },
-  {
-   "title": "IBM LinuxONE 社区云：免费 120 天 2 核 4G",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "免费120天真服务器、可练Linux与部署；扣一星因人工审核、架构为 s390x 非 x86。",
-   "value": "2 核 4G 服务器，免费 120 天",
-   "difficulty": "申请后人工审核",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "无公布截止",
-   "url": "https://linuxone.cloud.marist.edu/",
-   "summary": "IBM 与 Marist 学院社区云，适合学习与轻量服务，软件兼容性需留意架构。",
-   "tags": [
-    "VPS",
-    "免绑卡",
-    "长期申请"
-   ],
-   "pros": "免费120天真服务器，练Linux与部署够用。",
-   "cons": "人工审核约需等待；s390x架构，部分软件不兼容。"
-  },
-  {
-   "title": "AMD Token Factory：每日免费模型额度",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "多款模型每日免费额度、凌晨重置，可作备选通道；量级与稳定性不及七牛云。",
-   "value": "每日积分额度，00:00 重置",
-   "difficulty": "简单，注册领取",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期有效，每日重置",
-   "url": "https://developer.amd.com.cn/radeon/tokenfactory",
-   "summary": "AMD 中国站免费共享模型 API，领取前核对当日额度规则。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "多款模型每日免费、凌晨重置，可作备选通道。",
-   "cons": "额度量级与稳定性不及主力通道，规则以当日为准。"
   },
   {
    "title": "WorkBuddy×腾讯云轻量：召唤专家免费领1个月云服务器",
@@ -416,26 +437,6 @@
    ],
    "pros": "正版1年授权，视频转换与数据恢复实用。",
    "cons": "须1月4日前激活；不含技术支持。"
-  },
-  {
-   "title": "Glary Utilities Pro一年授权免费领至1月8日",
-   "category": "软件工具",
-   "rating": 3,
-   "rating_reason": "官方页核实一年Pro免费；Windows清理工具、非商用。",
-   "value": "1年Pro授权（标价约$39.95/年）",
-   "difficulty": "简单，邮箱领取激活",
-   "need_card": false,
-   "deadline": "2027-01-08T23:59:59+08:00",
-   "deadline_text": "1月8日截止（纽约时间）",
-   "url": "https://glarysoft.com/giveaway/index_gu_aomeitech",
-   "summary": "Windows系统清理维护工具，免费授权非商用、含小版本更新。",
-   "tags": [
-    "软件工具",
-    "限免",
-    "免绑卡"
-   ],
-   "pros": "正版一年，清理维护够用。",
-   "cons": "仅Windows、非商用，无技术支持。"
   },
   {
    "title": "Sybil：全部开放模型免费至1月2日01:00",
