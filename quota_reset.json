@@ -1,1 +1,17 @@
-{"antigravity": {"active": false, "announced_at": "2026-12-29T05:11:00+08:00", "source": "Varun Mohan (@_mohansolo)", "summary": "再次重置所有 Antigravity 用户的 Gemini 额度，已落地；周刷新时间不变；未提重置卡", "tweet_url": "https://x.com/_mohansolo/status/2137657618319728735"}, "checked_at": "12-31 13:45", "codex": {"active": true, "announced_at": "2026-12-31T12:13:28+08:00", "source": "Tibo (@thsottiaux)", "summary": "新一轮全局重置已排期：Tibo北京时间12月31日12:13称上一轮宣布时已排好下一轮、See you tomorrow（按其太平洋时间12月30日晚发帖，即12月31日太平洋时间）；未给具体时刻与适用套餐，尚未确认落地；未提重置卡", "tweet_url": "https://x.com/thsottiaux/status/2138488687654748540"}}
+{
+  "antigravity": {
+    "active": false,
+    "announced_at": "2026-12-29T05:11:00+08:00",
+    "source": "Varun Mohan (@_mohansolo)",
+    "summary": "再次重置所有 Antigravity 用户的 Gemini 额度，已落地；周刷新时间不变；未提重置卡",
+    "tweet_url": "https://x.com/_mohansolo/status/2137657618319728735"
+  },
+  "checked_at": "12-31 13:46",
+  "codex": {
+    "active": true,
+    "announced_at": "2026-12-31T12:13:28+08:00",
+    "source": "Tibo (@thsottiaux)",
+    "summary": "新一轮重置已预告：Tibo北京时间12月31日12:13发帖称宣布上轮为今年最后一轮时已另行排定一轮，See you tomorrow（其太平洋时间12月30日晚发帖，明日指12月31日太平洋时间，北京时间12月31日16:00至1月1日15:59窗口内，未给具体时点、未提重置卡）",
+    "tweet_url": "https://x.com/thsottiaux/status/2138488687654748540"
+  }
+}
