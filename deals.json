@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-31 07:50",
+ "updated_at": "2026-12-31 13:55",
  "items": [
   {
    "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
    "category": "AI额度",
    "rating": 5,
-   "rating_reason": "每日1亿Token免费、不绑卡、额度用完直接停不扣余额，实测可用。",
+   "rating_reason": "官方页核实已延期至2027-01-31：每日1亿Token免费、不绑卡、额度用完直接停不扣余额，实测可用。",
    "value": "每日 1 亿 Token，00:00 重置",
    "difficulty": "需实名认证",
    "need_card": false,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "12月31日 23:59 截止",
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "deadline_text": "延期至2027年1月31日23:59截止",
    "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "summary": "融合模型池，兼容 OpenAI 与 Anthropic 协议；偶尔限流，稍等重试。",
+   "summary": "融合模型池，兼容 OpenAI 与 Anthropic 协议；原定12月31日截止，官方已延期至2027年1月31日；偶尔限流稍等重试。",
    "tags": [
     "AI额度",
     "免绑卡",
     "限时"
    ],
    "pros": "每日1亿Token免费、已实测可用，量大管饱。",
-   "cons": "12月31日活动结束；融合模型偶尔限流需重试。"
+   "cons": "2027年1月31日活动结束；融合模型偶尔限流需重试。"
   },
   {
    "title": "微信AI小程序成长计划二期：10亿混元Token+10万张生图",
@@ -80,6 +80,65 @@
    ],
    "pros": "每月10万次免费、超量不欠费，长期稳定。",
    "cons": "需注册拿Key；超量后请求会被拒，需控制用量。"
+  },
+  {
+   "title": "FlyRouter元旦免费日：1月1日DeepSeek V4.1 Flash全天免费",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方页核实1月1日全天免费、无需充值；只有一天且站点预算用完会暂停。",
+   "value": "2027年1月1日全天免费调用DeepSeek V4.1 Flash 1214",
+   "difficulty": "登录预约，1月1日当天新建API Key",
+   "need_card": false,
+   "deadline": "2027-01-01T23:59:59+08:00",
+   "deadline_text": "仅1月1日当天（北京时间）",
+   "url": "https://flyrouter.ai/2027",
+   "summary": "并发2、10 RPM、100K TPM；旧Key不合资格，须当天新建；免费预算用完暂停。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "限时"
+   ],
+   "pros": "元旦当天免费跑DeepSeek新版Flash，无需充值。",
+   "cons": "仅一天；限流较紧，预算用完即停。"
+  },
+  {
+   "title": "商汤SenseNova Token Plan公测免费：¥0/月",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方页称公测期完全免费、Free档¥0/月；具体额度未公开抓取到，限时放量。",
+   "value": "公测期Free档¥0/月（额度以控制台为准）",
+   "difficulty": "注册申请Token Plan资格，据称需大陆手机号实名",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "公测期免费，官方未公布结束日",
+   "url": "https://platform.sensenova.cn/token-plan",
+   "summary": "SenseNova模型OpenAI兼容接口；付费档即将上线，公测免费先占名额。",
+   "tags": [
+    "AI额度",
+    "公测免费"
+   ],
+   "pros": "商汤官方模型公测免费开放。",
+   "cons": "具体免费额度官方未明示；付费档上线后规则可能变。"
+  },
+  {
+   "title": "AssemblyAI新号送$50语音AI额度（免绑卡）",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方文档核实新号$50免费额度、免信用卡；扣一星因仅语音类API、非通用大模型。",
+   "value": "$50免费额度",
+   "difficulty": "简单，注册拿API Key",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期新人权益，未公布截止",
+   "url": "https://assemblyai.com/docs/billing-and-pricing",
+   "summary": "语音转文字/TTS等语音AI API；额度用完再绑卡充值，不自动扣费。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "长期有效"
+   ],
+   "pros": "$50免绑卡，注册即用。",
+   "cons": "仅限语音类API；用完需充值续用。"
   },
   {
    "title": "超算互联网 SCNet：新客 1000 万 Token + 0.1 元 1 亿 Token 包",
@@ -463,23 +522,23 @@
    "cons": "12月31日截止，商用前看条款。"
   },
   {
-   "title": "WorkBuddy 混元 Hy4.1 flash 限免",
+   "title": "WorkBuddy三款Flash限免：Hy4.1至1月31日，DeepSeek/GLM至1月14日",
    "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "客户端内每日免费、1M上下文，长文档处理香。",
-   "value": "客户端每日免费额度不扣积分",
+   "rating": 4,
+   "rating_reason": "三款主力Flash模型限免、每日配额；扣一星因仅限WorkBuddy内使用、非通用API。",
+   "value": "Hy4.1 flash免费至1月31日；DeepSeek-V4.1-Flash、GLM-5.3-Flash免费至1月14日，每日赠送配额",
    "difficulty": "下载客户端登录",
    "need_card": false,
    "deadline": "2027-01-31T23:59:59+08:00",
-   "deadline_text": "1月31日截止",
+   "deadline_text": "Hy4.1至1月31日，另两款至1月14日",
    "url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
-   "summary": "免费只限客户端，API单独收费。",
+   "summary": "腾讯12月31日宣布（IT之家等报道，官方模型文档列有三款）：三款Flash限时免费、每日赠送免费配额，客户端/Web可用。",
    "tags": [
     "AI额度",
     "限免"
    ],
-   "pros": "1M上下文处理长文档表格PPT。",
-   "cons": "不含API，每日额度未公布。"
+   "pros": "DeepSeek与GLM新版Flash免费两周，Hy4.1免费一个月。",
+   "cons": "只能在WorkBuddy内用；DeepSeek/GLM两款1月14日结束。"
   },
   {
    "title": "腾讯云 TokenHub 新人免费体验包：每模型100万Token",
@@ -884,46 +943,6 @@
    "cons": "大陆可用性未确认。"
   },
   {
-   "title": "Google Gemini 3.8 Flash：介绍价12月31日结束，1月1日起翻倍",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方介绍价到期涨价预警，年底前用最划算",
-   "value": "输入$0.75/输出$3.75每百万Token，1月1日起$1.50/$7.50",
-   "difficulty": "简单，Gemini API付费档",
-   "need_card": true,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "介绍价至12月31日，1月1日起翻倍",
-   "url": "https://ai.google.dev/gemini-api/docs/pricing",
-   "summary": "缓存输入同步$0.075涨至$0.15；有批量任务赶在年底前跑。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "涨价预警"
-   ],
-   "pros": "年底前半价跑量，1M上下文。",
-   "cons": "1月1日起标准价翻倍；付费档需绑卡。"
-  },
-  {
-   "title": "华为云 Flexus L：2核2G 36元/年新客秒杀",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "国内2核2G一年36元，建站练手极便宜",
-   "value": "2核2G/2M/40G/100G月流量，36元/年，原价395.28元",
-   "difficulty": "中等，V0新客每日0点限量",
-   "need_card": false,
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "deadline_text": "活动至12月31日（社区口径）",
-   "url": "https://activity.huaweicloud.com/1111_promotion/index.html",
-   "summary": "98元档3M/400G月流量性价比更高；续费回原价。",
-   "tags": [
-    "VPS",
-    "限时",
-    "新人"
-   ],
-   "pros": "36元用一年国内服务器。",
-   "cons": "V0新客限1台、每日限量；续费395.28元/年。"
-  },
-  {
    "title": "CLōD：每日免费50次文本+5图+3视频",
    "category": "AI额度",
    "rating": 4,
@@ -983,26 +1002,6 @@
    ],
    "pros": "30天窗口长、国内平台好领。",
    "cons": "每日限量要抢、不能导出API。"
-  },
-  {
-   "title": "Kiro Free：每月50积分免费编程Agent",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "AWS旗下Kiro官方定价Free档每月50积分；量不大但长期免费、免绑卡。",
-   "value": "每月50 credits",
-   "difficulty": "简单，Google/GitHub/AWS Builder ID登录",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期Free档",
-   "url": "https://kiro.dev/pricing",
-   "summary": "首次升级Pro当月剩余免费并送500试用积分；Free档无超量付费。",
-   "tags": [
-    "AI额度",
-    "长期有效",
-    "免绑卡"
-   ],
-   "pros": "官方编程Agent长期免费档。",
-   "cons": "每月50积分量级小。"
   }
  ]
 }
