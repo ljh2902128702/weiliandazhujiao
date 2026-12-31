@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 01:55",
+ "updated_at": "2027-01-01 07:04",
  "items": [
   {
    "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -43,46 +43,6 @@
    "cons": "第三方平台，模型与额度以账户记录为准，私人信息勿送。"
   },
   {
-   "title": "Perplexity付费用户10万假期积分至1月2日PT",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "CEO官方X核实，付费用户自动到账类。",
-   "value": "100,000积分",
-   "difficulty": "需Perplexity付费计划+Mac/Windows App或CLI",
-   "need_card": false,
-   "deadline": "2027-01-03T15:59:59+08:00",
-   "deadline_text": "1月2日23:59 PT前（北京时间1月3日15:59）",
-   "url": "https://x.com/AravSrinivas/status/2136138812992725162",
-   "summary": "给Perplexity Mac App与CLI付费用户的假期积分，临近截止优先用。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "付费门槛"
-   ],
-   "pros": "额度大、不用抢。",
-   "cons": "没付费计划领不了，窗口只剩约2天。"
-  },
-  {
-   "title": "Claude付费计划用量半扣至1月3日PT",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方支持页核实2倍用量窗口。",
-   "value": "用量按一半计（等效2倍）",
-   "difficulty": "需Pro/Max/Ultra/Team等付费计划",
-   "need_card": false,
-   "deadline": "2027-01-04T08:00:00+08:00",
-   "deadline_text": "1月3日16:00 PT前（北京时间1月4日08:00）",
-   "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-   "summary": "12月21日至1月3日PT，付费计划5小时与周限额用量半扣，自动生效；免费计划不含，API不含。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "付费门槛"
-   ],
-   "pros": "官方活动、自动生效。",
-   "cons": "付费门槛，账号须12月21日10:00 PT前创建等条件。"
-  },
-  {
    "title": "Inferaft每日1000万DeepSeek Token至1月8日",
    "category": "AI额度",
    "rating": 4,
@@ -104,6 +64,26 @@
    "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
   },
   {
+   "title": "Quotum每日免费DeepSeek Token：Discord档100万/天",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "官方文档核实：1月1日起额度下调，Discord服务器成员DeepSeek 100万/天、Google/GitHub登录20万/天、邮箱10万/天，免绑卡。",
+   "value": "DeepSeek每日10万-100万Token",
+   "difficulty": "登录领Key，Discord档需入服",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "常驻每日额度，0点UTC重置口径以官方文档为准",
+   "url": "https://quotum.org/docs/free",
+   "summary": "聚合站旧闻1000万/天已过期；官方现行口径见标题，另有Qwen/Inkling小额每日额度。",
+   "tags": [
+    "AI额度",
+    "免绑卡",
+    "每日重置"
+   ],
+   "pros": "每日自动给、免绑卡，可作预筛备选。",
+   "cons": "小平台资质待观察，敏感内容勿放；有代币充值 upsell，不要充值。"
+  },
+  {
    "title": "ScaleDown新账号送5000万Token免绑卡",
    "category": "AI额度",
    "rating": 4,
@@ -121,25 +101,6 @@
    ],
    "pros": "免绑卡、额度明确。",
    "cons": "是上下文压缩类专用模型，不是通用聊天大模型。"
-  },
-  {
-   "title": "Fish Audio s3-pro-free免费TTS至公平使用限额",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方文档核实s3-pro-free为$0。",
-   "value": "免费TTS（公平使用）",
-   "difficulty": "注册API后model填s3-pro-free",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方文档未写截止",
-   "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-   "summary": "与付费s3-pro同模型，免费档$0、公平使用限额，适合测试与配音原型。",
-   "tags": [
-    "AI额度",
-    "语音"
-   ],
-   "pros": "真免费、适合视频配音试用。",
-   "cons": "限额未公布数字，商用与声音权利看条款。"
   },
   {
    "title": "微信小程序成长计划三期：10亿文本+14亿视频Token",
@@ -260,6 +221,26 @@
    "cons": "四项分开领、限开发学习用途。"
   },
   {
+   "title": "Databricks试用送最高$400额度免绑卡",
+   "category": "云额度",
+   "rating": 4,
+   "rating_reason": "官方试用页核实：最高$400额度、开始试用不需信用卡，工作邮箱更易拿满。",
+   "value": "最高$400试用额度",
+   "difficulty": "注册试用，简单",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "常驻试用，试用期以注册页为准",
+   "url": "https://databricks.com/try-databricks",
+   "summary": "完整数据与AI平台试用；官方页面试用期有14天与4周两种口径，注册时看清。",
+   "tags": [
+    "云额度",
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "正规大厂大额试用，免绑卡开始。",
+   "cons": "商业评估定位，试用后付费方式需留意；个人学习另有Free Edition。"
+  },
+  {
    "title": "Azure for Students学生送$100额度免绑卡",
    "category": "学生优惠",
    "rating": 5,
@@ -278,6 +259,26 @@
    ],
    "pros": "学生专属大额、年年可续。",
    "cons": "须学校邮箱验证，额度12个月过期。"
+  },
+  {
+   "title": "Wiro学生最高送$200 AI额度：学校邮箱申请",
+   "category": "学生优惠",
+   "rating": 4,
+   "rating_reason": "官方学生页核实：最高$200、12个月有效、学校邮箱证明，1000+图视频音频语言模型共用一个Key。",
+   "value": "最高$200 Wiro额度/12个月",
+   "difficulty": "学校邮箱申请，审核制",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "常驻申请，额度12个月有效",
+   "url": "https://wiro.ai/student",
+   "summary": "图/视频/音频/3D/语言模型1000+，OpenAI兼容端点llm.wiro.ai/v1，额度全平台通用。",
+   "tags": [
+    "学生优惠",
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "能跑视频模型，适合短视频与游戏素材生成。",
+   "cons": "最高$200为上限、实际发放以审核为准；须学校邮箱。"
   },
   {
    "title": "Google Cloud新客送$300额度90天",
@@ -419,26 +420,6 @@
    "cons": "窗口短；积分结转口径未公布。"
   },
   {
-   "title": "WonderFox圣诞限免：5款软件各送1年授权",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "官方活动页核实5款1年授权免费、邮箱领码；扣一星因须1月4日前激活、无技术支持。",
-   "value": "5款Windows软件各1年授权",
-   "difficulty": "简单，邮箱领码",
-   "need_card": false,
-   "deadline": "2027-01-04T23:59:59+08:00",
-   "deadline_text": "1月4日前激活",
-   "url": "https://videoconverterfactory.com/christmas",
-   "summary": "含HD Video Converter Factory Pro、DVD Ripper Pro、RecoveryFox AI及两款水印工具，授权期内免费更新。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "正版1年授权，视频转换与数据恢复实用。",
-   "cons": "须1月4日前激活；不含技术支持。"
-  },
-  {
    "title": "Sybil：全部开放模型免费至1月2日01:00",
    "category": "AI额度",
    "rating": 4,
@@ -457,6 +438,26 @@
    ],
    "pros": "模型全、免费窗口内不限固定Token数。",
    "cons": "未付费请求可能被存储；到期后无免费计划。"
+  },
+  {
+   "title": "Sakana Code前5000账号送$10额度至1月31日",
+   "category": "AI额度",
+   "rating": 3,
+   "rating_reason": "Sakana官方页核实：$10额度、每账号1次、新老账号均可，先到先得。",
+   "value": "$10 Sakana额度",
+   "difficulty": "装Sakana Code登录API平台账号",
+   "need_card": false,
+   "deadline": "2027-01-31T22:59:59+08:00",
+   "deadline_text": "1月31日23:59日本时间截止（北京时间22:59），前5000账号",
+   "url": "https://sakana.ai/code/",
+   "summary": "开源编码Agent Sakana Code上线活动，额度到账API控制台。",
+   "tags": [
+    "AI额度",
+    "限时",
+    "先到先得"
+   ],
+   "pros": "官方活动、门槛低，适合试新编码模型。",
+   "cons": "额度小、名额限5000，资格判定以官方为准。"
   },
   {
    "title": "Epochal学生额度：$100 API额度",
@@ -539,26 +540,6 @@
    "cons": "先领先得；非顺德用户资格未明，材料以表单和审核电话为准。"
   },
   {
-   "title": "AOMEI 圣诞限免：21 套正版软件免费领",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "21套正版含终身版，录屏远程修图对做视频有用。",
-   "value": "官方标价合计约 $1,212.98",
-   "difficulty": "下载激活",
-   "need_card": false,
-   "deadline": "2027-01-08T23:59:59+08:00",
-   "deadline_text": "1月8日前激活，Snap 17 须12月31日前",
-   "url": "https://winningpc.com/aomei-christmas-carnival-giveaway/",
-   "summary": "免注册免绑卡，下载zip用序号激活，只下载不激活过期失效。",
-   "tags": [
-    "软件工具",
-    "限免",
-    "免绑卡"
-   ],
-   "pros": "21套正版、10套终身版，Snap录屏最实用。",
-   "cons": "须按时激活，挑需要的装别全装。"
-  },
-  {
    "title": "WorkBuddy三款Flash限免：Hy4.1至1月31日，DeepSeek/GLM至1月14日",
    "category": "AI额度",
    "rating": 4,
@@ -576,6 +557,25 @@
    ],
    "pros": "DeepSeek与GLM新版Flash免费两周，Hy4.1免费一个月。",
    "cons": "只能在WorkBuddy内用；DeepSeek/GLM两款1月14日结束。"
+  },
+  {
+   "title": "Fireworks Kimi K3.2 Flash Flex缓存输入免费至1月31日",
+   "category": "AI额度",
+   "rating": 2,
+   "rating_reason": "官方定价文档核实：Kimi K3.2 Flash Flex缓存输入$0至1月31日，仅Flex模式。",
+   "value": "缓存输入Token免费（1月）",
+   "difficulty": "需Fireworks账号并用Flex模式",
+   "need_card": true,
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "deadline_text": "1月31日截止（官方未给时区）",
+   "url": "https://docs.fireworks.ai/serverless/pricing",
+   "summary": "非缓存输入与输出仍按价计费，只适合缓存占比极高的Agent流水线。",
+   "tags": [
+    "AI额度",
+    "限时"
+   ],
+   "pros": "长上下文Agent场景能省缓存成本。",
+   "cons": "其余用量计费、可能扣余额，普通聊天用不上。"
   },
   {
    "title": "阿里云百炼新人免费额度：70+模型各100万Token",
@@ -616,26 +616,6 @@
    ],
    "pros": "200美元额度免绑卡、不过期，转写量大。",
    "cons": "用完转按量付费；语音场景为主，用途较专。"
-  },
-  {
-   "title": "Goodnotes极速版永久特别会员免费领",
-   "category": "软件工具",
-   "rating": 5,
-   "rating_reason": "永久会员非试用，笔记本不限本、PDF不限大小",
-   "value": "永久特别会员（极速版/中国版）",
-   "difficulty": "简单，官方领取页登录领取",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未标截止，权益永久",
-   "url": "https://growth.goodnotes-app.cn/member-claim",
-   "summary": "与国际版数据不互通，资格以领取页为准。",
-   "tags": [
-    "软件工具",
-    "终身版",
-    "免绑卡"
-   ],
-   "pros": "永久会员非试用，笔记本与PDF不限。",
-   "cons": "极速版与国际版数据不互通；资格以领取页为准。"
   },
   {
    "title": "百度千帆新用户免费额度：17个模型各100万Token",
@@ -758,6 +738,25 @@
    ],
    "pros": "长期免费真VPS，另有300美元试用金。",
    "cons": "须信用卡验证且热门区常无货；闲置可能停机。"
+  },
+  {
+   "title": "Vultr新客送$300额度：码FLY300VULTR需绑卡",
+   "category": "云额度",
+   "rating": 3,
+   "rating_reason": "Vultr官方优惠页核实：新客码FLY300VULTR送$300额度，仅限部分产品。",
+   "value": "$300 Vultr额度",
+   "difficulty": "注册时填码，需信用卡或PayPal",
+   "need_card": true,
+   "deadline": null,
+   "deadline_text": "常驻新客活动，官方未公布额度有效期",
+   "url": "https://vultr.com/coupons",
+   "summary": "另有$250/$200档码，每账号限用一个新客优惠，不可叠加。",
+   "tags": [
+    "云额度",
+    "需绑卡"
+   ],
+   "pros": "正规云商大额额度，可开海外服务器。",
+   "cons": "必须绑卡或PayPal，超额会扣费；额度有效期官方未公布。"
   },
   {
    "title": "华为云免费体验：云服务器免费1个月（每日9:30开抢）",
