@@ -1,1002 +1,1004 @@
 {
- "updated_at": "2027-01-01 13:00",
- "items": [
-  {
-   "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "官方X核实：今晚21:00限量开抢，1亿Token，窗口极短。",
-   "value": "1亿 GLM-5.4 Token",
-   "difficulty": "装最新版ZCode应用内弹窗抢",
-   "need_card": false,
-   "deadline": "2027-01-04T09:00:00+08:00",
-   "deadline_text": "12月31日21:00开抢，1月4日09:00前用完",
-   "url": "https://x.com/ZCode_ai/status/2138565307786830105",
-   "summary": "每账号每设备限1次，限量先到先得；12月31日23:00至1月4日09:00在Start Plan使用，过期失效。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "额度大、官方活动、今晚就能抢。",
-   "cons": "限量抢完即止，只能在ZCode内用、窗口约3天半。"
-  },
-  {
-   "title": "浔梦AI元旦每日2000万Token免费至1月3日",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方活动页核实每日免费池与截止，免签到。",
-   "value": "每日2000万Token（分模型）",
-   "difficulty": "注册登录直接用，每日签到另领",
-   "need_card": false,
-   "deadline": "2027-01-03T23:59:59+08:00",
-   "deadline_text": "2027年1月3日23:59前（北京时间）",
-   "url": "https://ai.bash.wang/activity",
-   "summary": "每日免费池2000万：DeepSeek 600万、Nemotron三款1000万、HY4 300万、GLM等100万，0点重置不结转；签到另领约507万/天。充值赠礼需付费，不必为赠礼充值。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "额度大、今天就能用、免签到领每日池。",
-   "cons": "第三方平台，模型与额度以账户记录为准，私人信息勿送。"
-  },
-  {
-   "title": "Inferaft每日1000万DeepSeek Token至1月8日",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方llms.txt核实每日10M、前2.5万工作区。",
-   "value": "每日1000万Token",
-   "difficulty": "Google登录建Key，免绑卡",
-   "need_card": false,
-   "deadline": "2027-01-09T07:59:59+08:00",
-   "deadline_text": "1月8日23:59 UTC前（北京时间1月9日07:59）",
-   "url": "https://inferaft.com/pricing",
-   "summary": "无计划无卡可用DeepSeek V4.1 Flash每日最高1000万Token（输入+输出，UTC 0点重置，5小时上限400万），前25000个工作区，名额与容量为准。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "每日额度大、适合编程Agent备胎。",
-   "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
-  },
-  {
-   "title": "Quotum每日免费DeepSeek Token：Discord档100万/天",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方文档核实：1月1日起额度下调，Discord服务器成员DeepSeek 100万/天、Google/GitHub登录20万/天、邮箱10万/天，免绑卡。",
-   "value": "DeepSeek每日10万-100万Token",
-   "difficulty": "登录领Key，Discord档需入服",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "常驻每日额度，0点UTC重置口径以官方文档为准",
-   "url": "https://quotum.org/docs/free",
-   "summary": "聚合站旧闻1000万/天已过期；官方现行口径见标题，另有Qwen/Inkling小额每日额度。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "每日重置"
-   ],
-   "pros": "每日自动给、免绑卡，可作预筛备选。",
-   "cons": "小平台资质待观察，敏感内容勿放；有代币充值 upsell，不要充值。"
-  },
-  {
-   "title": "ScaleDown新账号送5000万Token免绑卡",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方定价页核实50M免费免绑卡。",
-   "value": "5000万Token",
-   "difficulty": "注册建API Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新号福利（官方页未写截止）",
-   "url": "https://scaledown.ai/pricing",
-   "summary": "四款压缩/摘要/抽取/分类模型共用，API定价$0.05/百万Token，新号先送50M。",
-   "tags": [
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "免绑卡、额度明确。",
-   "cons": "是上下文压缩类专用模型，不是通用聊天大模型。"
-  },
-  {
-   "title": "Nace AI Drex新账号送$5额度：约1.43亿输入Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方定价文档核实注册余额$5、输入$0.035/百万Token。",
-   "value": "$5注册额度（约1.43亿输入Token，输出不计费）",
-   "difficulty": "注册建API Key，免绑卡起步",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新号福利（官方未公布截止）",
-   "url": "https://console.nace.ai/docs/drex/reference/pricing",
-   "summary": "Drex Max为计算机操作决策模型，API按输入Token计费、输出不计费；不开pay-as-you-go时余额用完即停。",
-   "tags": [
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "$5换算输入量大，适合Agent决策/屏幕理解类调用试用。",
-   "cons": "专用决策模型非通用聊天；绑卡开按量付费后超额会扣卡，不要开。"
-  },
-  {
-   "title": "微信小程序成长计划三期：10亿文本+14亿视频Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "腾讯云开发官方文档核实三期额度表。",
-   "value": "10亿文本+10万生图+14亿视频Token",
-   "difficulty": "需微信小程序账号报名，视频额度单独领",
-   "need_card": false,
-   "deadline": "2027-06-30T23:59:59+08:00",
-   "deadline_text": "2027年6月30日前报名，资源包申请成功起6个月",
-   "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-   "summary": "三期2027-01-01至06-30，一个小程序账号只能参加一次；仅限小程序基础库、云函数/云托管、云开发控制台三类来源，单次输入超50k触发风控。",
-   "tags": [
-    "AI额度",
-    "学生/开发者"
-   ],
-   "pros": "额度巨大、官方正规。",
-   "cons": "不是通用API，没小程序或非允许来源用不了，违规会治理。"
-  },
-  {
-   "title": "Devin绑付费ChatGPT送$200云额度：1月3日前兑换",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方文档核实免绑卡$200，但需付费ChatGPT计划。",
-   "value": "$200 Devin Cloud额度/30天",
-   "difficulty": "需ChatGPT付费计划+GitHub",
-   "need_card": false,
-   "deadline": "2027-01-03T23:59:59+08:00",
-   "deadline_text": "2027年1月3日前兑换",
-   "url": "https://docs.devin.ai/admin/billing/chatgpt",
-   "summary": "Free账号兑换后30天内用$200机器额度，GPT用量走自己ChatGPT额度，结束不扣费。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "免绑卡、额度大、结束自动停。",
-   "cons": "没付费ChatGPT领不了，模型用量另算。"
-  },
-  {
-   "title": "Render跨年送$15额度：码GITPUSH2027至1月2日",
-   "category": "云服务额度",
-   "rating": 3,
-   "rating_reason": "官方博客核实，但须添加支付方式。",
-   "value": "$15 Render额度",
-   "difficulty": "Dashboard填码+绑支付方式",
-   "need_card": true,
-   "deadline": "2027-01-03T15:59:59+08:00",
-   "deadline_text": "1月2日23:59 PT前兑换（北京时间1月3日15:59）",
-   "url": "https://render.com/blog/git-push-into-2027",
-   "summary": "新/免费档workspace每人1次，额度兑换后2个月过期，超额扣支付方式。",
-   "tags": [
-    "云服务",
-    "限时",
-    "需绑卡"
-   ],
-   "pros": "码公开、能覆盖一个月小应用+数据库。",
-   "cons": "须绑支付方式，超额会扣费，记得删付费服务。"
-  },
-  {
-   "title": "Botkeep圣诞免费托管3个月：码CHRISTMAS2026至1月2日08:00",
-   "category": "免费服务器",
-   "rating": 4,
-   "rating_reason": "官方活动页核实：前1万账号、免绑卡，1月2日01:00 CET截止。",
-   "value": "3个月免费托管（3槽共享1.5GB RAM/1GB存储/1共享vCore）",
-   "difficulty": "注册免费账号验证邮箱后用码CHRISTMAS2026兑换",
-   "need_card": false,
-   "deadline": "2027-01-02T08:00:00+08:00",
-   "deadline_text": "1月2日01:00 CET前兑换（北京时间08:00），兑换日起3个月",
-   "url": "https://botkeep.cloud/christmas-free",
-   "summary": "每验证邮箱免费账号限领1次含新账号，前10000账号；可托管Discord机器人、Python应用或静态站，资源为3槽共享。",
-   "tags": [
-    "免费服务器",
-    "限时",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "3个月真免费、今天兑换可用到4月1日，适合挂小机器人/小站。",
-   "cons": "配置小、平台较新，重要服务勿只放这里。"
-  },
-  {
-   "title": "蚂蚁数科 DTMaaS Token Plan免费版：0元/月",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方文档核实免费版额度与模型清单。",
-   "value": "100次Prompt/5小时，每周上限1000次",
-   "difficulty": "支付宝扫码登录开通",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布结束日",
-   "url": "https://maas.antdigital.com/dt-maas-docs/token-plan",
-   "summary": "含DeepSeek、千问、Kimi、GLM等模型；须用套餐专属凭证，通用API Key会按量扣费。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "国内"
-   ],
-   "pros": "0元档额度实在、国内直连。",
-   "cons": "别混用通用Key，否则产生按量账单。"
-  },
-  {
-   "title": "You.com API新号送$100额度免绑卡",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "官方文档核实$10+$90、免绑卡、90天过期。",
-   "value": "$100搜索API额度",
-   "difficulty": "注册+验证账号",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "常驻新号活动，额度90天过期",
-   "url": "https://you.com/docs/api/pricing",
-   "summary": "Web Search API $5/千次，$100约2万次调用，适合给Agent接搜索。",
-   "tags": [
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "大额免绑卡、官方文档写明。",
-   "cons": "验证后才有完整$100，90天过期。"
-  },
-  {
-   "title": "Nebius Builder Program送$125组合额度免绑卡",
-   "category": "云服务额度",
-   "rating": 5,
-   "rating_reason": "官方页核实四项额度与免绑卡。",
-   "value": "$25 GPU+$25推理+$25 Tavily+$50 Toloka",
-   "difficulty": "免费加入+邮箱验证逐项领",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布结束日",
-   "url": "https://dev.nebius.com/builders",
-   "summary": "GPU额度够跑H100约一天Spot价，伙伴额度受各自条款约束。",
-   "tags": [
-    "云服务",
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "组合额度大、免信用卡。",
-   "cons": "四项分开领、限开发学习用途。"
-  },
-  {
-   "title": "Databricks试用送最高$400额度免绑卡",
-   "category": "云额度",
-   "rating": 4,
-   "rating_reason": "官方试用页核实：最高$400额度、开始试用不需信用卡，工作邮箱更易拿满。",
-   "value": "最高$400试用额度",
-   "difficulty": "注册试用，简单",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "常驻试用，试用期以注册页为准",
-   "url": "https://databricks.com/try-databricks",
-   "summary": "完整数据与AI平台试用；官方页面试用期有14天与4周两种口径，注册时看清。",
-   "tags": [
-    "云额度",
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "正规大厂大额试用，免绑卡开始。",
-   "cons": "商业评估定位，试用后付费方式需留意；个人学习另有Free Edition。"
-  },
-  {
-   "title": "Azure for Students学生送$100额度免绑卡",
-   "category": "学生优惠",
-   "rating": 5,
-   "rating_reason": "微软官方核实$100/12个月免绑卡。",
-   "value": "$100 Azure额度/12个月",
-   "difficulty": "学校邮箱验证学生身份",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "在读期间每年可续",
-   "url": "https://azure.microsoft.com/en-us/free/students",
-   "summary": "含Azure OpenAI等服务，全日制高校学生可领，每年续领。",
-   "tags": [
-    "学生优惠",
-    "云服务",
-    "免绑卡"
-   ],
-   "pros": "学生专属大额、年年可续。",
-   "cons": "须学校邮箱验证，额度12个月过期。"
-  },
-  {
-   "title": "Wiro学生最高送$200 AI额度：学校邮箱申请",
-   "category": "学生优惠",
-   "rating": 4,
-   "rating_reason": "官方学生页核实：最高$200、12个月有效、学校邮箱证明，1000+图视频音频语言模型共用一个Key。",
-   "value": "最高$200 Wiro额度/12个月",
-   "difficulty": "学校邮箱申请，审核制",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "常驻申请，额度12个月有效",
-   "url": "https://wiro.ai/student",
-   "summary": "图/视频/音频/3D/语言模型1000+，OpenAI兼容端点llm.wiro.ai/v1，额度全平台通用。",
-   "tags": [
-    "学生优惠",
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "能跑视频模型，适合短视频与游戏素材生成。",
-   "cons": "最高$200为上限、实际发放以审核为准；须学校邮箱。"
-  },
-  {
-   "title": "Google Cloud新客送$300额度90天",
-   "category": "云服务额度",
-   "rating": 4,
-   "rating_reason": "官方FAQ核实$300/90天试用。",
-   "value": "$300 Welcome credit",
-   "difficulty": "新客注册试用",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "常驻新客试用，额度90天过期",
-   "url": "https://cloud.google.com/signup-faqs?hl=en",
-   "summary": "试用期不扣费，可用多数GCP产品，另有Always Free层。",
-   "tags": [
-    "云服务",
-    "新客"
-   ],
-   "pros": "额度大、产品全。",
-   "cons": "注册通常须支付方式验证，90天过期。"
-  },
-  {
-   "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "官方页核实已延期至2027-01-31：每日1亿Token免费、不绑卡、额度用完直接停不扣余额，实测可用。",
-   "value": "每日 1 亿 Token，00:00 重置",
-   "difficulty": "需实名认证",
-   "need_card": false,
-   "deadline": "2027-01-31T23:59:59+08:00",
-   "deadline_text": "延期至2027年1月31日23:59截止",
-   "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "summary": "融合模型池，兼容 OpenAI 与 Anthropic 协议；原定12月31日截止，官方已延期至2027年1月31日；偶尔限流稍等重试。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "限时"
-   ],
-   "pros": "每日1亿Token免费、已实测可用，量大管饱。",
-   "cons": "2027年1月31日活动结束；融合模型偶尔限流需重试。"
-  },
-  {
-   "title": "Keenable 搜索 API：每月 10 万次免费请求",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "每月10万次免费、约值400美元、不绑卡、超量不欠费，长期有效。",
-   "value": "每月 100,000 次请求，每月重置",
-   "difficulty": "简单，注册拿 Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期有效",
-   "url": "https://keenable.ai/pricing",
-   "summary": "搜索与抓取 API；超量不欠费，不充值、不绑卡。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "每月10万次免费、超量不欠费，长期稳定。",
-   "cons": "需注册拿Key；超量后请求会被拒，需控制用量。"
-  },
-  {
-   "title": "FlyRouter元旦免费日：1月1日DeepSeek V4.1 Flash全天免费",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "官方页核实1月1日全天免费、无需充值；只有一天且站点预算用完会暂停。",
-   "value": "2027年1月1日全天免费调用DeepSeek V4.1 Flash 1214",
-   "difficulty": "登录预约，1月1日当天新建API Key",
-   "need_card": false,
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "deadline_text": "仅1月1日当天（北京时间）",
-   "url": "https://flyrouter.ai/2027",
-   "summary": "并发2、10 RPM、100K TPM；旧Key不合资格，须当天新建；免费预算用完暂停。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "限时"
-   ],
-   "pros": "元旦当天免费跑DeepSeek新版Flash，无需充值。",
-   "cons": "仅一天；限流较紧，预算用完即停。"
-  },
-  {
-   "title": "AssemblyAI新号送$50语音AI额度（免绑卡）",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "官方文档核实新号$50免费额度、免信用卡；扣一星因仅语音类API、非通用大模型。",
-   "value": "$50免费额度",
-   "difficulty": "简单，注册拿API Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新人权益，未公布截止",
-   "url": "https://assemblyai.com/docs/billing-and-pricing",
-   "summary": "语音转文字/TTS等语音AI API；额度用完再绑卡充值，不自动扣费。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "$50免绑卡，注册即用。",
-   "cons": "仅限语音类API；用完需充值续用。"
-  },
-  {
-   "title": "WorkBuddy×腾讯云轻量：召唤专家免费领1个月云服务器",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "官方活动页核实免费1个月、每日限量；扣一星因须装WorkBuddy并完成授权对话、每日抢量。",
-   "value": "2核2G4M轻量应用服务器免费1个月（新购每日900台）",
-   "difficulty": "中等，WorkBuddy召唤腾讯轻量云专家+授权对话",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，每日限量先到先得",
-   "url": "https://cloud.tencent.com/act/pro/lighthouseagent",
-   "summary": "仅WorkBuddy个人版；新购0元1个月，续费档每日各50台，地域北京/上海/广州。",
-   "tags": [
-    "VPS",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "国内服务器免费1个月，建站练手直接用。",
-   "cons": "每日限量要抢；须完成专家授权与有效对话。"
-  },
-  {
-   "title": "Firecrawl Free假期翻倍：2000积分至1月1日",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "官方X确认Free档翻倍至2000积分、搜索抓取20次/分；窗口只到1月1日。",
-   "value": "2000 Free积分，20 req/min搜索抓取",
-   "difficulty": "简单，注册Free档自动生效",
-   "need_card": false,
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "deadline_text": "1月1日截止（官方未给时区）",
-   "url": "https://firecrawl.dev/pricing",
-   "summary": "另含crawl/batch/sandbox 4 req/min、4并发浏览器，假期后恢复原限额。",
-   "tags": [
-    "软件工具",
-    "限时",
-    "免绑卡"
-   ],
-   "pros": "抓取搜索额度翻倍，适合假期批量调研。",
-   "cons": "窗口短；积分结转口径未公布。"
-  },
-  {
-   "title": "Sybil：全部开放模型免费至1月2日01:00",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "全部开放模型聊天与API免费、免绑卡；扣一星因未付费请求可能被存储且1月2日后无免费档。",
-   "value": "全部开放模型免费调用",
-   "difficulty": "注册拿Key，简单",
-   "need_card": false,
-   "deadline": "2027-01-02T01:00:00+08:00",
-   "deadline_text": "1月2日 01:00 截止（北京时间）",
-   "url": "https://sybil.com/pricing",
-   "summary": "OpenAI兼容API api.hub.sybil.com/v1；限流未公布，敏感内容勿放。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "限时"
-   ],
-   "pros": "模型全、免费窗口内不限固定Token数。",
-   "cons": "未付费请求可能被存储；到期后无免费计划。"
-  },
-  {
-   "title": "Sakana Code前5000账号送$10额度至1月31日",
-   "category": "AI额度",
-   "rating": 3,
-   "rating_reason": "Sakana官方页核实：$10额度、每账号1次、新老账号均可，先到先得。",
-   "value": "$10 Sakana额度",
-   "difficulty": "装Sakana Code登录API平台账号",
-   "need_card": false,
-   "deadline": "2027-01-31T22:59:59+08:00",
-   "deadline_text": "1月31日23:59日本时间截止（北京时间22:59），前5000账号",
-   "url": "https://sakana.ai/code/",
-   "summary": "开源编码Agent Sakana Code上线活动，额度到账API控制台。",
-   "tags": [
-    "AI额度",
-    "限时",
-    "先到先得"
-   ],
-   "pros": "官方活动、门槛低，适合试新编码模型。",
-   "cons": "额度小、名额限5000，资格判定以官方为准。"
-  },
-  {
-   "title": "Epochal学生额度：$100 API额度",
-   "category": "学生优惠",
-   "rating": 4,
-   "rating_reason": "学生100美元、叠加每月10美元、12个月有效；扣一星因学校资格需审核。",
-   "value": "$100 API额度 + 每月$10",
-   "difficulty": "学校邮箱申请审核",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，额度12个月有效",
-   "url": "https://epochal.com/education",
-   "summary": "合格院校即时到账，其他学校审核后发放；覆盖自助版全部产品。",
-   "tags": [
-    "学生优惠",
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "金额实在、有效期长，适合搜索类API。",
-   "cons": "须学校邮箱；非合格院校要审核，中国院校资格未确认。"
-  },
-  {
-   "title": "Adaption：新账号送1000积分（约$1000）",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "官方12月29日宣布新年送1000积分、免绑卡，12月30日已有实测到账；免费版不可商用。",
-   "value": "1000积分，1积分约$1",
-   "difficulty": "简单，Google或邮箱注册",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止",
-   "url": "https://www.adaptionlabs.ai/",
-   "summary": "可用于数据集、模型后训练与DeepSeek/Qwen/GLM等开源模型推理；免费版导出公开、不可商用。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "新人"
-   ],
-   "pros": "额度面额大、免绑卡，可跑推理与训练。",
-   "cons": "免费版不可商用、导出默认公开；beta产品规则可能变。"
-  },
-  {
-   "title": "CodeRabbit个人开发者：每月免费$50额度",
-   "category": "软件工具",
-   "rating": 5,
-   "rating_reason": "官方文档核实每月50 Carrot、免绑卡无试用倒计时，个人GitHub即可。",
-   "value": "每月50 Carrot credits（$50）",
-   "difficulty": "简单，个人GitHub安装",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期档，未公布结束日",
-   "url": "https://docs.coderabbit.ai/management/plans",
-   "summary": "PR/IDE/CLI审查、Verify、Deep Scan、Coding Agent共用同一额度；未用完月底清零。",
-   "tags": [
-    "软件工具",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "每月都有、不用绑卡，适合个人仓库审查。",
-   "cons": "仅1名开发者，组织账号不参加；额度不结转。"
-  },
-  {
-   "title": "Zed Pro 14天免费试用含$5模型额度免绑卡",
-   "category": "软件限免",
-   "rating": 3,
-   "rating_reason": "官方定价页核实14天试用、$5 GPT-6 Luna用量、免绑卡。",
-   "value": "14天Pro+$5模型额度",
-   "difficulty": "账号页开通试用",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期试用（开通后14天或$5用完先到）",
-   "url": "https://zed.dev/pricing",
-   "summary": "试用含无限编辑预测，托管模型仅GPT-6 Luna，额度与Delta共享；Free档只能用自带Key。",
-   "tags": [
-    "软件限免",
-    "AI额度",
-    "免绑卡"
-   ],
-   "pros": "免绑卡真试用，编辑器本身免费。",
-   "cons": "额度小、模型单一，试用结束Pro为$10/月。"
-  },
-  {
-   "title": "顺德算力券：个人可申5000万词元",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "顺德区政府官方发布个人5000万词元；扣一星因属地资格与材料口径未完全明示。",
-   "value": "个人5000万词元，总量3万亿先领先得",
-   "difficulty": "中等，填表审核+近7天用量截图",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "官方未公布截止，用完即止",
-   "url": "https://www.shunde.gov.cn/sdqrmzf/qykb/yhyshj/content/post_7367732.html",
-   "summary": "适配通义千问、DeepSeek等主流大模型，审核通过后经i顺德小程序领API接口。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "限量"
-   ],
-   "pros": "政府活动、个人额度5000万词元。",
-   "cons": "先领先得；非顺德用户资格未明，材料以表单和审核电话为准。"
-  },
-  {
-   "title": "WorkBuddy三款Flash限免：Hy4.1至1月31日，DeepSeek/GLM至1月14日",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "三款主力Flash模型限免、每日配额；扣一星因仅限WorkBuddy内使用、非通用API。",
-   "value": "Hy4.1 flash免费至1月31日；DeepSeek-V4.1-Flash、GLM-5.3-Flash免费至1月14日，每日赠送配额",
-   "difficulty": "下载客户端登录",
-   "need_card": false,
-   "deadline": "2027-01-31T23:59:59+08:00",
-   "deadline_text": "Hy4.1至1月31日，另两款至1月14日",
-   "url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
-   "summary": "腾讯12月31日宣布（IT之家等报道，官方模型文档列有三款）：三款Flash限时免费、每日赠送免费配额，客户端/Web可用。",
-   "tags": [
-    "AI额度",
-    "限免"
-   ],
-   "pros": "DeepSeek与GLM新版Flash免费两周，Hy4.1免费一个月。",
-   "cons": "只能在WorkBuddy内用；DeepSeek/GLM两款1月14日结束。"
-  },
-  {
-   "title": "Fireworks Kimi K3.2 Flash Flex缓存输入免费至1月31日",
-   "category": "AI额度",
-   "rating": 2,
-   "rating_reason": "官方定价文档核实：Kimi K3.2 Flash Flex缓存输入$0至1月31日，仅Flex模式。",
-   "value": "缓存输入Token免费（1月）",
-   "difficulty": "需Fireworks账号并用Flex模式",
-   "need_card": true,
-   "deadline": "2027-01-31T23:59:59+08:00",
-   "deadline_text": "1月31日截止（官方未给时区）",
-   "url": "https://docs.fireworks.ai/serverless/pricing",
-   "summary": "非缓存输入与输出仍按价计费，只适合缓存占比极高的Agent流水线。",
-   "tags": [
-    "AI额度",
-    "限时"
-   ],
-   "pros": "长上下文Agent场景能省缓存成本。",
-   "cons": "其余用量计费、可能扣余额，普通聊天用不上。"
-  },
-  {
-   "title": "阿里云百炼新人免费额度：70+模型各100万Token",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "模型覆盖最广、开通自动发放，合计超7000万Token",
-   "value": "每模型通常100万Token，合计超7000万，90天有效",
-   "difficulty": "简单，实名后首次开通自动发放",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新人权益，额度90天有效",
-   "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
-   "summary": "各模型额度独立；用完默认转按量付费，务必开启免费额度用完即停。",
-   "tags": [
-    "AI额度",
-    "需实名",
-    "新人"
-   ],
-   "pros": "70+模型各100万、合计超7000万，开通自动发放。",
-   "cons": "额度90天有效；用完默认转付费，须开用完即停。"
-  },
-  {
-   "title": "Deepgram 新号送$200语音AI额度（免绑卡、不过期）",
-   "category": "AI额度",
-   "rating": 5,
-   "rating_reason": "$200约够700小时转写，官方明示免绑卡无过期",
-   "value": "$200免费额度，约43000分钟转写",
-   "difficulty": "简单，邮箱注册即得",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，额度不过期",
-   "url": "https://deepgram.com/pricing",
-   "summary": "语音转文字/TTS/Voice Agent通用；用完转按量付费。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "200美元额度免绑卡、不过期，转写量大。",
-   "cons": "用完转按量付费；语音场景为主，用途较专。"
-  },
-  {
-   "title": "百度千帆新用户免费额度：17个模型各100万Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "含DeepSeek-R1/V3、Kimi-K2等17模型，合计1700万",
-   "value": "17模型各100万Tokens，3个月有效，另实名送20元券",
-   "difficulty": "简单，首次开通自动发放",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新人权益，额度3个月有效",
-   "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
-   "summary": "仅抵预置模型在线推理，表外新模型照常计费。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "新人"
-   ],
-   "pros": "17个模型各100万，含DeepSeek/Kimi等。",
-   "cons": "额度3个月有效；仅抵预置模型，表外模型照常计费。"
-  },
-  {
-   "title": "火山引擎方舟新用户免费推理额度：每模型50万Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "豆包等每款50万，安心体验模式防超额扣费",
-   "value": "文本每模型50万Tokens，图像/视频另有额度",
-   "difficulty": "简单，注册即得",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期新人权益",
-   "url": "https://volcengine.com/docs/82379/1399514",
-   "summary": "仅抵在线推理后付费；耗尽需实名手动开通才继续。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "新人"
-   ],
-   "pros": "豆包等每模型50万，安心体验防超额。",
-   "cons": "仅抵在线推理；耗尽后需实名手动开通才继续。"
-  },
-  {
-   "title": "Voyage AI 向量/重排API：每模型前2亿Token免费",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "2亿Token足够索引大型知识库，做RAG硬货",
-   "value": "每账号每模型前2亿Token免费",
-   "difficulty": "中等，注册创建API Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费层",
-   "url": "https://docs.voyageai.com/pricing",
-   "summary": "超额按量计费；绑卡要求以注册页为准。",
-   "tags": [
-    "AI额度",
-    "长期有效",
-    "RAG"
-   ],
-   "pros": "每模型前2亿Token免费，做知识库足够。",
-   "cons": "超额按量计费；绑卡要求以注册页为准。"
-  },
-  {
-   "title": "阿里云 ECS 新用户免费试用3个月（个人300元额度）",
-   "category": "VPS云服",
-   "rating": 5,
-   "rating_reason": "国内直连不绑卡，个人最高4核8G",
-   "value": "300元额度3个月，含每月20GB内地流量",
-   "difficulty": "简单，实名新用户领取",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期活动，领取后3个月用完",
-   "url": "https://free.aliyun.com/?product=9555927&crowd=personal",
-   "summary": "按量模式超额自动扣费；满额跑约15天，低配拉长更划算。",
-   "tags": [
-    "VPS",
-    "免绑卡",
-    "需实名",
-    "新人"
-   ],
-   "pros": "国内直连、个人300元额度，最高4核8G。",
-   "cons": "按量超额自动扣费；满额跑约15天，宜低配拉长。"
-  },
-  {
-   "title": "腾讯云免费体验馆：轻量/CVM新用户免费1个月",
-   "category": "VPS云服",
-   "rating": 5,
-   "rating_reason": "不绑卡配置直给，轻量与CVM可分别领",
-   "value": "轻量2核2G3M免费1个月等66款可试",
-   "difficulty": "简单，实名后0元试用",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期活动，每产品限领一次",
-   "url": "https://cloud.tencent.com/act/pro/free",
-   "summary": "到期不续费即停；高配档每日限量。",
-   "tags": [
-    "VPS",
-    "免绑卡",
-    "需实名",
-    "新人"
-   ],
-   "pros": "不绑卡配置直给，轻量与CVM可分别领。",
-   "cons": "每产品限领一次；到期不续费即停，高配档限量。"
-  },
-  {
-   "title": "Oracle Cloud Always Free免费ARM云服务器+$300试用金",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "长期免费真VPS天花板，但须绑卡验证、热门区常无货",
-   "value": "ARM约2核12GB长期免费+$300额度30天",
-   "difficulty": "较难，须信用卡验证抢货",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "长期Always Free",
-   "url": "https://www.oracle.com/cloud/free/",
-   "summary": "预授权冻结非扣款，不接受虚拟卡；闲置30天可能停机。",
-   "tags": [
-    "VPS",
-    "长期有效",
-    "需绑卡"
-   ],
-   "pros": "长期免费真VPS，另有300美元试用金。",
-   "cons": "须信用卡验证且热门区常无货；闲置可能停机。"
-  },
-  {
-   "title": "Vultr新客送$300额度：码FLY300VULTR需绑卡",
-   "category": "云额度",
-   "rating": 3,
-   "rating_reason": "Vultr官方优惠页核实：新客码FLY300VULTR送$300额度，仅限部分产品。",
-   "value": "$300 Vultr额度",
-   "difficulty": "注册时填码，需信用卡或PayPal",
-   "need_card": true,
-   "deadline": null,
-   "deadline_text": "常驻新客活动，官方未公布额度有效期",
-   "url": "https://vultr.com/coupons",
-   "summary": "另有$250/$200档码，每账号限用一个新客优惠，不可叠加。",
-   "tags": [
-    "云额度",
-    "需绑卡"
-   ],
-   "pros": "正规云商大额额度，可开海外服务器。",
-   "cons": "必须绑卡或PayPal，超额会扣费；额度有效期官方未公布。"
-  },
-  {
-   "title": "华为云免费体验：云服务器免费1个月（每日9:30开抢）",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "不绑卡真免费，但限量要抢、V0资格严",
-   "value": "云服务器类免费1个月，90+款可试",
-   "difficulty": "中等，每日9:30开抢",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期活动，每日限量",
-   "url": "https://activity.huaweicloud.com/free_test/faq.html",
-   "summary": "须实名+V0新用户；到期未处理按标准资费计费。",
-   "tags": [
-    "VPS",
-    "免绑卡",
-    "需实名",
-    "限量"
-   ],
-   "pros": "不绑卡真免费1个月，90+款可试。",
-   "cons": "每日限量要抢、V0新用户资格严；到期未处理计费。"
-  },
-  {
-   "title": "AWS新用户Free Tier：最高$200额度/6个月",
-   "category": "VPS云服",
-   "rating": 4,
-   "rating_reason": "多数新用户免绑卡，额度分段发放6个月到期",
-   "value": "注册$100+探索最高$100，另30+服务Always Free",
-   "difficulty": "中等，新用户注册",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期活动，额度6个月过期",
-   "url": "https://aws.amazon.com/free/free-tier-faqs/",
-   "summary": "仅限从未有AWS账号者；到期账号暂停。",
-   "tags": [
-    "VPS",
-    "云服务",
-    "新人"
-   ],
-   "pros": "最高200美元额度，另有Always Free服务。",
-   "cons": "仅限从未有AWS账号者；额度6个月过期。"
-  },
-  {
-   "title": "阿里云高校计划300元抵扣金+99元学生机",
-   "category": "学生优惠",
-   "rating": 5,
-   "rating_reason": "大陆在校生明确可领，300元每年1张价值实在",
-   "value": "300元抵扣金1年有效，ECS学生机99元/年",
-   "difficulty": "简单，实名+学生认证",
-   "need_card": false,
-   "deadline": "2027-03-31T23:59:59+08:00",
-   "deadline_text": "学生机活动至2027年3月31日",
-   "url": "https://university.aliyun.com/",
-   "summary": "同身份证每年限1张，99元学生机不可用300元券抵扣。",
-   "tags": [
-    "学生",
-    "VPS",
-    "免绑卡"
-   ],
-   "pros": "大陆在校生可领300元抵扣金，每年一张。",
-   "cons": "需学生认证；99元学生机不可用抵扣金抵扣。"
-  },
-  {
-   "title": "GitHub Student Developer Pack学生包",
-   "category": "学生优惠",
-   "rating": 5,
-   "rating_reason": "免费GitHub Pro+数十家合作伙伴权益",
-   "value": "在读期间免费Pro+合作伙伴工具",
-   "difficulty": "中等，学校邮箱或在读证明审核",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，在读期间有效",
-   "url": "https://education.github.com/pack",
-   "summary": "无学校邮箱可走学生证/学信网证明审核。",
-   "tags": [
-    "学生",
-    "长期有效",
-    "免绑卡"
-   ],
-   "pros": "免费Pro加数十家合作伙伴权益。",
-   "cons": "需学校邮箱或在读证明审核；毕业后失效。"
-  },
-  {
-   "title": "JetBrains Student Pack全家桶免费",
-   "category": "学生优惠",
-   "rating": 5,
-   "rating_reason": "10款IDE完整版免费，写代码做网站直接用",
-   "value": "IDEA/PyCharm等10款IDE免费",
-   "difficulty": "简单，大学邮箱或GitHub学生包验证",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，在读期间免费",
-   "url": "https://www.jetbrains.com/academy/student-pack/",
-   "summary": "只用一款IDE可免验证直接下免费版。",
-   "tags": [
-    "学生",
-    "软件工具",
-    "长期有效"
-   ],
-   "pros": "10款IDE完整版免费，写代码直接用。",
-   "cons": "需大学邮箱或学生包验证；在读期间有效。"
-  },
-  {
-   "title": "Notion教育版免费Plus",
-   "category": "学生优惠",
-   "rating": 4,
-   "rating_reason": "无限页面块+大文件上传，笔记考研规划好用",
-   "value": "个人教育版免费升级",
-   "difficulty": "简单，教育机构邮箱登录",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，在读期间有效",
-   "url": "https://www.notion.com/product/notion-for-education",
-   "summary": "学校邮箱域名不在WHED名单则无法自动开通。",
-   "tags": [
-    "学生",
-    "软件工具",
-    "长期有效"
-   ],
-   "pros": "免费升级Plus，无限页面块、大文件上传。",
-   "cons": "需教育邮箱；域名不在名单则无法自动开通。"
-  },
-  {
-   "title": "Figma教育版免费Professional",
-   "category": "学生优惠",
-   "rating": 4,
-   "rating_reason": "设计做图原型专业版免费含AI工具包",
-   "value": "Professional+FigJam+AI工具免费",
-   "difficulty": "中等，验证学生身份",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期，一次有效2年可续",
-   "url": "https://www.figma.com/education/",
-   "summary": "建议用学校邮箱注册验证。",
-   "tags": [
-    "学生",
-    "软件工具",
-    "长期有效"
-   ],
-   "pros": "专业版加FigJam与AI工具免费。",
-   "cons": "需验证学生身份；一次有效2年需续。"
-  },
-  {
-   "title": "Google Vids：免费生成25条AI视频至1月31日",
-   "category": "软件工具",
-   "rating": 4,
-   "rating_reason": "Google官方活动，个人账号免费25条",
-   "value": "25条AI视频（平时每月4条）",
-   "difficulty": "个人Google账号登录vids.new",
-   "need_card": false,
-   "deadline": "2027-01-31T23:59:59+08:00",
-   "deadline_text": "2027年1月31日截止",
-   "url": "https://vids.new",
-   "summary": "中国大陆可用性未确认；25条是总量还是每月官方口径不一。",
-   "tags": [
-    "软件工具",
-    "限时"
-   ],
-   "pros": "官方免费视频额度，做内容能试。",
-   "cons": "大陆可用性未确认。"
-  },
-  {
-   "title": "dl.new Free：每周1000万DeepSeek Token",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "GitHub登录免绑卡、每周重置、超额暂停不扣费，编程Agent能用",
-   "value": "每周1000万DeepSeek V4.1 Flash Token",
-   "difficulty": "简单，GitHub登录",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费档，每周一08:00重置",
-   "url": "https://dl.new/free",
-   "summary": "按95.5%缓存口径计，约100-130次Agent请求/周；仅DeepSeek。",
-   "tags": [
-    "AI额度",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "免绑卡每周都有、超额不收费。",
-   "cons": "缓存口径下实际请求数有限、仅单模型。"
-  }
- ]
+  "updated_at": "2027-01-01 19:00",
+  "items": [
+    {
+      "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "官方X核实：今晚21:00限量开抢，1亿Token，窗口极短。",
+      "value": "1亿 GLM-5.4 Token",
+      "difficulty": "装最新版ZCode应用内弹窗抢",
+      "need_card": false,
+      "deadline": "2027-01-04T09:00:00+08:00",
+      "deadline_text": "12月31日21:00开抢，1月4日09:00前用完",
+      "url": "https://x.com/ZCode_ai/status/2138565307786830105",
+      "summary": "每账号每设备限1次，限量先到先得；12月31日23:00至1月4日09:00在Start Plan使用，过期失效。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "限量",
+        "免绑卡"
+      ],
+      "pros": "额度大、官方活动、今晚就能抢。",
+      "cons": "限量抢完即止，只能在ZCode内用、窗口约3天半。"
+    },
+    {
+      "title": "浔梦AI元旦每日2000万Token免费至1月3日",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方活动页核实每日免费池与截止，免签到。",
+      "value": "每日2000万Token（分模型）",
+      "difficulty": "注册登录直接用，每日签到另领",
+      "need_card": false,
+      "deadline": "2027-01-03T23:59:59+08:00",
+      "deadline_text": "2027年1月3日23:59前（北京时间）",
+      "url": "https://ai.bash.wang/activity",
+      "summary": "每日免费池2000万：DeepSeek 600万、Nemotron三款1000万、HY4 300万、GLM等100万，0点重置不结转；签到另领约507万/天。充值赠礼需付费，不必为赠礼充值。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "额度大、今天就能用、免签到领每日池。",
+      "cons": "第三方平台，模型与额度以账户记录为准，私人信息勿送。"
+    },
+    {
+      "title": "Inferaft每日1000万DeepSeek Token至1月8日",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方llms.txt核实每日10M、前2.5万工作区。",
+      "value": "每日1000万Token",
+      "difficulty": "Google登录建Key，免绑卡",
+      "need_card": false,
+      "deadline": "2027-01-09T07:59:59+08:00",
+      "deadline_text": "1月8日23:59 UTC前（北京时间1月9日07:59）",
+      "url": "https://inferaft.com/pricing",
+      "summary": "无计划无卡可用DeepSeek V4.1 Flash每日最高1000万Token（输入+输出，UTC 0点重置，5小时上限400万），前25000个工作区，名额与容量为准。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "限量",
+        "免绑卡"
+      ],
+      "pros": "每日额度大、适合编程Agent备胎。",
+      "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
+    },
+    {
+      "title": "ScaleDown新账号送5000万Token免绑卡",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方定价页核实50M免费免绑卡。",
+      "value": "5000万Token",
+      "difficulty": "注册建API Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新号福利（官方页未写截止）",
+      "url": "https://scaledown.ai/pricing",
+      "summary": "四款压缩/摘要/抽取/分类模型共用，API定价$0.05/百万Token，新号先送50M。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "免绑卡、额度明确。",
+      "cons": "是上下文压缩类专用模型，不是通用聊天大模型。"
+    },
+    {
+      "title": "Nace AI Drex新账号送$5额度：约1.43亿输入Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方定价文档核实注册余额$5、输入$0.035/百万Token。",
+      "value": "$5注册额度（约1.43亿输入Token，输出不计费）",
+      "difficulty": "注册建API Key，免绑卡起步",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新号福利（官方未公布截止）",
+      "url": "https://console.nace.ai/docs/drex/reference/pricing",
+      "summary": "Drex Max为计算机操作决策模型，API按输入Token计费、输出不计费；不开pay-as-you-go时余额用完即停。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "$5换算输入量大，适合Agent决策/屏幕理解类调用试用。",
+      "cons": "专用决策模型非通用聊天；绑卡开按量付费后超额会扣卡，不要开。"
+    },
+    {
+      "title": "微信小程序成长计划三期：10亿文本+14亿视频Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "腾讯云开发官方文档核实三期额度表。",
+      "value": "10亿文本+10万生图+14亿视频Token",
+      "difficulty": "需微信小程序账号报名，视频额度单独领",
+      "need_card": false,
+      "deadline": "2027-06-30T23:59:59+08:00",
+      "deadline_text": "2027年6月30日前报名，资源包申请成功起6个月",
+      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "summary": "三期2027-01-01至06-30，一个小程序账号只能参加一次；仅限小程序基础库、云函数/云托管、云开发控制台三类来源，单次输入超50k触发风控。",
+      "tags": [
+        "AI额度",
+        "学生/开发者"
+      ],
+      "pros": "额度巨大、官方正规。",
+      "cons": "不是通用API，没小程序或非允许来源用不了，违规会治理。"
+    },
+    {
+      "title": "BosAgent新人绑定送2000积分约1000万Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官网核实首次设备绑定赠2000 Credits约1000万Token；官方V2EX帖另称跨年10000积分至1月14日，与官网口径不一致以账户到账为准。",
+      "value": "2000 Credits约1000万Token（DeepSeek-V4.1-Flash/GLM-5.3-Flash）",
+      "difficulty": "下载国内版桌面端并与手机端配对绑定",
+      "need_card": false,
+      "deadline": "2027-01-14T23:59:59+08:00",
+      "deadline_text": "跨年活动帖称1月14日截止、领后30天有效；官网新人绑定赠送未写截止",
+      "url": "https://bosagent.cn",
+      "summary": "本地AI桌面工作台，额度仅客户端内使用、不能导出API Key；免绑卡免配Key。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "国内版直连、能跑本地项目文件任务。",
+      "cons": "官网与活动帖额度口径冲突（2000 vs 10000积分），领前先看客户端新年礼物页实际到账。"
+    },
+    {
+      "title": "智谱BigModel新用户送2000万Token体验包",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方登录页明示新用户免费赠送专享2000万tokens体验包。",
+      "value": "2000万Token体验包",
+      "difficulty": "手机号注册登录bigmodel.cn",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人活动，时效以控制台资源包为准",
+      "url": "https://bigmodel.cn/login",
+      "summary": "GLM系列API体验包，与ZCode客户端1亿Token是两条路线、互不冲突。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "官方直营、API可导出接入脚本。",
+      "cons": "体验包模型范围与有效期以控制台为准。"
+    },
+    {
+      "title": "Clixad每日免费模型额度：Gemini免费至1月15日",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官网核实每日15万credits免费上限、免绑卡无订阅，Gemini两款免费至1月15日。",
+      "value": "每日15万credits免费模型用量（00:00 UTC重置）",
+      "difficulty": "npm安装CLI后登录",
+      "need_card": false,
+      "deadline": "2027-01-15T23:59:59+08:00",
+      "deadline_text": "Gemini免费至1月15日；Claude Haiku/DeepSeek每日免费长期",
+      "url": "https://clixad.io",
+      "summary": "终端编程Agent，广告支持换免费额度，超限后用赚取/购买credits。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "免Key免绑卡、开源CLI。",
+      "cons": "广告支持、免费模型名单可变，敏感项目慎用。"
+    },
+    {
+      "title": "NameOcean免费应用服务器12个月",
+      "category": "免费服务器",
+      "rating": 3,
+      "rating_reason": "官网免费功能页核实1vCPU/1GB RAM应用服务器免费12个月、每账号一次；开发者页称需绑卡。",
+      "value": "1vCPU/1GB RAM/5GB NVMe服务器12个月",
+      "difficulty": "注册账号后开通免费档",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期免费档，12个月后转Starter付费档",
+      "url": "https://nameocean.net/hosting",
+      "summary": "Node.js/Python应用托管，禁VPN/代理，违例删机。",
+      "tags": [
+        "免费服务器",
+        "需绑卡",
+        "长期有效"
+      ],
+      "pros": "整年免费、适合挂小站/机器人。",
+      "cons": "需绑卡且到期转付费，记得设提醒取消；平台较新。"
+    },
+    {
+      "title": "Devin绑付费ChatGPT送$200云额度：1月3日前兑换",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方文档核实免绑卡$200，但需付费ChatGPT计划。",
+      "value": "$200 Devin Cloud额度/30天",
+      "difficulty": "需ChatGPT付费计划+GitHub",
+      "need_card": false,
+      "deadline": "2027-01-03T23:59:59+08:00",
+      "deadline_text": "2027年1月3日前兑换",
+      "url": "https://docs.devin.ai/admin/billing/chatgpt",
+      "summary": "Free账号兑换后30天内用$200机器额度，GPT用量走自己ChatGPT额度，结束不扣费。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "免绑卡、额度大、结束自动停。",
+      "cons": "没付费ChatGPT领不了，模型用量另算。"
+    },
+    {
+      "title": "Render跨年送$15额度：码GITPUSH2027至1月2日",
+      "category": "云服务额度",
+      "rating": 3,
+      "rating_reason": "官方博客核实，但须添加支付方式。",
+      "value": "$15 Render额度",
+      "difficulty": "Dashboard填码+绑支付方式",
+      "need_card": true,
+      "deadline": "2027-01-03T15:59:59+08:00",
+      "deadline_text": "1月2日23:59 PT前兑换（北京时间1月3日15:59）",
+      "url": "https://render.com/blog/git-push-into-2027",
+      "summary": "新/免费档workspace每人1次，额度兑换后2个月过期，超额扣支付方式。",
+      "tags": [
+        "云服务",
+        "限时",
+        "需绑卡"
+      ],
+      "pros": "码公开、能覆盖一个月小应用+数据库。",
+      "cons": "须绑支付方式，超额会扣费，记得删付费服务。"
+    },
+    {
+      "title": "Botkeep圣诞免费托管3个月：码CHRISTMAS2026至1月2日08:00",
+      "category": "免费服务器",
+      "rating": 4,
+      "rating_reason": "官方活动页核实：前1万账号、免绑卡，1月2日01:00 CET截止。",
+      "value": "3个月免费托管（3槽共享1.5GB RAM/1GB存储/1共享vCore）",
+      "difficulty": "注册免费账号验证邮箱后用码CHRISTMAS2026兑换",
+      "need_card": false,
+      "deadline": "2027-01-02T08:00:00+08:00",
+      "deadline_text": "1月2日01:00 CET前兑换（北京时间08:00），兑换日起3个月",
+      "url": "https://botkeep.cloud/christmas-free",
+      "summary": "每验证邮箱免费账号限领1次含新账号，前10000账号；可托管Discord机器人、Python应用或静态站，资源为3槽共享。",
+      "tags": [
+        "免费服务器",
+        "限时",
+        "限量",
+        "免绑卡"
+      ],
+      "pros": "3个月真免费、今天兑换可用到4月1日，适合挂小机器人/小站。",
+      "cons": "配置小、平台较新，重要服务勿只放这里。"
+    },
+    {
+      "title": "蚂蚁数科 DTMaaS Token Plan免费版：0元/月",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方文档核实免费版额度与模型清单。",
+      "value": "100次Prompt/5小时，每周上限1000次",
+      "difficulty": "支付宝扫码登录开通",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布结束日",
+      "url": "https://maas.antdigital.com/dt-maas-docs/token-plan",
+      "summary": "含DeepSeek、千问、Kimi、GLM等模型；须用套餐专属凭证，通用API Key会按量扣费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "国内"
+      ],
+      "pros": "0元档额度实在、国内直连。",
+      "cons": "别混用通用Key，否则产生按量账单。"
+    },
+    {
+      "title": "You.com API新号送$100额度免绑卡",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "官方文档核实$10+$90、免绑卡、90天过期。",
+      "value": "$100搜索API额度",
+      "difficulty": "注册+验证账号",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "常驻新号活动，额度90天过期",
+      "url": "https://you.com/docs/api/pricing",
+      "summary": "Web Search API $5/千次，$100约2万次调用，适合给Agent接搜索。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "大额免绑卡、官方文档写明。",
+      "cons": "验证后才有完整$100，90天过期。"
+    },
+    {
+      "title": "Nebius Builder Program送$125组合额度免绑卡",
+      "category": "云服务额度",
+      "rating": 5,
+      "rating_reason": "官方页核实四项额度与免绑卡。",
+      "value": "$25 GPU+$25推理+$25 Tavily+$50 Toloka",
+      "difficulty": "免费加入+邮箱验证逐项领",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布结束日",
+      "url": "https://dev.nebius.com/builders",
+      "summary": "GPU额度够跑H100约一天Spot价，伙伴额度受各自条款约束。",
+      "tags": [
+        "云服务",
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "组合额度大、免信用卡。",
+      "cons": "四项分开领、限开发学习用途。"
+    },
+    {
+      "title": "Databricks试用送最高$400额度免绑卡",
+      "category": "云额度",
+      "rating": 4,
+      "rating_reason": "官方试用页核实：最高$400额度、开始试用不需信用卡，工作邮箱更易拿满。",
+      "value": "最高$400试用额度",
+      "difficulty": "注册试用，简单",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "常驻试用，试用期以注册页为准",
+      "url": "https://databricks.com/try-databricks",
+      "summary": "完整数据与AI平台试用；官方页面试用期有14天与4周两种口径，注册时看清。",
+      "tags": [
+        "云额度",
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "正规大厂大额试用，免绑卡开始。",
+      "cons": "商业评估定位，试用后付费方式需留意；个人学习另有Free Edition。"
+    },
+    {
+      "title": "Azure for Students学生送$100额度免绑卡",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "微软官方核实$100/12个月免绑卡。",
+      "value": "$100 Azure额度/12个月",
+      "difficulty": "学校邮箱验证学生身份",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "在读期间每年可续",
+      "url": "https://azure.microsoft.com/en-us/free/students",
+      "summary": "含Azure OpenAI等服务，全日制高校学生可领，每年续领。",
+      "tags": [
+        "学生优惠",
+        "云服务",
+        "免绑卡"
+      ],
+      "pros": "学生专属大额、年年可续。",
+      "cons": "须学校邮箱验证，额度12个月过期。"
+    },
+    {
+      "title": "Wiro学生最高送$200 AI额度：学校邮箱申请",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "官方学生页核实：最高$200、12个月有效、学校邮箱证明，1000+图视频音频语言模型共用一个Key。",
+      "value": "最高$200 Wiro额度/12个月",
+      "difficulty": "学校邮箱申请，审核制",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "常驻申请，额度12个月有效",
+      "url": "https://wiro.ai/student",
+      "summary": "图/视频/音频/3D/语言模型1000+，OpenAI兼容端点llm.wiro.ai/v1，额度全平台通用。",
+      "tags": [
+        "学生优惠",
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "能跑视频模型，适合短视频与游戏素材生成。",
+      "cons": "最高$200为上限、实际发放以审核为准；须学校邮箱。"
+    },
+    {
+      "title": "Google Cloud新客送$300额度90天",
+      "category": "云服务额度",
+      "rating": 4,
+      "rating_reason": "官方FAQ核实$300/90天试用。",
+      "value": "$300 Welcome credit",
+      "difficulty": "新客注册试用",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "常驻新客试用，额度90天过期",
+      "url": "https://cloud.google.com/signup-faqs?hl=en",
+      "summary": "试用期不扣费，可用多数GCP产品，另有Always Free层。",
+      "tags": [
+        "云服务",
+        "新客"
+      ],
+      "pros": "额度大、产品全。",
+      "cons": "注册通常须支付方式验证，90天过期。"
+    },
+    {
+      "title": "七牛云 Conatus Free：实名后每日 1 亿 Token",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "官方页核实已延期至2027-01-31：每日1亿Token免费、不绑卡、额度用完直接停不扣余额，实测可用。",
+      "value": "每日 1 亿 Token，00:00 重置",
+      "difficulty": "需实名认证",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "延期至2027年1月31日23:59截止",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "summary": "融合模型池，兼容 OpenAI 与 Anthropic 协议；原定12月31日截止，官方已延期至2027年1月31日；偶尔限流稍等重试。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "限时"
+      ],
+      "pros": "每日1亿Token免费、已实测可用，量大管饱。",
+      "cons": "2027年1月31日活动结束；融合模型偶尔限流需重试。"
+    },
+    {
+      "title": "Keenable 搜索 API：每月 10 万次免费请求",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "每月10万次免费、约值400美元、不绑卡、超量不欠费，长期有效。",
+      "value": "每月 100,000 次请求，每月重置",
+      "difficulty": "简单，注册拿 Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期有效",
+      "url": "https://keenable.ai/pricing",
+      "summary": "搜索与抓取 API；超量不欠费，不充值、不绑卡。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "每月10万次免费、超量不欠费，长期稳定。",
+      "cons": "需注册拿Key；超量后请求会被拒，需控制用量。"
+    },
+    {
+      "title": "AssemblyAI新号送$50语音AI额度（免绑卡）",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方文档核实新号$50免费额度、免信用卡；扣一星因仅语音类API、非通用大模型。",
+      "value": "$50免费额度",
+      "difficulty": "简单，注册拿API Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益，未公布截止",
+      "url": "https://assemblyai.com/docs/billing-and-pricing",
+      "summary": "语音转文字/TTS等语音AI API；额度用完再绑卡充值，不自动扣费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "$50免绑卡，注册即用。",
+      "cons": "仅限语音类API；用完需充值续用。"
+    },
+    {
+      "title": "WorkBuddy×腾讯云轻量：召唤专家免费领1个月云服务器",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "官方活动页核实免费1个月、每日限量；扣一星因须装WorkBuddy并完成授权对话、每日抢量。",
+      "value": "2核2G4M轻量应用服务器免费1个月（新购每日900台）",
+      "difficulty": "中等，WorkBuddy召唤腾讯轻量云专家+授权对话",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布截止，每日限量先到先得",
+      "url": "https://cloud.tencent.com/act/pro/lighthouseagent",
+      "summary": "仅WorkBuddy个人版；新购0元1个月，续费档每日各50台，地域北京/上海/广州。",
+      "tags": [
+        "VPS",
+        "限量",
+        "免绑卡"
+      ],
+      "pros": "国内服务器免费1个月，建站练手直接用。",
+      "cons": "每日限量要抢；须完成专家授权与有效对话。"
+    },
+    {
+      "title": "Firecrawl Free假期翻倍：2000积分至1月1日",
+      "category": "软件工具",
+      "rating": 4,
+      "rating_reason": "官方X确认Free档翻倍至2000积分、搜索抓取20次/分；窗口只到1月1日。",
+      "value": "2000 Free积分，20 req/min搜索抓取",
+      "difficulty": "简单，注册Free档自动生效",
+      "need_card": false,
+      "deadline": "2027-01-01T23:59:59+08:00",
+      "deadline_text": "1月1日截止（官方未给时区）",
+      "url": "https://firecrawl.dev/pricing",
+      "summary": "另含crawl/batch/sandbox 4 req/min、4并发浏览器，假期后恢复原限额。",
+      "tags": [
+        "软件工具",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "抓取搜索额度翻倍，适合假期批量调研。",
+      "cons": "窗口短；积分结转口径未公布。"
+    },
+    {
+      "title": "Sybil：全部开放模型免费至1月2日01:00",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "全部开放模型聊天与API免费、免绑卡；扣一星因未付费请求可能被存储且1月2日后无免费档。",
+      "value": "全部开放模型免费调用",
+      "difficulty": "注册拿Key，简单",
+      "need_card": false,
+      "deadline": "2027-01-02T01:00:00+08:00",
+      "deadline_text": "1月2日 01:00 截止（北京时间）",
+      "url": "https://sybil.com/pricing",
+      "summary": "OpenAI兼容API api.hub.sybil.com/v1；限流未公布，敏感内容勿放。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "限时"
+      ],
+      "pros": "模型全、免费窗口内不限固定Token数。",
+      "cons": "未付费请求可能被存储；到期后无免费计划。"
+    },
+    {
+      "title": "Sakana Code前5000账号送$10额度至1月31日",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "Sakana官方页核实：$10额度、每账号1次、新老账号均可，先到先得。",
+      "value": "$10 Sakana额度",
+      "difficulty": "装Sakana Code登录API平台账号",
+      "need_card": false,
+      "deadline": "2027-01-31T22:59:59+08:00",
+      "deadline_text": "1月31日23:59日本时间截止（北京时间22:59），前5000账号",
+      "url": "https://sakana.ai/code/",
+      "summary": "开源编码Agent Sakana Code上线活动，额度到账API控制台。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "先到先得"
+      ],
+      "pros": "官方活动、门槛低，适合试新编码模型。",
+      "cons": "额度小、名额限5000，资格判定以官方为准。"
+    },
+    {
+      "title": "Epochal学生额度：$100 API额度",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "学生100美元、叠加每月10美元、12个月有效；扣一星因学校资格需审核。",
+      "value": "$100 API额度 + 每月$10",
+      "difficulty": "学校邮箱申请审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布截止，额度12个月有效",
+      "url": "https://epochal.com/education",
+      "summary": "合格院校即时到账，其他学校审核后发放；覆盖自助版全部产品。",
+      "tags": [
+        "学生优惠",
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "金额实在、有效期长，适合搜索类API。",
+      "cons": "须学校邮箱；非合格院校要审核，中国院校资格未确认。"
+    },
+    {
+      "title": "Adaption：新账号送1000积分（约$1000）",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "官方12月29日宣布新年送1000积分、免绑卡，12月30日已有实测到账；免费版不可商用。",
+      "value": "1000积分，1积分约$1",
+      "difficulty": "简单，Google或邮箱注册",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布截止",
+      "url": "https://www.adaptionlabs.ai/",
+      "summary": "可用于数据集、模型后训练与DeepSeek/Qwen/GLM等开源模型推理；免费版导出公开、不可商用。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "新人"
+      ],
+      "pros": "额度面额大、免绑卡，可跑推理与训练。",
+      "cons": "免费版不可商用、导出默认公开；beta产品规则可能变。"
+    },
+    {
+      "title": "CodeRabbit个人开发者：每月免费$50额度",
+      "category": "软件工具",
+      "rating": 5,
+      "rating_reason": "官方文档核实每月50 Carrot、免绑卡无试用倒计时，个人GitHub即可。",
+      "value": "每月50 Carrot credits（$50）",
+      "difficulty": "简单，个人GitHub安装",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期档，未公布结束日",
+      "url": "https://docs.coderabbit.ai/management/plans",
+      "summary": "PR/IDE/CLI审查、Verify、Deep Scan、Coding Agent共用同一额度；未用完月底清零。",
+      "tags": [
+        "软件工具",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "每月都有、不用绑卡，适合个人仓库审查。",
+      "cons": "仅1名开发者，组织账号不参加；额度不结转。"
+    },
+    {
+      "title": "Zed Pro 14天免费试用含$5模型额度免绑卡",
+      "category": "软件限免",
+      "rating": 3,
+      "rating_reason": "官方定价页核实14天试用、$5 GPT-6 Luna用量、免绑卡。",
+      "value": "14天Pro+$5模型额度",
+      "difficulty": "账号页开通试用",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期试用（开通后14天或$5用完先到）",
+      "url": "https://zed.dev/pricing",
+      "summary": "试用含无限编辑预测，托管模型仅GPT-6 Luna，额度与Delta共享；Free档只能用自带Key。",
+      "tags": [
+        "软件限免",
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "免绑卡真试用，编辑器本身免费。",
+      "cons": "额度小、模型单一，试用结束Pro为$10/月。"
+    },
+    {
+      "title": "顺德算力券：个人可申5000万词元",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "顺德区政府官方发布个人5000万词元；扣一星因属地资格与材料口径未完全明示。",
+      "value": "个人5000万词元，总量3万亿先领先得",
+      "difficulty": "中等，填表审核+近7天用量截图",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布截止，用完即止",
+      "url": "https://www.shunde.gov.cn/sdqrmzf/qykb/yhyshj/content/post_7367732.html",
+      "summary": "适配通义千问、DeepSeek等主流大模型，审核通过后经i顺德小程序领API接口。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "限量"
+      ],
+      "pros": "政府活动、个人额度5000万词元。",
+      "cons": "先领先得；非顺德用户资格未明，材料以表单和审核电话为准。"
+    },
+    {
+      "title": "WorkBuddy三款Flash限免：Hy4.1至1月31日，DeepSeek/GLM至1月14日",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "三款主力Flash模型限免、每日配额；扣一星因仅限WorkBuddy内使用、非通用API。",
+      "value": "Hy4.1 flash免费至1月31日；DeepSeek-V4.1-Flash、GLM-5.3-Flash免费至1月14日，每日赠送配额",
+      "difficulty": "下载客户端登录",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "Hy4.1至1月31日，另两款至1月14日",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+      "summary": "腾讯12月31日宣布（IT之家等报道，官方模型文档列有三款）：三款Flash限时免费、每日赠送免费配额，客户端/Web可用。",
+      "tags": [
+        "AI额度",
+        "限免"
+      ],
+      "pros": "DeepSeek与GLM新版Flash免费两周，Hy4.1免费一个月。",
+      "cons": "只能在WorkBuddy内用；DeepSeek/GLM两款1月14日结束。"
+    },
+    {
+      "title": "阿里云百炼新人免费额度：70+模型各100万Token",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "模型覆盖最广、开通自动发放，合计超7000万Token",
+      "value": "每模型通常100万Token，合计超7000万，90天有效",
+      "difficulty": "简单，实名后首次开通自动发放",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益，额度90天有效",
+      "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "summary": "各模型额度独立；用完默认转按量付费，务必开启免费额度用完即停。",
+      "tags": [
+        "AI额度",
+        "需实名",
+        "新人"
+      ],
+      "pros": "70+模型各100万、合计超7000万，开通自动发放。",
+      "cons": "额度90天有效；用完默认转付费，须开用完即停。"
+    },
+    {
+      "title": "Deepgram 新号送$200语音AI额度（免绑卡、不过期）",
+      "category": "AI额度",
+      "rating": 5,
+      "rating_reason": "$200约够700小时转写，官方明示免绑卡无过期",
+      "value": "$200免费额度，约43000分钟转写",
+      "difficulty": "简单，邮箱注册即得",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，额度不过期",
+      "url": "https://deepgram.com/pricing",
+      "summary": "语音转文字/TTS/Voice Agent通用；用完转按量付费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "200美元额度免绑卡、不过期，转写量大。",
+      "cons": "用完转按量付费；语音场景为主，用途较专。"
+    },
+    {
+      "title": "百度千帆新用户免费额度：17个模型各100万Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "含DeepSeek-R1/V3、Kimi-K2等17模型，合计1700万",
+      "value": "17模型各100万Tokens，3个月有效，另实名送20元券",
+      "difficulty": "简单，首次开通自动发放",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益，额度3个月有效",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+      "summary": "仅抵预置模型在线推理，表外新模型照常计费。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "新人"
+      ],
+      "pros": "17个模型各100万，含DeepSeek/Kimi等。",
+      "cons": "额度3个月有效；仅抵预置模型，表外模型照常计费。"
+    },
+    {
+      "title": "火山引擎方舟新用户免费推理额度：每模型50万Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "豆包等每款50万，安心体验模式防超额扣费",
+      "value": "文本每模型50万Tokens，图像/视频另有额度",
+      "difficulty": "简单，注册即得",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期新人权益",
+      "url": "https://volcengine.com/docs/82379/1399514",
+      "summary": "仅抵在线推理后付费；耗尽需实名手动开通才继续。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "新人"
+      ],
+      "pros": "豆包等每模型50万，安心体验防超额。",
+      "cons": "仅抵在线推理；耗尽后需实名手动开通才继续。"
+    },
+    {
+      "title": "Voyage AI 向量/重排API：每模型前2亿Token免费",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "2亿Token足够索引大型知识库，做RAG硬货",
+      "value": "每账号每模型前2亿Token免费",
+      "difficulty": "中等，注册创建API Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费层",
+      "url": "https://docs.voyageai.com/pricing",
+      "summary": "超额按量计费；绑卡要求以注册页为准。",
+      "tags": [
+        "AI额度",
+        "长期有效",
+        "RAG"
+      ],
+      "pros": "每模型前2亿Token免费，做知识库足够。",
+      "cons": "超额按量计费；绑卡要求以注册页为准。"
+    },
+    {
+      "title": "阿里云 ECS 新用户免费试用3个月（个人300元额度）",
+      "category": "VPS云服",
+      "rating": 5,
+      "rating_reason": "国内直连不绑卡，个人最高4核8G",
+      "value": "300元额度3个月，含每月20GB内地流量",
+      "difficulty": "简单，实名新用户领取",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，领取后3个月用完",
+      "url": "https://free.aliyun.com/?product=9555927&crowd=personal",
+      "summary": "按量模式超额自动扣费；满额跑约15天，低配拉长更划算。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "新人"
+      ],
+      "pros": "国内直连、个人300元额度，最高4核8G。",
+      "cons": "按量超额自动扣费；满额跑约15天，宜低配拉长。"
+    },
+    {
+      "title": "腾讯云免费体验馆：轻量/CVM新用户免费1个月",
+      "category": "VPS云服",
+      "rating": 5,
+      "rating_reason": "不绑卡配置直给，轻量与CVM可分别领",
+      "value": "轻量2核2G3M免费1个月等66款可试",
+      "difficulty": "简单，实名后0元试用",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，每产品限领一次",
+      "url": "https://cloud.tencent.com/act/pro/free",
+      "summary": "到期不续费即停；高配档每日限量。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "新人"
+      ],
+      "pros": "不绑卡配置直给，轻量与CVM可分别领。",
+      "cons": "每产品限领一次；到期不续费即停，高配档限量。"
+    },
+    {
+      "title": "Oracle Cloud Always Free免费ARM云服务器+$300试用金",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "长期免费真VPS天花板，但须绑卡验证、热门区常无货",
+      "value": "ARM约2核12GB长期免费+$300额度30天",
+      "difficulty": "较难，须信用卡验证抢货",
+      "need_card": true,
+      "deadline": null,
+      "deadline_text": "长期Always Free",
+      "url": "https://www.oracle.com/cloud/free/",
+      "summary": "预授权冻结非扣款，不接受虚拟卡；闲置30天可能停机。",
+      "tags": [
+        "VPS",
+        "长期有效",
+        "需绑卡"
+      ],
+      "pros": "长期免费真VPS，另有300美元试用金。",
+      "cons": "须信用卡验证且热门区常无货；闲置可能停机。"
+    },
+    {
+      "title": "华为云免费体验：云服务器免费1个月（每日9:30开抢）",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "不绑卡真免费，但限量要抢、V0资格严",
+      "value": "云服务器类免费1个月，90+款可试",
+      "difficulty": "中等，每日9:30开抢",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，每日限量",
+      "url": "https://activity.huaweicloud.com/free_test/faq.html",
+      "summary": "须实名+V0新用户；到期未处理按标准资费计费。",
+      "tags": [
+        "VPS",
+        "免绑卡",
+        "需实名",
+        "限量"
+      ],
+      "pros": "不绑卡真免费1个月，90+款可试。",
+      "cons": "每日限量要抢、V0新用户资格严；到期未处理计费。"
+    },
+    {
+      "title": "AWS新用户Free Tier：最高$200额度/6个月",
+      "category": "VPS云服",
+      "rating": 4,
+      "rating_reason": "多数新用户免绑卡，额度分段发放6个月到期",
+      "value": "注册$100+探索最高$100，另30+服务Always Free",
+      "difficulty": "中等，新用户注册",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期活动，额度6个月过期",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/",
+      "summary": "仅限从未有AWS账号者；到期账号暂停。",
+      "tags": [
+        "VPS",
+        "云服务",
+        "新人"
+      ],
+      "pros": "最高200美元额度，另有Always Free服务。",
+      "cons": "仅限从未有AWS账号者；额度6个月过期。"
+    },
+    {
+      "title": "阿里云高校计划300元抵扣金+99元学生机",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "大陆在校生明确可领，300元每年1张价值实在",
+      "value": "300元抵扣金1年有效，ECS学生机99元/年",
+      "difficulty": "简单，实名+学生认证",
+      "need_card": false,
+      "deadline": "2027-03-31T23:59:59+08:00",
+      "deadline_text": "学生机活动至2027年3月31日",
+      "url": "https://university.aliyun.com/",
+      "summary": "同身份证每年限1张，99元学生机不可用300元券抵扣。",
+      "tags": [
+        "学生",
+        "VPS",
+        "免绑卡"
+      ],
+      "pros": "大陆在校生可领300元抵扣金，每年一张。",
+      "cons": "需学生认证；99元学生机不可用抵扣金抵扣。"
+    },
+    {
+      "title": "GitHub Student Developer Pack学生包",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "免费GitHub Pro+数十家合作伙伴权益",
+      "value": "在读期间免费Pro+合作伙伴工具",
+      "difficulty": "中等，学校邮箱或在读证明审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间有效",
+      "url": "https://education.github.com/pack",
+      "summary": "无学校邮箱可走学生证/学信网证明审核。",
+      "tags": [
+        "学生",
+        "长期有效",
+        "免绑卡"
+      ],
+      "pros": "免费Pro加数十家合作伙伴权益。",
+      "cons": "需学校邮箱或在读证明审核；毕业后失效。"
+    },
+    {
+      "title": "JetBrains Student Pack全家桶免费",
+      "category": "学生优惠",
+      "rating": 5,
+      "rating_reason": "10款IDE完整版免费，写代码做网站直接用",
+      "value": "IDEA/PyCharm等10款IDE免费",
+      "difficulty": "简单，大学邮箱或GitHub学生包验证",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间免费",
+      "url": "https://www.jetbrains.com/academy/student-pack/",
+      "summary": "只用一款IDE可免验证直接下免费版。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "10款IDE完整版免费，写代码直接用。",
+      "cons": "需大学邮箱或学生包验证；在读期间有效。"
+    },
+    {
+      "title": "Notion教育版免费Plus",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "无限页面块+大文件上传，笔记考研规划好用",
+      "value": "个人教育版免费升级",
+      "difficulty": "简单，教育机构邮箱登录",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，在读期间有效",
+      "url": "https://www.notion.com/product/notion-for-education",
+      "summary": "学校邮箱域名不在WHED名单则无法自动开通。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "免费升级Plus，无限页面块、大文件上传。",
+      "cons": "需教育邮箱；域名不在名单则无法自动开通。"
+    },
+    {
+      "title": "Figma教育版免费Professional",
+      "category": "学生优惠",
+      "rating": 4,
+      "rating_reason": "设计做图原型专业版免费含AI工具包",
+      "value": "Professional+FigJam+AI工具免费",
+      "difficulty": "中等，验证学生身份",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期，一次有效2年可续",
+      "url": "https://www.figma.com/education/",
+      "summary": "建议用学校邮箱注册验证。",
+      "tags": [
+        "学生",
+        "软件工具",
+        "长期有效"
+      ],
+      "pros": "专业版加FigJam与AI工具免费。",
+      "cons": "需验证学生身份；一次有效2年需续。"
+    },
+    {
+      "title": "Google Vids：免费生成25条AI视频至1月31日",
+      "category": "软件工具",
+      "rating": 4,
+      "rating_reason": "Google官方活动，个人账号免费25条",
+      "value": "25条AI视频（平时每月4条）",
+      "difficulty": "个人Google账号登录vids.new",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "2027年1月31日截止",
+      "url": "https://vids.new",
+      "summary": "中国大陆可用性未确认；25条是总量还是每月官方口径不一。",
+      "tags": [
+        "软件工具",
+        "限时"
+      ],
+      "pros": "官方免费视频额度，做内容能试。",
+      "cons": "大陆可用性未确认。"
+    },
+    {
+      "title": "dl.new Free：每周1000万DeepSeek Token",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "GitHub登录免绑卡、每周重置、超额暂停不扣费，编程Agent能用",
+      "value": "每周1000万DeepSeek V4.1 Flash Token",
+      "difficulty": "简单，GitHub登录",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费档，每周一08:00重置",
+      "url": "https://dl.new/free",
+      "summary": "按95.5%缓存口径计，约100-130次Agent请求/周；仅DeepSeek。",
+      "tags": [
+        "AI额度",
+        "免绑卡",
+        "长期有效"
+      ],
+      "pros": "免绑卡每周都有、超额不收费。",
+      "cons": "缓存口径下实际请求数有限、仅单模型。"
+    }
+  ]
 }
