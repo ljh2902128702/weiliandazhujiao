@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:00",
+  "updated_at": "2027-01-02 07:00",
   "items": [
     {
       "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -64,6 +64,86 @@
       "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
     },
     {
+      "title": "Google Vids限时免费生成25个AI视频至1月31日",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "Google官方博客核实，个人账号也能用，直接喂历史短视频。",
+      "value": "最多25个AI视频（原每月4个）",
+      "difficulty": "个人Google账号打开vids.new生成",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "2027年1月31日前（官方博客口径）",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer",
+      "summary": "至1月31日，个人Google或Workspace账号可在Google Vids免费生成最多25个AI视频，Omni 2.1 Flash+Lyria 3.5。",
+      "tags": [
+        "AI视频",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "官方大厂、不用申请，适合批量试历史短视频镜头。",
+      "cons": "生成次数有限，地区/账号可用性以Vids内显示为准。"
+    },
+    {
+      "title": "Freepi免费档：Particle-1限时无限量免绑卡",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官方文档核实；注意无限量的是Particle-1，DeepSeek走每日额度。",
+      "value": "Particle-1限时无限量+每日免费额度",
+      "difficulty": "GitHub/Google/邮箱登录CLI或桌面端",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "限时，官方未公布结束日期",
+      "url": "https://freepi.ai/docs/models-and-limits",
+      "summary": "登录CLI/Desktop后Particle-1限时免费无限量且不占每日额度；DeepSeek V4.1 Flash、GLM 5.3 Flash免费但占每日额度。",
+      "tags": [
+        "AI额度",
+        "编码",
+        "免绑卡"
+      ],
+      "pros": "免绑卡免自备Key，可作编码备选通道。",
+      "cons": "终端广告与免费层数据条款，只放公开任务；额度规则服务器可随时改。"
+    },
+    {
+      "title": "Z.ai创业计划：最高10亿GLM Token免费API额度",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "Z.ai官方创业计划页核实，额度大但需申请审核。",
+      "value": "最高10亿Token API额度",
+      "difficulty": "填创业项目申请表等审核",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方未公布截止，审核制",
+      "url": "https://startup.z.ai",
+      "summary": "Z.ai Startups Program：申请通过后最高10亿GLM Token免费API额度，含优先支持与早期模型访问。",
+      "tags": [
+        "AI额度",
+        "申请制",
+        "免绑卡"
+      ],
+      "pros": "额度量级大，游戏/网站项目可包装申请。",
+      "cons": "需创业项目资格与审核，不保证通过，最高额度非人人到账。"
+    },
+    {
+      "title": "Quotum每日免费Token：Google/GitHub登录20万/天",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官方文档核实，2027年新口径已生效。",
+      "value": "DeepSeek 20万/天（Discord服务器内100万/天）",
+      "difficulty": "Google/GitHub登录领Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期免费档，30天内可用20天",
+      "url": "https://quotum.org/docs/free",
+      "summary": "2027年1月1日起：Google/GitHub登录每日20万DeepSeek Token，Discord服务器成员100万/天，免绑卡，新号前两天减半。",
+      "tags": [
+        "AI额度",
+        "每日重置",
+        "免绑卡"
+      ],
+      "pros": "免绑卡每日重置，可作预筛/文案备选。",
+      "cons": "量不大，30天内只可用20天，第三方托管模型只放公开任务。"
+    },
+    {
       "title": "Perplexity验证GitHub送Computer额度：免费号$25至1月31日",
       "category": "AI额度",
       "rating": 4,
@@ -122,25 +202,6 @@
       ],
       "pros": "免卡、接口兼容、含语音转写。",
       "cons": "额度不大，第三方平台勿送私人信息。"
-    },
-    {
-      "title": "System Duo免费API Key：免账号免绑卡",
-      "category": "AI额度",
-      "rating": 3,
-      "rating_reason": "官网核实免费Key、免账号免卡；具体限额页面未完整公开，谨慎评级。",
-      "value": "免费Key（开放模型路由）",
-      "difficulty": "官网Keys页一键生成，Key只显示一次",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "官网未写截止",
-      "url": "https://app.vllm-sr.ai",
-      "summary": "vLLM Semantic Router的System Duo：一个免费Key用System One决策模型与System Two路由聊天，免账号免卡。限额以Keys页实际显示为准。",
-      "tags": [
-        "AI额度",
-        "免绑卡"
-      ],
-      "pros": "免注册就能试开放模型路由。",
-      "cons": "新平台、限额不透明，只放公开任务。"
     },
     {
       "title": "ScaleDown新账号送5000万Token免绑卡",
@@ -258,26 +319,6 @@
       ],
       "pros": "免Key免绑卡、开源CLI。",
       "cons": "广告支持、免费模型名单可变，敏感项目慎用。"
-    },
-    {
-      "title": "NameOcean免费应用服务器12个月",
-      "category": "免费服务器",
-      "rating": 3,
-      "rating_reason": "官网免费功能页核实1vCPU/1GB RAM应用服务器免费12个月、每账号一次；开发者页称需绑卡。",
-      "value": "1vCPU/1GB RAM/5GB NVMe服务器12个月",
-      "difficulty": "注册账号后开通免费档",
-      "need_card": true,
-      "deadline": null,
-      "deadline_text": "长期免费档，12个月后转Starter付费档",
-      "url": "https://nameocean.net/hosting",
-      "summary": "Node.js/Python应用托管，禁VPN/代理，违例删机。",
-      "tags": [
-        "免费服务器",
-        "需绑卡",
-        "长期有效"
-      ],
-      "pros": "整年免费、适合挂小站/机器人。",
-      "cons": "需绑卡且到期转付费，记得设提醒取消；平台较新。"
     },
     {
       "title": "Devin绑付费ChatGPT送$200云额度：1月3日前兑换",
@@ -559,26 +600,6 @@
       "cons": "每日限量要抢；须完成专家授权与有效对话。"
     },
     {
-      "title": "Sakana Code前5000账号送$10额度至1月31日",
-      "category": "AI额度",
-      "rating": 3,
-      "rating_reason": "Sakana官方页核实：$10额度、每账号1次、新老账号均可，先到先得。",
-      "value": "$10 Sakana额度",
-      "difficulty": "装Sakana Code登录API平台账号",
-      "need_card": false,
-      "deadline": "2027-01-31T22:59:59+08:00",
-      "deadline_text": "1月31日23:59日本时间截止（北京时间22:59），前5000账号",
-      "url": "https://sakana.ai/code/",
-      "summary": "开源编码Agent Sakana Code上线活动，额度到账API控制台。",
-      "tags": [
-        "AI额度",
-        "限时",
-        "先到先得"
-      ],
-      "pros": "官方活动、门槛低，适合试新编码模型。",
-      "cons": "额度小、名额限5000，资格判定以官方为准。"
-    },
-    {
       "title": "Epochal学生额度：$100 API额度",
       "category": "学生优惠",
       "rating": 4,
@@ -637,26 +658,6 @@
       ],
       "pros": "每月都有、不用绑卡，适合个人仓库审查。",
       "cons": "仅1名开发者，组织账号不参加；额度不结转。"
-    },
-    {
-      "title": "Zed Pro 14天免费试用含$5模型额度免绑卡",
-      "category": "软件限免",
-      "rating": 3,
-      "rating_reason": "官方定价页核实14天试用、$5 GPT-6 Luna用量、免绑卡。",
-      "value": "14天Pro+$5模型额度",
-      "difficulty": "账号页开通试用",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "长期试用（开通后14天或$5用完先到）",
-      "url": "https://zed.dev/pricing",
-      "summary": "试用含无限编辑预测，托管模型仅GPT-6 Luna，额度与Delta共享；Free档只能用自带Key。",
-      "tags": [
-        "软件限免",
-        "AI额度",
-        "免绑卡"
-      ],
-      "pros": "免绑卡真试用，编辑器本身免费。",
-      "cons": "额度小、模型单一，试用结束Pro为$10/月。"
     },
     {
       "title": "顺德算力券：个人可申5000万词元",
