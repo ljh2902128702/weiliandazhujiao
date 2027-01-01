@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 07:04",
+ "updated_at": "2027-01-01 13:00",
  "items": [
   {
    "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -103,6 +103,25 @@
    "cons": "是上下文压缩类专用模型，不是通用聊天大模型。"
   },
   {
+   "title": "Nace AI Drex新账号送$5额度：约1.43亿输入Token",
+   "category": "AI额度",
+   "rating": 4,
+   "rating_reason": "官方定价文档核实注册余额$5、输入$0.035/百万Token。",
+   "value": "$5注册额度（约1.43亿输入Token，输出不计费）",
+   "difficulty": "注册建API Key，免绑卡起步",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期新号福利（官方未公布截止）",
+   "url": "https://console.nace.ai/docs/drex/reference/pricing",
+   "summary": "Drex Max为计算机操作决策模型，API按输入Token计费、输出不计费；不开pay-as-you-go时余额用完即停。",
+   "tags": [
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "$5换算输入量大，适合Agent决策/屏幕理解类调用试用。",
+   "cons": "专用决策模型非通用聊天；绑卡开按量付费后超额会扣卡，不要开。"
+  },
+  {
    "title": "微信小程序成长计划三期：10亿文本+14亿视频Token",
    "category": "AI额度",
    "rating": 4,
@@ -160,6 +179,27 @@
    ],
    "pros": "码公开、能覆盖一个月小应用+数据库。",
    "cons": "须绑支付方式，超额会扣费，记得删付费服务。"
+  },
+  {
+   "title": "Botkeep圣诞免费托管3个月：码CHRISTMAS2026至1月2日08:00",
+   "category": "免费服务器",
+   "rating": 4,
+   "rating_reason": "官方活动页核实：前1万账号、免绑卡，1月2日01:00 CET截止。",
+   "value": "3个月免费托管（3槽共享1.5GB RAM/1GB存储/1共享vCore）",
+   "difficulty": "注册免费账号验证邮箱后用码CHRISTMAS2026兑换",
+   "need_card": false,
+   "deadline": "2027-01-02T08:00:00+08:00",
+   "deadline_text": "1月2日01:00 CET前兑换（北京时间08:00），兑换日起3个月",
+   "url": "https://botkeep.cloud/christmas-free",
+   "summary": "每验证邮箱免费账号限领1次含新账号，前10000账号；可托管Discord机器人、Python应用或静态站，资源为3槽共享。",
+   "tags": [
+    "免费服务器",
+    "限时",
+    "限量",
+    "免绑卡"
+   ],
+   "pros": "3个月真免费、今天兑换可用到4月1日，适合挂小机器人/小站。",
+   "cons": "配置小、平台较新，重要服务勿只放这里。"
   },
   {
    "title": "蚂蚁数科 DTMaaS Token Plan免费版：0元/月",
@@ -520,6 +560,26 @@
    "cons": "仅1名开发者，组织账号不参加；额度不结转。"
   },
   {
+   "title": "Zed Pro 14天免费试用含$5模型额度免绑卡",
+   "category": "软件限免",
+   "rating": 3,
+   "rating_reason": "官方定价页核实14天试用、$5 GPT-6 Luna用量、免绑卡。",
+   "value": "14天Pro+$5模型额度",
+   "difficulty": "账号页开通试用",
+   "need_card": false,
+   "deadline": null,
+   "deadline_text": "长期试用（开通后14天或$5用完先到）",
+   "url": "https://zed.dev/pricing",
+   "summary": "试用含无限编辑预测，托管模型仅GPT-6 Luna，额度与Delta共享；Free档只能用自带Key。",
+   "tags": [
+    "软件限免",
+    "AI额度",
+    "免绑卡"
+   ],
+   "pros": "免绑卡真试用，编辑器本身免费。",
+   "cons": "额度小、模型单一，试用结束Pro为$10/月。"
+  },
+  {
    "title": "顺德算力券：个人可申5000万词元",
    "category": "AI额度",
    "rating": 4,
@@ -860,25 +920,6 @@
    "cons": "需大学邮箱或学生包验证；在读期间有效。"
   },
   {
-   "title": "腾讯云云+校园学生专享服务器",
-   "category": "学生优惠",
-   "rating": 4,
-   "rating_reason": "大陆学生认证直达，学生价适合建站练手",
-   "value": "轻量/CVM学生专享价三选一",
-   "difficulty": "简单，学生认证后购买",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "2026版在售，以页面为准",
-   "url": "https://cloud.tencent.com/act/pro/campus2026",
-   "summary": "具体价格登录后显示，限购规则见页面。",
-   "tags": [
-    "学生",
-    "VPS"
-   ],
-   "pros": "大陆学生认证直达，学生价建站练手。",
-   "cons": "需付费购买；具体价格与限购以页面为准。"
-  },
-  {
    "title": "Notion教育版免费Plus",
    "category": "学生优惠",
    "rating": 4,
@@ -938,27 +979,6 @@
    "cons": "大陆可用性未确认。"
   },
   {
-   "title": "CLōD：每日免费50次文本+5图+3视频",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "一个Key覆盖文本图片视频、免绑卡、超额报错不扣费，做视频正好",
-   "value": "每日50文本请求/20万Token+5图+3视频",
-   "difficulty": "简单，注册建Key",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "长期免费档，视频首发价至12月31日",
-   "url": "https://clod.io/pricing",
-   "summary": "免费文本每请求上限8K输入/2K输出；免费模型名单会变。",
-   "tags": [
-    "AI额度",
-    "视频",
-    "免绑卡",
-    "长期有效"
-   ],
-   "pros": "文本图片视频一个Key全包、每日重置。",
-   "cons": "免费模型偏小、视频质量时长需实测。"
-  },
-  {
    "title": "dl.new Free：每周1000万DeepSeek Token",
    "category": "AI额度",
    "rating": 4,
@@ -977,26 +997,6 @@
    ],
    "pros": "免绑卡每周都有、超额不收费。",
    "cons": "缓存口径下实际请求数有限、仅单模型。"
-  },
-  {
-   "title": "AtomCode CodingPlan Lite：每日1000份免费30天",
-   "category": "AI额度",
-   "rating": 4,
-   "rating_reason": "国内直连、Lite能用30天，客户端登录自动领",
-   "value": "Lite 30天，每日限量1000份",
-   "difficulty": "中等，装客户端/login",
-   "need_card": false,
-   "deadline": null,
-   "deadline_text": "每日限量，官方未公布结束日",
-   "url": "https://atomcode.atomgit.com/docs/en/slash-commands.html",
-   "summary": "Pro体验版7天每日10点限量100份；额度仅限AtomCode内。",
-   "tags": [
-    "AI额度",
-    "限量",
-    "免绑卡"
-   ],
-   "pros": "30天窗口长、国内平台好领。",
-   "cons": "每日限量要抢、不能导出API。"
   }
  ]
 }
