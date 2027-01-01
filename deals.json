@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:00",
+  "updated_at": "2027-01-02 01:00",
   "items": [
     {
       "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -62,6 +62,85 @@
       ],
       "pros": "每日额度大、适合编程Agent备胎。",
       "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
+    },
+    {
+      "title": "Perplexity验证GitHub送Computer额度：免费号$25至1月31日",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "Perplexity Developers官方X核实，免费号也可领。",
+      "value": "免费号$25、Pro/Max $50 Computer额度",
+      "difficulty": "登录Perplexity验证GitHub账号",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "2027年1月31日前验证（官方X口径）",
+      "url": "https://x.com/perplexitydevs/status/2138692807464558655",
+      "summary": "验证GitHub账号领Perplexity Computer额度：Pro/Max $50，免费账号$25且限Light模式，至1月31日。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "免费号也能领$25，不必先付费。",
+      "cons": "需授权/验证GitHub，免费号限Light模式。"
+    },
+    {
+      "title": "华为云码道体验版免费：每日50积分",
+      "category": "AI编程",
+      "rating": 3,
+      "rating_reason": "华为云官方价格页核实体验版¥0/月、每日50积分；新用户300积分延期说法未在官方页证实，不写进标题。",
+      "value": "体验版每日50积分，约1500积分/月",
+      "difficulty": "华为云账号开通码道体验版",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官方价格页未写截止",
+      "url": "https://codearts.huaweicloud.com/pricing.html",
+      "summary": "码道代码智能体体验版¥0/月，每日赠送50积分，主流模型可用、旗舰模型每月10次体验。第三方称新用户300积分延期至2月28日，官方文档旧口径至2026-12-31，以控制台到账为准。",
+      "tags": [
+        "AI编程",
+        "国产",
+        "每日重置"
+      ],
+      "pros": "官方免费档、每日重置，适合代码小活。",
+      "cons": "旗舰限次；300积分延期未官方证实。"
+    },
+    {
+      "title": "Vaaya免费API：每日20万Token免绑卡",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官网免费页核实每日20万、免卡、四款开放模型。",
+      "value": "每日200,000 Token",
+      "difficulty": "注册领Key，OpenAI兼容接口",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官网未写截止，每日重置（IST零点）",
+      "url": "https://vaaya.ai/free-llm-api",
+      "summary": "四款开放模型（DeepSeek V4.1 Flash、GPT-OSS 120B/20B、Gemma 4）共享每日20万Token，含向量/语音/转写，30请求/分钟，免卡。",
+      "tags": [
+        "AI额度",
+        "每日重置",
+        "免绑卡"
+      ],
+      "pros": "免卡、接口兼容、含语音转写。",
+      "cons": "额度不大，第三方平台勿送私人信息。"
+    },
+    {
+      "title": "System Duo免费API Key：免账号免绑卡",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官网核实免费Key、免账号免卡；具体限额页面未完整公开，谨慎评级。",
+      "value": "免费Key（开放模型路由）",
+      "difficulty": "官网Keys页一键生成，Key只显示一次",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "官网未写截止",
+      "url": "https://app.vllm-sr.ai",
+      "summary": "vLLM Semantic Router的System Duo：一个免费Key用System One决策模型与System Two路由聊天，免账号免卡。限额以Keys页实际显示为准。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "免注册就能试开放模型路由。",
+      "cons": "新平台、限额不透明，只放公开任务。"
     },
     {
       "title": "ScaleDown新账号送5000万Token免绑卡",
@@ -478,46 +557,6 @@
       ],
       "pros": "国内服务器免费1个月，建站练手直接用。",
       "cons": "每日限量要抢；须完成专家授权与有效对话。"
-    },
-    {
-      "title": "Firecrawl Free假期翻倍：2000积分至1月1日",
-      "category": "软件工具",
-      "rating": 4,
-      "rating_reason": "官方X确认Free档翻倍至2000积分、搜索抓取20次/分；窗口只到1月1日。",
-      "value": "2000 Free积分，20 req/min搜索抓取",
-      "difficulty": "简单，注册Free档自动生效",
-      "need_card": false,
-      "deadline": "2027-01-01T23:59:59+08:00",
-      "deadline_text": "1月1日截止（官方未给时区）",
-      "url": "https://firecrawl.dev/pricing",
-      "summary": "另含crawl/batch/sandbox 4 req/min、4并发浏览器，假期后恢复原限额。",
-      "tags": [
-        "软件工具",
-        "限时",
-        "免绑卡"
-      ],
-      "pros": "抓取搜索额度翻倍，适合假期批量调研。",
-      "cons": "窗口短；积分结转口径未公布。"
-    },
-    {
-      "title": "Sybil：全部开放模型免费至1月2日01:00",
-      "category": "AI额度",
-      "rating": 4,
-      "rating_reason": "全部开放模型聊天与API免费、免绑卡；扣一星因未付费请求可能被存储且1月2日后无免费档。",
-      "value": "全部开放模型免费调用",
-      "difficulty": "注册拿Key，简单",
-      "need_card": false,
-      "deadline": "2027-01-02T01:00:00+08:00",
-      "deadline_text": "1月2日 01:00 截止（北京时间）",
-      "url": "https://sybil.com/pricing",
-      "summary": "OpenAI兼容API api.hub.sybil.com/v1；限流未公布，敏感内容勿放。",
-      "tags": [
-        "AI额度",
-        "免绑卡",
-        "限时"
-      ],
-      "pros": "模型全、免费窗口内不限固定Token数。",
-      "cons": "未付费请求可能被存储；到期后无免费计划。"
     },
     {
       "title": "Sakana Code前5000账号送$10额度至1月31日",
@@ -960,45 +999,6 @@
       ],
       "pros": "专业版加FigJam与AI工具免费。",
       "cons": "需验证学生身份；一次有效2年需续。"
-    },
-    {
-      "title": "Google Vids：免费生成25条AI视频至1月31日",
-      "category": "软件工具",
-      "rating": 4,
-      "rating_reason": "Google官方活动，个人账号免费25条",
-      "value": "25条AI视频（平时每月4条）",
-      "difficulty": "个人Google账号登录vids.new",
-      "need_card": false,
-      "deadline": "2027-01-31T23:59:59+08:00",
-      "deadline_text": "2027年1月31日截止",
-      "url": "https://vids.new",
-      "summary": "中国大陆可用性未确认；25条是总量还是每月官方口径不一。",
-      "tags": [
-        "软件工具",
-        "限时"
-      ],
-      "pros": "官方免费视频额度，做内容能试。",
-      "cons": "大陆可用性未确认。"
-    },
-    {
-      "title": "dl.new Free：每周1000万DeepSeek Token",
-      "category": "AI额度",
-      "rating": 4,
-      "rating_reason": "GitHub登录免绑卡、每周重置、超额暂停不扣费，编程Agent能用",
-      "value": "每周1000万DeepSeek V4.1 Flash Token",
-      "difficulty": "简单，GitHub登录",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "长期免费档，每周一08:00重置",
-      "url": "https://dl.new/free",
-      "summary": "按95.5%缓存口径计，约100-130次Agent请求/周；仅DeepSeek。",
-      "tags": [
-        "AI额度",
-        "免绑卡",
-        "长期有效"
-      ],
-      "pros": "免绑卡每周都有、超额不收费。",
-      "cons": "缓存口径下实际请求数有限、仅单模型。"
     }
   ]
 }
