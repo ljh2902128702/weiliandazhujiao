@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:00",
+  "updated_at": "2027-01-02 13:00",
   "items": [
     {
       "title": "智谱 ZCode 跨年送1亿 GLM-5.4 Token：12月31日21:00开抢",
@@ -64,6 +64,83 @@
       "cons": "第三方路由，私人代码与信息慎送；以控制台显示为准。"
     },
     {
+      "title": "AIAPI.Network免费LLM API至1月31日免绑卡",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方免费页核实：多款文本模型:free后缀0元至1月31日，免绑卡。",
+      "value": "多模型免费调用至1月31日",
+      "difficulty": "注册建Key，模型名加:free后缀",
+      "need_card": false,
+      "deadline": "2027-02-01T07:59:59+08:00",
+      "deadline_text": "2027年1月31日23:59 UTC前（北京时间2月1日07:59）",
+      "url": "https://aiapi.network/free",
+      "summary": "DeepSeek V4.1 Flash、Gemini 3.5 Flash Lite、Qwen3 235B、GPT-4o-mini等:free模型输入输出0元；限10万名额、每邮箱1个，全站每日共享预算用完暂停至次日UTC零点。不带:free后缀的同名模型会扣余额，务必带后缀。",
+      "tags": [
+        "AI额度",
+        "限时",
+        "免绑卡"
+      ],
+      "pros": "模型多、免绑卡、OpenAI兼容接口，今天就能接。",
+      "cons": "第三方平台，每日共享预算可能提前暂停；私人信息勿送。"
+    },
+    {
+      "title": "Articul8 Bivia送10亿免费Token免绑卡",
+      "category": "AI额度",
+      "rating": 4,
+      "rating_reason": "官方Bivia页核实：10亿Token免费、无订阅免绑卡。",
+      "value": "10亿 Bivia决策模型Token",
+      "difficulty": "注册领免费API Key",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "长期档，未公布结束日（早期用户）",
+      "url": "https://articul8.ai/bivia",
+      "summary": "Bivia是多模态决策模型而非聊天模型：读文本/图片/文档返回类型化JSON决策（是/否、选择、打分、抽取等11类），标价$0.042/百万输入Token、输出0元，免费10亿约值$42输入额度。适合批量分类、审核、表格判定。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "额度大、免绑卡，适合预筛分类流水线。",
+      "cons": "不是聊天模型，不能写文案；价值约$42，别被10亿数字唬住。"
+    },
+    {
+      "title": "超算互联网SCNet新用户送1000万Token",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官方新闻页核实新用户1000万Tokens资源包；1月每日领1000万为X报道、客户端内为准。",
+      "value": "新用户1000万Token（另有X报道1月每日1000万）",
+      "difficulty": "注册实名后在客户端活动入口领取",
+      "need_card": false,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "deadline_text": "1月每日领取至1月31日（X报道）；新用户包以官方页为准",
+      "url": "https://scnet.cn/home/news/154849.html",
+      "summary": "官方：新用户注册领含1000万Tokens调用额度的普惠资源包。X报道称1月1-31日每天可在最新版客户端首页活动入口再领1000万Token、每笔3天有效，新用户额外1000万GLM-5.3-Flash至2月28日；赠额用完可能自动扣现金余额，务必开仅用免费额度、不绑支付。",
+      "tags": [
+        "AI额度",
+        "限时"
+      ],
+      "pros": "国家超算互联网平台，每日额度叠加可观。",
+      "cons": "每日活动未在官网公开页核实，以客户端到账为准；注意防扣余额。"
+    },
+    {
+      "title": "商汤SenseNova Token Plan公测免费0元/月",
+      "category": "AI额度",
+      "rating": 3,
+      "rating_reason": "官方FAQ核实：Free公测档0元/月，每模型每5小时1500次调用。",
+      "value": "公测期免费调用（每模型1500次/5小时）",
+      "difficulty": "开放平台创建API Key（最多20个）",
+      "need_card": false,
+      "deadline": null,
+      "deadline_text": "公测期，未公布结束日",
+      "url": "https://sensetime.com/cn/faq",
+      "summary": "Token Plan Free公测档0元/月，Lite/Pro付费档尚未上线；当前支持SenseNova 6.8 Flash Lite与U1 Fast等模型，特殊模型除外。公测结束时间与转付费价格官方未公布。",
+      "tags": [
+        "AI额度",
+        "免绑卡"
+      ],
+      "pros": "大厂官方、公测全免费、OpenAI兼容可接智能体。",
+      "cons": "公测随时可能转付费，别把生产流程押上。"
+    },
+    {
       "title": "Google Vids限时免费生成25个AI视频至1月31日",
       "category": "AI额度",
       "rating": 4,
@@ -84,26 +161,6 @@
       "cons": "生成次数有限，地区/账号可用性以Vids内显示为准。"
     },
     {
-      "title": "Freepi免费档：Particle-1限时无限量免绑卡",
-      "category": "AI额度",
-      "rating": 3,
-      "rating_reason": "官方文档核实；注意无限量的是Particle-1，DeepSeek走每日额度。",
-      "value": "Particle-1限时无限量+每日免费额度",
-      "difficulty": "GitHub/Google/邮箱登录CLI或桌面端",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "限时，官方未公布结束日期",
-      "url": "https://freepi.ai/docs/models-and-limits",
-      "summary": "登录CLI/Desktop后Particle-1限时免费无限量且不占每日额度；DeepSeek V4.1 Flash、GLM 5.3 Flash免费但占每日额度。",
-      "tags": [
-        "AI额度",
-        "编码",
-        "免绑卡"
-      ],
-      "pros": "免绑卡免自备Key，可作编码备选通道。",
-      "cons": "终端广告与免费层数据条款，只放公开任务；额度规则服务器可随时改。"
-    },
-    {
       "title": "Z.ai创业计划：最高10亿GLM Token免费API额度",
       "category": "AI额度",
       "rating": 4,
@@ -122,26 +179,6 @@
       ],
       "pros": "额度量级大，游戏/网站项目可包装申请。",
       "cons": "需创业项目资格与审核，不保证通过，最高额度非人人到账。"
-    },
-    {
-      "title": "Quotum每日免费Token：Google/GitHub登录20万/天",
-      "category": "AI额度",
-      "rating": 3,
-      "rating_reason": "官方文档核实，2027年新口径已生效。",
-      "value": "DeepSeek 20万/天（Discord服务器内100万/天）",
-      "difficulty": "Google/GitHub登录领Key",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "长期免费档，30天内可用20天",
-      "url": "https://quotum.org/docs/free",
-      "summary": "2027年1月1日起：Google/GitHub登录每日20万DeepSeek Token，Discord服务器成员100万/天，免绑卡，新号前两天减半。",
-      "tags": [
-        "AI额度",
-        "每日重置",
-        "免绑卡"
-      ],
-      "pros": "免绑卡每日重置，可作预筛/文案备选。",
-      "cons": "量不大，30天内只可用20天，第三方托管模型只放公开任务。"
     },
     {
       "title": "Perplexity验证GitHub送Computer额度：免费号$25至1月31日",
@@ -182,26 +219,6 @@
       ],
       "pros": "官方免费档、每日重置，适合代码小活。",
       "cons": "旗舰限次；300积分延期未官方证实。"
-    },
-    {
-      "title": "Vaaya免费API：每日20万Token免绑卡",
-      "category": "AI额度",
-      "rating": 3,
-      "rating_reason": "官网免费页核实每日20万、免卡、四款开放模型。",
-      "value": "每日200,000 Token",
-      "difficulty": "注册领Key，OpenAI兼容接口",
-      "need_card": false,
-      "deadline": null,
-      "deadline_text": "官网未写截止，每日重置（IST零点）",
-      "url": "https://vaaya.ai/free-llm-api",
-      "summary": "四款开放模型（DeepSeek V4.1 Flash、GPT-OSS 120B/20B、Gemma 4）共享每日20万Token，含向量/语音/转写，30请求/分钟，免卡。",
-      "tags": [
-        "AI额度",
-        "每日重置",
-        "免绑卡"
-      ],
-      "pros": "免卡、接口兼容、含语音转写。",
-      "cons": "额度不大，第三方平台勿送私人信息。"
     },
     {
       "title": "ScaleDown新账号送5000万Token免绑卡",
@@ -359,27 +376,6 @@
       ],
       "pros": "码公开、能覆盖一个月小应用+数据库。",
       "cons": "须绑支付方式，超额会扣费，记得删付费服务。"
-    },
-    {
-      "title": "Botkeep圣诞免费托管3个月：码CHRISTMAS2026至1月2日08:00",
-      "category": "免费服务器",
-      "rating": 4,
-      "rating_reason": "官方活动页核实：前1万账号、免绑卡，1月2日01:00 CET截止。",
-      "value": "3个月免费托管（3槽共享1.5GB RAM/1GB存储/1共享vCore）",
-      "difficulty": "注册免费账号验证邮箱后用码CHRISTMAS2026兑换",
-      "need_card": false,
-      "deadline": "2027-01-02T08:00:00+08:00",
-      "deadline_text": "1月2日01:00 CET前兑换（北京时间08:00），兑换日起3个月",
-      "url": "https://botkeep.cloud/christmas-free",
-      "summary": "每验证邮箱免费账号限领1次含新账号，前10000账号；可托管Discord机器人、Python应用或静态站，资源为3槽共享。",
-      "tags": [
-        "免费服务器",
-        "限时",
-        "限量",
-        "免绑卡"
-      ],
-      "pros": "3个月真免费、今天兑换可用到4月1日，适合挂小机器人/小站。",
-      "cons": "配置小、平台较新，重要服务勿只放这里。"
     },
     {
       "title": "蚂蚁数科 DTMaaS Token Plan免费版：0元/月",
